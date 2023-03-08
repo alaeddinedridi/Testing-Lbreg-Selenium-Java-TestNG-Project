@@ -1,13 +1,20 @@
 package pages;
 
+import java.time.Duration;
+
 import org.openqa.selenium.By;
 import org.openqa.selenium.WebDriver;
+import org.openqa.selenium.WebElement;
+import org.openqa.selenium.support.ui.ExpectedConditions;
+import org.openqa.selenium.support.ui.WebDriverWait;
 
-public class LoginPage extends BaseClass {
+import base.BaseClass;
+
+public class LoginPage {
 
 	private WebDriver driver;
 
-    private By passwordField = By.id("login_password");
+    private By passwordField = By.cssSelector("#login_password");
     private By loginButton = By.id("login_save");
     
     
@@ -18,13 +25,16 @@ public class LoginPage extends BaseClass {
 	}
 	
 	 public void setPassword(String password){ 
-		 clickElement(passwordField);
-		 driver.findElement(passwordField).sendKeys(password);
+		 System.out.println("this is the pass : "+password);
+		 
+		 WebDriverWait wait = new WebDriverWait(driver,Duration.ofSeconds(30));
+		 WebElement psw= wait.until(ExpectedConditions.presenceOfElementLocated(passwordField));
+		 psw.sendKeys(password);
+		 System.out.println("after pass");
 	 }
 	 
-	 public FavoritesPage clickLoginButton(){
-		 clickElement(loginButton);
-		 driver.findElement(loginButton).click();
-	     return new FavoritesPage(driver);
+	 public void clickLoginButton(){
+//		 WebDriverWait wait = new WebDriverWait(driver,Duration.ofSeconds(30));
+//		 wait.until(ExpectedConditions.elementToBeClickable(loginButton)).click(); 
 	 }
 }

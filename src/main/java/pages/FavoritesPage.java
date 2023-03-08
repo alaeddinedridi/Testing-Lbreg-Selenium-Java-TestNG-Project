@@ -3,6 +3,8 @@ package pages;
 import org.openqa.selenium.By;
 import org.openqa.selenium.WebDriver;
 
+import base.BaseClass;
+
 public class FavoritesPage extends BaseClass{
 
 	private WebDriver driver;

@@ -5,6 +5,7 @@ import java.time.Duration;
 
 import org.openqa.selenium.By;
 import org.openqa.selenium.WebDriver;
+import org.openqa.selenium.WebElement;
 import org.openqa.selenium.support.ui.ExpectedConditions;
 import org.openqa.selenium.support.ui.WebDriverWait;
 
@@ -17,26 +18,23 @@ public class BaseClass {
     protected NetworkPage networkPage;
 
 
-	public void setUp(WebDriver driver){
-    	this.driver=driver;
-    }
-    
-
-    public LoginPage goToLoginPage(){
-        driver.get("http://192.168.1.1/");
-        System.out.println("go to url");
-        return new LoginPage(driver);
-    }
-    
-
-	public void tearDown(){
-        driver.quit();
-    }
     
 	protected void clickElement(By locator){
-		WebDriverWait wait = new WebDriverWait(driver,Duration.ofSeconds(20));
-		wait.until(ExpectedConditions.elementToBeClickable(locator));
-        driver.findElement(locator).click();
+//		WebDriverWait wait = new WebDriverWait(driver,Duration.ofSeconds(20));
+//		wait.until(ExpectedConditions.elementToBeClickable(locator));
+//        driver.findElement(locator).click();
+    }
+	
+	protected void availableElement(By locator, String value){
+		System.out.println("inside available elem:"+locator);
+		
+//		System.out.println("before wait");
+//		WebDriverWait wait = new WebDriverWait(driver,Duration.ofSeconds(20));
+//		WebElement elm = wait.until(ExpectedConditions.presenceOfElementLocated(locator));
+//		elm.sendKeys(value);
+//		System.out.println("after wait");
+//		driver.findElement(locator).sendKeys(value);
+//		System.out.println("after send keys");
     }
 	
 }
