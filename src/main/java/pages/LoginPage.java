@@ -33,8 +33,9 @@ public class LoginPage {
 		 System.out.println("after pass");
 	 }
 	 
-	 public void clickLoginButton(){
-//		 WebDriverWait wait = new WebDriverWait(driver,Duration.ofSeconds(30));
-//		 wait.until(ExpectedConditions.elementToBeClickable(loginButton)).click(); 
+	 public FavoritesPage clickLoginButton(){
+		 WebDriverWait wait = new WebDriverWait(driver,Duration.ofSeconds(30));
+		 wait.until(ExpectedConditions.elementToBeClickable(loginButton)).click(); 
+		 return new FavoritesPage(driver);
 	 }
 }
