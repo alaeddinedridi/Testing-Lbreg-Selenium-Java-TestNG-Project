@@ -8,7 +8,6 @@
           <include name="goHome"/>
           <include name="testSuccessfulLogin"/>
           <include name="setUp"/>
-          <include name="tearDown"/>
         </methods>
       </class> <!-- login.LoginTests -->
     </classes>

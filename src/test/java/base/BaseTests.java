@@ -7,6 +7,7 @@ import org.testng.annotations.BeforeClass;
 import org.testng.annotations.BeforeMethod;
 
 import io.github.bonigarcia.wdm.WebDriverManager;
+import pages.FavoritesPage;
 import pages.LoginPage;
 
 public class BaseTests {
@@ -27,10 +28,10 @@ public class BaseTests {
         loginPage = new LoginPage(driver);
     }
 
-    @AfterClass
-    public void tearDown(){
-        driver.quit();
-    }
+//    @AfterClass
+//    public void tearDown(){
+//        driver.quit();
+//    }
 
    
 
