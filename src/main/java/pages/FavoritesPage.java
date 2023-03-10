@@ -7,9 +7,9 @@ import org.openqa.selenium.WebDriver;
 import org.openqa.selenium.support.ui.ExpectedConditions;
 import org.openqa.selenium.support.ui.WebDriverWait;
 
-import base.BaseClass;
+import base.BasePage;
 
-public class FavoritesPage extends BaseClass{
+public class FavoritesPage extends BasePage{
 
 	private WebDriver driver;
 	private By right_arrow = By.xpath("//div[contains(@class, 'navarrow right')]");

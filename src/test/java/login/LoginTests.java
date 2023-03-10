@@ -21,15 +21,28 @@ public class LoginTests extends BaseTests{
         assertTrue(favoritesPage.isLoggedin(), "Sorry you are not logged in");
         favoritesPage.nextSlide();
         WifiPage wifiPage=favoritesPage.clickOnWifiTile();
-        WifiBandPage wifiBandPage = wifiPage.configWifi();
-        wifiBandPage.setWifiSSID("REG-ALA-2.4G");
-        wifiBandPage.setWifiPassword("dridi@1234");
-        wifiBandPage.setSeperateBands("0");
-        wifiBandPage.advancedParams();
-        wifiBandPage.setSecurityType("wpa2p");
-        wifiBandPage.setChannel("6");
-        wifiBandPage.setStandardMode("bgn");
-        wifiBandPage.setWPS("pushbutton");
-        wifiBandPage.save();
+        // here we set values both or 2
+        WifiBandPage wifi2GBandPage = wifiPage.configWifi2G("2");
+        wifi2GBandPage.setWifiSSID("REG-ALA-2.4G");
+        wifi2GBandPage.setWifiPassword("dridi@1234");
+        wifi2GBandPage.setSeperateBands("0");
+        wifi2GBandPage.advancedParams();
+        wifi2GBandPage.setSecurityType("wpa2p");
+        wifi2GBandPage.setChannel("6","2");
+        wifi2GBandPage.setStandardMode("bgn","2");
+        wifi2GBandPage.setWPS("pushbutton");
+        wifi2GBandPage.save();
+        
+        WifiBandPage wifi5GBandPage = wifiPage.configWifi5G();
+        wifi5GBandPage.setWifiSSID("REG-ALA-5G");
+        wifi5GBandPage.setWifiPassword("dridi@12345");
+        wifi5GBandPage.setSeperateBands("0");
+        wifi5GBandPage.advancedParams();
+        wifi5GBandPage.setSecurityType("wpa2p");
+        wifi5GBandPage.setChannel("36","5");
+        wifi5GBandPage.setStandardMode("ac","5");
+        wifi5GBandPage.setWPS("pushbutton");
+        wifi5GBandPage.save();
+        
 	}
 }

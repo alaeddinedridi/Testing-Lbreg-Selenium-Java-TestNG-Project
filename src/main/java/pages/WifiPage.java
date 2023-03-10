@@ -1,6 +1,7 @@
 package pages;
 
 import java.time.Duration;
+import java.util.List;
 
 import org.openqa.selenium.By;
 import org.openqa.selenium.WebDriver;
@@ -8,24 +9,39 @@ import org.openqa.selenium.WebElement;
 import org.openqa.selenium.support.ui.ExpectedConditions;
 import org.openqa.selenium.support.ui.WebDriverWait;
 
-import base.BaseClass;
+import base.BasePage;
 
-public class WifiPage extends BaseClass{
+public class WifiPage extends BasePage{
 	
 	private WebDriver driver;
-	private By wifiLink = By.id("wifi_accesspointboth_link");
+	private By wifiBothLink = By.id("wifi_accesspointboth_link");
+	private By wifi2GLink = By.id("wifi_accesspoint24_link");
+	private By wifi5GLink = By.id("wifi_accesspoint5_link");
 	private By frame = By.id("iframeapp");
 	 
 	public WifiPage(WebDriver driver) {
 		this.driver=driver;
 	}
 	
-	public WifiBandPage configWifi() {
+	public WifiBandPage configWifi2G(String linkType) {
 		
-		WebDriverWait wait = new WebDriverWait(driver,Duration.ofSeconds(30));
+		WebDriverWait wait = new WebDriverWait(driver,Duration.ofSeconds(40));
 		WebElement iframe= wait.until(ExpectedConditions.presenceOfElementLocated(frame));
 		driver.switchTo().frame(iframe);
-		wait.until(ExpectedConditions.elementToBeClickable(wifiLink)).click(); 
+		if (linkType.equals("both")) {
+			wait.until(ExpectedConditions.elementToBeClickable(wifiBothLink)).click();
+		}else if (linkType.equals("2")) {
+			wait.until(ExpectedConditions.elementToBeClickable(wifi2GLink)).click();
+		}
+		
+		return new WifiBandPage(driver);
+		
+	}
+	
+	public WifiBandPage configWifi5G() {
+		
+		WebDriverWait wait = new WebDriverWait(driver,Duration.ofSeconds(50));
+		wait.until(ExpectedConditions.elementToBeClickable(wifi5GLink)).click(); 
 		return new WifiBandPage(driver);
 	}
 	
