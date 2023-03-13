@@ -16,12 +16,14 @@ public class BasePage {
 
 	private WebDriver driver;
     protected NetworkPage networkPage;
-
+    private By right_arrow = By.xpath("//div[contains(@class, 'navarrow right')]");
+    private By left_arrow = By.xpath("//div[contains(@class, 'navarrow left')]");
+    private By frame= By.id("iframeapp");
     
 	protected void clickElement(WebDriver driver, By locator){
 		WebDriverWait wait = new WebDriverWait(driver,Duration.ofSeconds(20));
-		wait.until(ExpectedConditions.elementToBeClickable(locator));
-        driver.findElement(locator).click();
+		WebElement elm= wait.until(ExpectedConditions.elementToBeClickable(locator));
+        elm.click();
     }
 	
 	protected void availableElement(WebDriver driver,By locator, String value){
@@ -36,6 +38,23 @@ public class BasePage {
 		WebElement selectElement = wait.until(ExpectedConditions.presenceOfElementLocated(locator));
 		Select select = new Select(selectElement);
 		select.selectByValue(option);
+	}
+	
+	public void nextSlide(WebDriver driver) {
+		 WebDriverWait wait = new WebDriverWait(driver,Duration.ofSeconds(30));
+		 wait.until(ExpectedConditions.elementToBeClickable(right_arrow)).click(); 
+	}
+	
+	public void previousSlide(WebDriver driver) {
+		 WebDriverWait wait = new WebDriverWait(driver,Duration.ofSeconds(30));
+		 wait.until(ExpectedConditions.elementToBeClickable(left_arrow)).click(); 
+	}
+	
+	
+	public void switchToFrame(WebDriver driver) {
+		WebDriverWait wait = new WebDriverWait(driver,Duration.ofSeconds(30));
+		WebElement iframe= wait.until(ExpectedConditions.presenceOfElementLocated(frame));
+		driver.switchTo().frame(iframe);
 	}
 	
 }

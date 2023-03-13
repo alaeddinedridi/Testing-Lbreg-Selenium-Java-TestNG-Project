@@ -12,7 +12,6 @@ import base.BasePage;
 public class FavoritesPage extends BasePage{
 
 	private WebDriver driver;
-	private By right_arrow = By.xpath("//div[contains(@class, 'navarrow right')]");
 	private By favoritesTile = By.id("favorites");
 	private By wifiTile = By.id("wifiAdvancedTitle");
 	
@@ -20,10 +19,16 @@ public class FavoritesPage extends BasePage{
 		this.driver=driver;
 	}
 	
-	public void nextSlide() {
-		 WebDriverWait wait = new WebDriverWait(driver,Duration.ofSeconds(30));
-		 wait.until(ExpectedConditions.elementToBeClickable(right_arrow)).click(); 
+	public void nextPage() {
+		nextSlide(driver);
 	}
+	
+	public LocalNetworkPage doubleNextPage() {
+		nextSlide(driver);
+		nextSlide(driver);
+		return new LocalNetworkPage(driver);
+	}
+	
 	
 	public WifiPage clickOnWifiTile() {
 		WebDriverWait wait = new WebDriverWait(driver,Duration.ofSeconds(30));

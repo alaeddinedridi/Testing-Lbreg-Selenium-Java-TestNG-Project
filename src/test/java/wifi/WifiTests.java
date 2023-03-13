@@ -16,10 +16,10 @@ public class WifiTests extends BaseTests{
         loginPage.setPassword("test1234");
         FavoritesPage favoritesPage = loginPage.clickLoginButton();
         assertTrue(favoritesPage.isLoggedin(), "Sorry you are not logged in");
-        favoritesPage.nextSlide();
+        favoritesPage.nextPage();
         WifiPage wifiPage=favoritesPage.clickOnWifiTile();
         // here we set values both or 2
-        WifiBandPage wifi2GBandPage = wifiPage.configWifi2G("both");
+        WifiBandPage wifi2GBandPage = wifiPage.configWifi2G("2");
         wifi2GBandPage.setWifiSSID("REG-ALA-2.4G");
         wifi2GBandPage.setWifiPassword("dridi@1234");
         wifi2GBandPage.setSeperateBands("0");
