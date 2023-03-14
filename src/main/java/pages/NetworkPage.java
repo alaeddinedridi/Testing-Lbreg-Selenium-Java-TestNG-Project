@@ -33,6 +33,7 @@ public class NetworkPage extends BasePage{
 
 	public void setBoardIP(String IP_Addr) {
 		availableElement(driver,board_IP,IP_Addr);
+		System.out.println("setboardip");
 	}
 	
 	public void setFirstIP(String IP_Addr) {
@@ -47,7 +48,8 @@ public class NetworkPage extends BasePage{
 		WebDriverWait wait = new WebDriverWait(driver,Duration.ofSeconds(60));
 		WebElement elm= wait.until(ExpectedConditions.elementToBeClickable(submit));
 		((JavascriptExecutor)driver).executeScript("arguments[0].click();", elm);
-		
+//		WebElement btn_confirm = wait.until(ExpectedConditions.elementToBeClickable(confirm));
+//		((JavascriptExecutor)driver).executeScript("arguments[0].click();", btn_confirm);
 	}
 	
 }

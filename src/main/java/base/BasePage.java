@@ -29,8 +29,9 @@ public class BasePage {
 	protected void availableElement(WebDriver driver,By locator, String value){
 		WebDriverWait wait = new WebDriverWait(driver,Duration.ofSeconds(20));
 		WebElement elm = wait.until(ExpectedConditions.presenceOfElementLocated(locator));
-		elm.clear();
-		elm.sendKeys(value);
+		WebElement visible_elm= wait.until(ExpectedConditions.visibilityOf(elm));
+		visible_elm.clear();
+		visible_elm.sendKeys(value);
     }
 	
 	protected void selectElement(WebDriver driver,By locator, String option){
