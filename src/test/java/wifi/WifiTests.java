@@ -19,7 +19,7 @@ public class WifiTests extends BaseTests{
         favoritesPage.nextPage();
         WifiPage wifiPage=favoritesPage.clickOnWifiTile();
         // here we set values both or 2
-        WifiBandPage wifi2GBandPage = wifiPage.configWifi2G("2");
+        WifiBandPage wifi2GBandPage = wifiPage.configWifi2G("both");
         wifi2GBandPage.setWifiSSID("REG-ALA-2.4G");
         wifi2GBandPage.setWifiPassword("dridi@1234");
         wifi2GBandPage.setSeperateBands("0");

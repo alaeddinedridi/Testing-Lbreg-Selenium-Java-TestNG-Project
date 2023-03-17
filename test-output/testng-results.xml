@@ -2,24 +2,24 @@
 <testng-results ignored="0" total="1" passed="1" failed="0" skipped="0">
   <reporter-output>
   </reporter-output>
-  <suite started-at="2023-03-14T13:19:13 WAT" name="Default suite" finished-at="2023-03-14T13:19:23 WAT" duration-ms="10288">
+  <suite started-at="2023-03-17T15:49:31 WAT" name="Default suite" finished-at="2023-03-17T15:50:21 WAT" duration-ms="49414">
     <groups>
     </groups>
-    <test started-at="2023-03-14T13:19:13 WAT" name="Default test" finished-at="2023-03-14T13:19:23 WAT" duration-ms="10288">
-      <class name="network.NetworkTests">
-        <test-method is-config="true" signature="setUp()[pri:0, instance:network.NetworkTests@20140db9]" started-at="2023-03-14T13:19:13 WAT" name="setUp" finished-at="2023-03-14T13:19:15 WAT" duration-ms="2315" status="PASS">
+    <test started-at="2023-03-17T15:49:31 WAT" name="Default test" finished-at="2023-03-17T15:50:21 WAT" duration-ms="49414">
+      <class name="wifi.WifiTests">
+        <test-method is-config="true" signature="setUp()[pri:0, instance:wifi.WifiTests@20140db9]" started-at="2023-03-17T15:49:31 WAT" name="setUp" finished-at="2023-03-17T15:49:34 WAT" duration-ms="2740" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- setUp -->
-        <test-method is-config="true" signature="goHome()[pri:0, instance:network.NetworkTests@20140db9]" started-at="2023-03-14T13:19:15 WAT" name="goHome" finished-at="2023-03-14T13:19:16 WAT" duration-ms="812" status="PASS">
+        <test-method is-config="true" signature="goHome()[pri:0, instance:wifi.WifiTests@20140db9]" started-at="2023-03-17T15:49:34 WAT" name="goHome" finished-at="2023-03-17T15:49:35 WAT" duration-ms="668" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- goHome -->
-        <test-method signature="testDHCPConfig()[pri:0, instance:network.NetworkTests@20140db9]" started-at="2023-03-14T13:19:16 WAT" name="testDHCPConfig" finished-at="2023-03-14T13:19:23 WAT" duration-ms="7123" status="PASS">
+        <test-method signature="testWifiConfiguration()[pri:0, instance:wifi.WifiTests@20140db9]" started-at="2023-03-17T15:49:35 WAT" name="testWifiConfiguration" finished-at="2023-03-17T15:50:21 WAT" duration-ms="45949" status="PASS">
           <reporter-output>
           </reporter-output>
-        </test-method> <!-- testDHCPConfig -->
-      </class> <!-- network.NetworkTests -->
+        </test-method> <!-- testWifiConfiguration -->
+      </class> <!-- wifi.WifiTests -->
     </test> <!-- Default test -->
   </suite> <!-- Default suite -->
 </testng-results>

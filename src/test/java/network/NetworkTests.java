@@ -23,7 +23,20 @@ public class NetworkTests extends BaseTests {
         networkPage.setFirstIP("192.168.3.10");
         networkPage.setLastIP("192.168.3.180");
         networkPage.save();
-        
-       
 	}
+	
+	@Test
+	public void testNatPatConfig() {
+		loginPage.setPassword("test1234");
+        FavoritesPage favoritesPage = loginPage.clickLoginButton();
+        assertTrue(favoritesPage.isLoggedin(), "Sorry you are not logged in");
+        LocalNetworkPage localNetworkPage= favoritesPage.doubleNextPage();
+        NetworkPage networkPage= localNetworkPage.clickNetworkTile();
+        networkPage.toFrame();
+        networkPage.setBoardIP("192.168.3.1");
+        networkPage.setFirstIP("192.168.3.10");
+        networkPage.setLastIP("192.168.3.180");
+        networkPage.save();
+	}
+	
 }
