@@ -1,6 +1,7 @@
 package pages;
 
 import java.time.Duration;
+import java.util.List;
 
 import org.openqa.selenium.By;
 import org.openqa.selenium.JavascriptExecutor;
@@ -28,6 +29,8 @@ public class NetworkPage extends BasePage{
 	private By npat_protocol = By.id("protocole");
 	private By npat_create_btn = By.id("submit");
 	private By devices = By.id("equip");
+	private By dns_tab= By.id("tab_information_dns");
+	private By dns_name= By.className("conf-table-row");
 	
 //	private By loader = By.className("loading_screen_spinner");
 	
@@ -76,6 +79,30 @@ public class NetworkPage extends BasePage{
 		}
 		
 		
+	}
+	
+	public void switchToDNS() {
+		try {
+			Thread.sleep(4000);
+			clickElement(driver,dns_tab);
+		} catch (Exception e) {
+			// TODO Auto-generated catch block
+			e.printStackTrace();
+		}
+		
+	}
+	
+	public void addDNS(String name) {
+		WebDriverWait wait = new WebDriverWait(driver,Duration.ofSeconds(20));
+		List<WebElement> dns_list= wait.until(ExpectedConditions.presenceOfAllElementsLocatedBy(dns_name));
+		List<WebElement> dns_rows=null;
+		System.out.println("before loop row");
+		for (WebElement row : dns_list) {
+			System.out.println("for each row : "+ row);
+			dns_rows.add(row.findElement(By.id(row.getAttribute("id")+"_dns_value")));
+			System.out.println("added row");
+		}
+		System.out.println(dns_rows);
 	}
 	
 	public void createRule(String name_option,String name, String int_port, String ext_port, String Protocol_option,String devices_option) {
