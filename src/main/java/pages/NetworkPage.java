@@ -79,13 +79,21 @@ public class NetworkPage extends BasePage{
 	}
 	
 	public void createRule(String name_option,String name, String int_port, String ext_port, String Protocol_option,String devices_option) {
-		selectElement(driver,rule_name_select,name_option);
-		availableElement(driver,rule_name,name);
-		availableElement(driver,npat_ext_port,ext_port);
-		availableElement(driver,npat_int_port,int_port);
-//		selectElement(driver,npat_protocol,Protocol_option);
-//		selectElement(driver,devices,devices_option);
-//		clickElement(driver,npat_create_btn);
+		try {
+			Thread.sleep(4000);
+			selectElement(driver,rule_name_select,name_option);
+			availableElement(driver,rule_name,name);
+			availableElement(driver,npat_ext_port,ext_port);
+			availableElement(driver,npat_int_port,int_port);
+			selectElement(driver,npat_protocol,Protocol_option);
+			selectElement(driver,devices,devices_option);
+			clickElement(driver,npat_create_btn);
+		} catch (InterruptedException e) {
+			
+			e.printStackTrace();
+		}
+		
+		
 	}
 	
 }
