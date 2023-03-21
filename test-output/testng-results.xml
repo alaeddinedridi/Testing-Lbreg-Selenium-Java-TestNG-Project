@@ -2,24 +2,24 @@
 <testng-results ignored="0" total="1" passed="1" failed="0" skipped="0">
   <reporter-output>
   </reporter-output>
-  <suite started-at="2023-03-17T15:49:31 WAT" name="Default suite" finished-at="2023-03-17T15:50:21 WAT" duration-ms="49414">
+  <suite started-at="2023-03-21T14:35:26 WAT" name="Default suite" finished-at="2023-03-21T14:35:41 WAT" duration-ms="14580">
     <groups>
     </groups>
-    <test started-at="2023-03-17T15:49:31 WAT" name="Default test" finished-at="2023-03-17T15:50:21 WAT" duration-ms="49414">
-      <class name="wifi.WifiTests">
-        <test-method is-config="true" signature="setUp()[pri:0, instance:wifi.WifiTests@20140db9]" started-at="2023-03-17T15:49:31 WAT" name="setUp" finished-at="2023-03-17T15:49:34 WAT" duration-ms="2740" status="PASS">
+    <test started-at="2023-03-21T14:35:26 WAT" name="Default test" finished-at="2023-03-21T14:35:41 WAT" duration-ms="14580">
+      <class name="network.NetworkTests">
+        <test-method is-config="true" signature="setUp()[pri:0, instance:network.NetworkTests@20140db9]" started-at="2023-03-21T14:35:26 WAT" name="setUp" finished-at="2023-03-21T14:35:29 WAT" duration-ms="2409" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- setUp -->
-        <test-method is-config="true" signature="goHome()[pri:0, instance:wifi.WifiTests@20140db9]" started-at="2023-03-17T15:49:34 WAT" name="goHome" finished-at="2023-03-17T15:49:35 WAT" duration-ms="668" status="PASS">
+        <test-method is-config="true" signature="goHome()[pri:0, instance:network.NetworkTests@20140db9]" started-at="2023-03-21T14:35:29 WAT" name="goHome" finished-at="2023-03-21T14:35:30 WAT" duration-ms="986" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- goHome -->
-        <test-method signature="testWifiConfiguration()[pri:0, instance:wifi.WifiTests@20140db9]" started-at="2023-03-17T15:49:35 WAT" name="testWifiConfiguration" finished-at="2023-03-17T15:50:21 WAT" duration-ms="45949" status="PASS">
+        <test-method signature="testNATPATConfig()[pri:0, instance:network.NetworkTests@20140db9]" started-at="2023-03-21T14:35:30 WAT" name="testNATPATConfig" finished-at="2023-03-21T14:35:41 WAT" duration-ms="11140" status="PASS">
           <reporter-output>
           </reporter-output>
-        </test-method> <!-- testWifiConfiguration -->
-      </class> <!-- wifi.WifiTests -->
+        </test-method> <!-- testNATPATConfig -->
+      </class> <!-- network.NetworkTests -->
     </test> <!-- Default test -->
   </suite> <!-- Default suite -->
 </testng-results>

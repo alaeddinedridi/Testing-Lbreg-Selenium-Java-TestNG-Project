@@ -20,7 +20,16 @@ public class NetworkPage extends BasePage{
 	private By last_IP = By.id("ipEnd");
 	private By submit = By.id("submit");
 	private By confirm = By.id("popup_confirm_mod_submit");
+	private By npat_tab= By.id("tab_information_natpat");
+	private By rule_name_select = By.id("natFTP");
+	private By rule_name = By.id("natFTP_alt");
+	private By npat_int_port = By.id("natPortInt");
+	private By npat_ext_port = By.id("natPortExt");
+	private By npat_protocol = By.id("protocole");
+	private By npat_create_btn = By.id("submit");
+	private By devices = By.id("equip");
 	
+//	private By loader = By.className("loading_screen_spinner");
 	
 	public NetworkPage(WebDriver driver) {
 		this.driver=driver;
@@ -47,9 +56,36 @@ public class NetworkPage extends BasePage{
 	public void save() {
 		WebDriverWait wait = new WebDriverWait(driver,Duration.ofSeconds(60));
 		WebElement elm= wait.until(ExpectedConditions.elementToBeClickable(submit));
-		((JavascriptExecutor)driver).executeScript("arguments[0].click();", elm);
-//		WebElement btn_confirm = wait.until(ExpectedConditions.elementToBeClickable(confirm));
-//		((JavascriptExecutor)driver).executeScript("arguments[0].click();", btn_confirm);
+		if (elm.isEnabled()) {
+			((JavascriptExecutor)driver).executeScript("arguments[0].click();", elm);			
+		}else {
+			System.out.println("elm not enabled");
+		}
+		WebElement btn_confirm = wait.until(ExpectedConditions.elementToBeClickable(confirm));
+		((JavascriptExecutor)driver).executeScript("arguments[0].click();", btn_confirm);
+	}
+	
+	
+	public void switchToNatPat() {
+		try {
+			Thread.sleep(4000);
+			clickElement(driver,npat_tab);
+		} catch (Exception e) {
+			// TODO Auto-generated catch block
+			e.printStackTrace();
+		}
+		
+		
+	}
+	
+	public void createRule(String name_option,String name, String int_port, String ext_port, String Protocol_option,String devices_option) {
+		selectElement(driver,rule_name_select,name_option);
+		availableElement(driver,rule_name,name);
+		availableElement(driver,npat_ext_port,ext_port);
+		availableElement(driver,npat_int_port,int_port);
+//		selectElement(driver,npat_protocol,Protocol_option);
+//		selectElement(driver,devices,devices_option);
+//		clickElement(driver,npat_create_btn);
 	}
 	
 }

@@ -20,8 +20,20 @@ public class BasePage {
     private By left_arrow = By.xpath("//div[contains(@class, 'navarrow left')]");
     private By frame= By.id("iframeapp");
     
+    
+//    protected boolean isLoading(WebDriver driver, By locator){
+//    	WebElement elm = driver.findElement(locator);
+//    	WebDriverWait wait = new WebDriverWait(driver,Duration.ofSeconds(20));
+//    	wait.until(ExpectedConditions.visibilityOf(elm));
+//    	System.out.println("loading");
+//		wait.until(ExpectedConditions.invisibilityOf(elm));
+//		System.out.println("loaded");
+//		return true;
+//    }
+    
+    
 	protected void clickElement(WebDriver driver, By locator){
-		WebDriverWait wait = new WebDriverWait(driver,Duration.ofSeconds(20));
+		WebDriverWait wait = new WebDriverWait(driver,Duration.ofSeconds(30));
 		WebElement elm= wait.until(ExpectedConditions.elementToBeClickable(locator));
         elm.click();
     }
