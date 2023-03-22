@@ -35,6 +35,7 @@ public class NetworkPage extends BasePage{
 	private By dns_tab= By.id("tab_information_dns");
 	private By dns_row= By.className("conf-table-row");
 	private By static_devices_list= By.id("tools");
+	private By static_dhcp_btn=By.id("add");
 //	private By loader = By.className("loading_screen_spinner");
 	
 	public NetworkPage(WebDriver driver) {
@@ -80,7 +81,9 @@ public class NetworkPage extends BasePage{
 			List<WebElement> devices = new Select(wait.until(ExpectedConditions.presenceOfElementLocated(static_devices_list))).getOptions();
 			System.out.println("devices are : "+devices);
 			for (int i=0;i<devices.size()-1;i++) {
-				static_devices.add(devices.get(i).getText());
+//				static_devices.add(devices.get(i).getText());
+				selectElement(driver,static_devices_list,devices.get(i).getText());
+				clickElement(driver, static_dhcp_btn);
 			}
 			
 			System.out.println(static_devices);

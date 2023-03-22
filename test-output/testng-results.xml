@@ -2,20 +2,20 @@
 <testng-results ignored="0" total="1" passed="1" failed="0" skipped="0">
   <reporter-output>
   </reporter-output>
-  <suite started-at="2023-03-22T09:12:48 WAT" name="Default suite" finished-at="2023-03-22T09:13:06 WAT" duration-ms="17780">
+  <suite started-at="2023-03-22T09:32:49 WAT" name="Default suite" finished-at="2023-03-22T09:33:05 WAT" duration-ms="16462">
     <groups>
     </groups>
-    <test started-at="2023-03-22T09:12:48 WAT" name="Default test" finished-at="2023-03-22T09:13:06 WAT" duration-ms="17780">
+    <test started-at="2023-03-22T09:32:49 WAT" name="Default test" finished-at="2023-03-22T09:33:05 WAT" duration-ms="16462">
       <class name="network.NetworkTests">
-        <test-method is-config="true" signature="setUp()[pri:0, instance:network.NetworkTests@20140db9]" started-at="2023-03-22T09:12:48 WAT" name="setUp" finished-at="2023-03-22T09:12:51 WAT" duration-ms="2592" status="PASS">
+        <test-method is-config="true" signature="setUp()[pri:0, instance:network.NetworkTests@20140db9]" started-at="2023-03-22T09:32:49 WAT" name="setUp" finished-at="2023-03-22T09:32:52 WAT" duration-ms="3192" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- setUp -->
-        <test-method is-config="true" signature="goHome()[pri:0, instance:network.NetworkTests@20140db9]" started-at="2023-03-22T09:12:51 WAT" name="goHome" finished-at="2023-03-22T09:12:51 WAT" duration-ms="640" status="PASS">
+        <test-method is-config="true" signature="goHome()[pri:0, instance:network.NetworkTests@20140db9]" started-at="2023-03-22T09:32:52 WAT" name="goHome" finished-at="2023-03-22T09:32:53 WAT" duration-ms="1121" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- goHome -->
-        <test-method signature="testDHCPConfig()[pri:0, instance:network.NetworkTests@20140db9]" started-at="2023-03-22T09:12:51 WAT" name="testDHCPConfig" finished-at="2023-03-22T09:13:06 WAT" duration-ms="14504" status="PASS">
+        <test-method signature="testDHCPConfig()[pri:0, instance:network.NetworkTests@20140db9]" started-at="2023-03-22T09:32:53 WAT" name="testDHCPConfig" finished-at="2023-03-22T09:33:05 WAT" duration-ms="12101" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- testDHCPConfig -->
