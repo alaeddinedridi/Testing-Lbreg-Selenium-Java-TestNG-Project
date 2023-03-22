@@ -25,6 +25,7 @@ public class NetworkPage extends BasePage{
 	private By submit = By.id("submit");
 	private By confirm = By.id("popup_confirm_mod_submit");
 	private By npat_tab= By.id("tab_information_natpat");
+	private By dyndns_tab = By.id("tab_information_dyndns");
 	private By rule_name_select = By.id("natFTP");
 	private By rule_name = By.id("natFTP_alt");
 	private By npat_int_port = By.id("natPortInt");
@@ -36,6 +37,11 @@ public class NetworkPage extends BasePage{
 	private By dns_row= By.className("conf-table-row");
 	private By static_devices_list= By.id("tools");
 	private By static_dhcp_btn=By.id("add");
+	private By dyndns_type=By.id("type");
+	private By dyndns_hostname = By.id("hostName");
+	private By dyndns_user = By.id("mail");
+	private By dyndns_psw = By.id("password");
+	private By dyndns_create = By.id("submit");
 //	private By loader = By.className("loading_screen_spinner");
 	
 	public NetworkPage(WebDriver driver) {
@@ -93,10 +99,19 @@ public class NetworkPage extends BasePage{
 		
 	}
 	
-	public void switchToNatPat() {
+	public void switchTab(String tab_name) {
 		try {
 			Thread.sleep(4000);
-			clickElement(driver,npat_tab);
+			if (tab_name == "npat") {
+				clickElement(driver,npat_tab);
+			}else if (tab_name == "dns") {
+				clickElement(driver,dns_tab);
+			}else if (tab_name == "dyndns") {
+				clickElement(driver,dyndns_tab);
+			}
+			
+			
+			
 		} catch (Exception e) {
 			// TODO Auto-generated catch block
 			e.printStackTrace();
@@ -105,27 +120,21 @@ public class NetworkPage extends BasePage{
 		
 	}
 	
-	public void switchToDNS() {
-		try {
-			Thread.sleep(4000);
-			clickElement(driver,dns_tab);
-		} catch (Exception e) {
-			// TODO Auto-generated catch block
-			e.printStackTrace();
-		}
-		
-	}
+	
+	
 	
 	public void addDNS(String name) {
 		try {
 			Thread.sleep(2000);
 			WebDriverWait wait = new WebDriverWait(driver,Duration.ofSeconds(20));
 			List<WebElement> dns_list= wait.until(ExpectedConditions.presenceOfAllElementsLocatedBy(dns_row));
-			List<WebElement> dns_rows=new ArrayList<WebElement>();
+			List<WebElement> dns_btns=new ArrayList<WebElement>();
 			List<String> ids = new ArrayList<String>();
 			for (int i=1;i<dns_list.size();i++) {
 				ids.add(dns_list.get(i).getAttribute("id"));
 			}
+			
+			
 			//remove empty elements
 			ids.removeAll(Arrays.asList(""));
 			
@@ -136,7 +145,6 @@ public class NetworkPage extends BasePage{
 				availableElement(driver,dns_name_field,id);
 			}
 		} catch (InterruptedException e) {
-			// TODO Auto-generated catch block
 			e.printStackTrace();
 		}
 		
@@ -158,6 +166,14 @@ public class NetworkPage extends BasePage{
 		}
 		
 		
+	}
+	
+	public void createDyndns(String domain_name,String user, String password) {
+		selectElement(driver,dyndns_type,"dyndns");
+		availableElement(driver,dyndns_hostname,domain_name);
+		availableElement(driver,dyndns_user,user);
+		availableElement(driver,dyndns_psw,password);
+		clickElement(driver,dyndns_create);
 	}
 	
 }
