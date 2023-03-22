@@ -6,7 +6,7 @@
       <class name="network.NetworkTests">
         <methods>
           <include name="goHome"/>
-          <include name="testDNSConfig"/>
+          <include name="testDHCPConfig"/>
           <include name="setUp"/>
         </methods>
       </class> <!-- network.NetworkTests -->

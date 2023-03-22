@@ -11,6 +11,7 @@ import org.openqa.selenium.WebDriver;
 import org.openqa.selenium.WebElement;
 import org.openqa.selenium.interactions.Actions;
 import org.openqa.selenium.support.ui.ExpectedConditions;
+import org.openqa.selenium.support.ui.Select;
 import org.openqa.selenium.support.ui.WebDriverWait;
 
 import base.BasePage;
@@ -33,7 +34,7 @@ public class NetworkPage extends BasePage{
 	private By devices = By.id("equip");
 	private By dns_tab= By.id("tab_information_dns");
 	private By dns_row= By.className("conf-table-row");
-	
+	private By static_devices_list= By.id("tools");
 //	private By loader = By.className("loading_screen_spinner");
 	
 	public NetworkPage(WebDriver driver) {
@@ -70,6 +71,24 @@ public class NetworkPage extends BasePage{
 		((JavascriptExecutor)driver).executeScript("arguments[0].click();", btn_confirm);
 	}
 	
+	public void addDHCPStatic() {
+		try {
+			Thread.sleep(5000);
+			List<String> static_devices= new ArrayList<String>();
+			WebDriverWait wait = new WebDriverWait(driver,Duration.ofSeconds(60));
+			
+			List<WebElement> devices = new Select(wait.until(ExpectedConditions.presenceOfElementLocated(static_devices_list))).getOptions();
+			System.out.println("devices are : "+devices);
+			for (int i=0;i<devices.size()-1;i++) {
+				static_devices.add(devices.get(i).getText());
+			}
+			
+			System.out.println(static_devices);
+		} catch (InterruptedException e) {
+			e.printStackTrace();
+		}
+		
+	}
 	
 	public void switchToNatPat() {
 		try {
