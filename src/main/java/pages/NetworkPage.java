@@ -1,6 +1,8 @@
 package pages;
 
 import java.time.Duration;
+import java.util.ArrayList;
+import java.util.Arrays;
 import java.util.List;
 
 import org.openqa.selenium.By;
@@ -30,7 +32,7 @@ public class NetworkPage extends BasePage{
 	private By npat_create_btn = By.id("submit");
 	private By devices = By.id("equip");
 	private By dns_tab= By.id("tab_information_dns");
-	private By dns_name= By.className("conf-table-row");
+	private By dns_row= By.className("conf-table-row");
 	
 //	private By loader = By.className("loading_screen_spinner");
 	
@@ -93,16 +95,29 @@ public class NetworkPage extends BasePage{
 	}
 	
 	public void addDNS(String name) {
-		WebDriverWait wait = new WebDriverWait(driver,Duration.ofSeconds(20));
-		List<WebElement> dns_list= wait.until(ExpectedConditions.presenceOfAllElementsLocatedBy(dns_name));
-		List<WebElement> dns_rows=null;
-		System.out.println("before loop row");
-		for (WebElement row : dns_list) {
-			System.out.println("for each row : "+ row);
-			dns_rows.add(row.findElement(By.id(row.getAttribute("id")+"_dns_value")));
-			System.out.println("added row");
+		try {
+			Thread.sleep(2000);
+			WebDriverWait wait = new WebDriverWait(driver,Duration.ofSeconds(20));
+			List<WebElement> dns_list= wait.until(ExpectedConditions.presenceOfAllElementsLocatedBy(dns_row));
+			List<WebElement> dns_rows=new ArrayList<WebElement>();
+			List<String> ids = new ArrayList<String>();
+			for (int i=1;i<dns_list.size();i++) {
+				ids.add(dns_list.get(i).getAttribute("id"));
+			}
+			//remove empty elements
+			ids.removeAll(Arrays.asList(""));
+			
+			for (String id : ids) {
+				By dns_name_field = By.id(id+"_dns_value");
+				System.out.println(dns_name_field);
+				System.out.println("before checking the elm");
+				availableElement(driver,dns_name_field,id);
+			}
+		} catch (InterruptedException e) {
+			// TODO Auto-generated catch block
+			e.printStackTrace();
 		}
-		System.out.println(dns_rows);
+		
 	}
 	
 	public void createRule(String name_option,String name, String int_port, String ext_port, String Protocol_option,String devices_option) {
