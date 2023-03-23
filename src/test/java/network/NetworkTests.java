@@ -15,9 +15,6 @@ public class NetworkTests extends BaseTests {
 	
 //	@Test
 //	public void testDHCPConfig() {
-//		loginPage.setPassword("test1234");
-//        FavoritesPage favoritesPage = loginPage.clickLoginButton();
-//        assertTrue(favoritesPage.isLoggedin(), "Sorry you are not logged in");
 //        LocalNetworkPage localNetworkPage= favoritesPage.doubleNextPage();
 //        NetworkPage networkPage= localNetworkPage.clickNetworkTile();
 //        networkPage.toFrame();
@@ -30,9 +27,6 @@ public class NetworkTests extends BaseTests {
 	
 //	@Test
 //	public void testNATPATConfig() {
-//		loginPage.setPassword("test1234");
-//        FavoritesPage favoritesPage = loginPage.clickLoginButton();
-//        assertTrue(favoritesPage.isLoggedin(), "Sorry you are not logged in");
 //        LocalNetworkPage localNetworkPage= favoritesPage.doubleNextPage();
 //        NetworkPage networkPage= localNetworkPage.clickNetworkTile();
 //        networkPage.toFrame();
@@ -42,9 +36,6 @@ public class NetworkTests extends BaseTests {
 //	
 //	@Test
 //	public void testDNSConfig() {
-//		loginPage.setPassword("test1234");
-//        FavoritesPage favoritesPage = loginPage.clickLoginButton();
-//        assertTrue(favoritesPage.isLoggedin(), "Sorry you are not logged in");
 //        LocalNetworkPage localNetworkPage= favoritesPage.doubleNextPage();
 //        NetworkPage networkPage= localNetworkPage.clickNetworkTile();
 //        networkPage.toFrame();
@@ -55,9 +46,6 @@ public class NetworkTests extends BaseTests {
 
 	@Test
 	public void testDynDNSConfig() {
-		loginPage.setPassword("test1234");
-        FavoritesPage favoritesPage = loginPage.clickLoginButton();
-        assertTrue(favoritesPage.isLoggedin(), "Sorry you are not logged in");
         LocalNetworkPage localNetworkPage= favoritesPage.doubleNextPage();
         NetworkPage networkPage= localNetworkPage.clickNetworkTile();
         networkPage.toFrame();

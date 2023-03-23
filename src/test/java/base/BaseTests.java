@@ -1,5 +1,7 @@
 package base;
 
+import static org.testng.Assert.assertTrue;
+
 import java.time.Duration;
 import java.util.concurrent.TimeUnit;
 
@@ -18,7 +20,7 @@ public class BaseTests {
 
     private WebDriver driver;
     protected LoginPage loginPage;
-
+    protected FavoritesPage favoritesPage;
     @BeforeClass
     public void setUp(){
         WebDriverManager.chromedriver().setup();		
@@ -32,6 +34,9 @@ public class BaseTests {
     public void goHome(){
         driver.get("http://192.168.1.1/");
         loginPage = new LoginPage(driver);
+        loginPage.setPassword("test1234");
+        favoritesPage = loginPage.clickLoginButton();
+        assertTrue(favoritesPage.isLoggedin(), "Sorry you are not logged in");
     }
 
 //    @AfterClass

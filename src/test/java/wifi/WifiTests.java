@@ -13,9 +13,7 @@ public class WifiTests extends BaseTests{
 	
 	@Test
     public void testWifiConfiguration(){
-        loginPage.setPassword("test1234");
-        FavoritesPage favoritesPage = loginPage.clickLoginButton();
-        assertTrue(favoritesPage.isLoggedin(), "Sorry you are not logged in");
+      
         favoritesPage.nextPage();
         WifiPage wifiPage=favoritesPage.clickOnWifiTile();
         // here we set values both or 2
