@@ -137,12 +137,23 @@ public class NetworkPage extends BasePage{
 			
 			//remove empty elements
 			ids.removeAll(Arrays.asList(""));
-			
-			for (String id : ids) {
-				By dns_name_field = By.id(id+"_dns_value");
+			int i =0;
+			while (i < ids.size()) {
+//			for (String id : ids) {
+				By dns_name_field = By.id(ids.get(i)+"_dns_value");
+				By dns_entry = By.id(ids.get(i));
+				//example of xpath
+				//By.xpath("//table[@id='id']//tr[last()]//td[last()]");
+				
 				System.out.println(dns_name_field);
 				System.out.println("before checking the elm");
-				availableElement(driver,dns_name_field,id);
+				availableElement(driver,dns_name_field,ids.get(i));
+				
+				WebElement save_dns = availableElement(driver, dns_entry, "none").findElement(By.xpath("//td[last()]//span[contains(@class, 'save')]"));
+				save_dns.click();
+				System.out.println("enregistrer for "+dns_entry+" :"+save_dns);
+				Thread.sleep(3000);
+				i+=1;
 			}
 		} catch (InterruptedException e) {
 			e.printStackTrace();

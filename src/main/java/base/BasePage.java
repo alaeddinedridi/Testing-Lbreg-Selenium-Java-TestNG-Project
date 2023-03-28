@@ -32,18 +32,23 @@ public class BasePage {
 //    }
     
     
-	protected void clickElement(WebDriver driver, By locator){
+	protected WebElement clickElement(WebDriver driver, By locator){
 		WebDriverWait wait = new WebDriverWait(driver,Duration.ofSeconds(30));
 		WebElement elm= wait.until(ExpectedConditions.elementToBeClickable(locator));
         elm.click();
+        return elm;
     }
 	
-	protected void availableElement(WebDriver driver,By locator, String value){
+	protected WebElement availableElement(WebDriver driver,By locator, String value){
 		WebDriverWait wait = new WebDriverWait(driver,Duration.ofSeconds(20));
 		WebElement elm = wait.until(ExpectedConditions.presenceOfElementLocated(locator));
 		WebElement visible_elm= wait.until(ExpectedConditions.visibilityOf(elm));
-		visible_elm.clear();
-		visible_elm.sendKeys(value);
+		if (value!= "none") {
+			visible_elm.clear();
+			visible_elm.sendKeys(value);
+		}
+		
+		return visible_elm;
     }
 	
 	protected void selectElement(WebDriver driver,By locator, String option){

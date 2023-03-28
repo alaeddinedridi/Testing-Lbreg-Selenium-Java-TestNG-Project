@@ -11,17 +11,20 @@ import org.openqa.selenium.chrome.ChromeOptions;
 import org.testng.annotations.AfterClass;
 import org.testng.annotations.BeforeClass;
 import org.testng.annotations.BeforeMethod;
+import org.testng.annotations.BeforeTest;
 
 import io.github.bonigarcia.wdm.WebDriverManager;
 import pages.FavoritesPage;
 import pages.LoginPage;
+import pages.NetworkPage;
 
 public class BaseTests {
 
     private WebDriver driver;
     protected LoginPage loginPage;
     protected FavoritesPage favoritesPage;
-    @BeforeClass
+    protected NetworkPage networkPage;
+    @BeforeTest
     public void setUp(){
         WebDriverManager.chromedriver().setup();		
         ChromeOptions options = new ChromeOptions();
@@ -30,7 +33,7 @@ public class BaseTests {
 //		driver.manage().timeouts().implicitlyWait(Duration.ofSeconds(10));
     }
 
-    @BeforeMethod
+    @BeforeClass
     public void goHome(){
         driver.get("http://192.168.1.1/");
         loginPage = new LoginPage(driver);
