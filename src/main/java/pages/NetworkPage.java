@@ -4,14 +4,17 @@ import java.time.Duration;
 import java.util.ArrayList;
 import java.util.Arrays;
 import java.util.List;
+import java.util.NoSuchElementException;
 
 import org.openqa.selenium.By;
 import org.openqa.selenium.JavascriptExecutor;
 import org.openqa.selenium.WebDriver;
 import org.openqa.selenium.WebElement;
-import org.openqa.selenium.interactions.Actions;
+import org.openqa.selenium.support.ui.ExpectedCondition;
 import org.openqa.selenium.support.ui.ExpectedConditions;
+import org.openqa.selenium.support.ui.FluentWait;
 import org.openqa.selenium.support.ui.Select;
+import org.openqa.selenium.support.ui.Wait;
 import org.openqa.selenium.support.ui.WebDriverWait;
 
 import base.BasePage;
@@ -42,7 +45,7 @@ public class NetworkPage extends BasePage{
 	private By dyndns_user = By.id("mail");
 	private By dyndns_psw = By.id("password");
 	private By dyndns_create = By.id("submit");
-//	private By loader = By.className("loading_screen_spinner");
+	private By loader = By.className("loading_screen");
 	
 	public NetworkPage(WebDriver driver) {
 		this.driver=driver;
@@ -137,23 +140,42 @@ public class NetworkPage extends BasePage{
 			
 			//remove empty elements
 			ids.removeAll(Arrays.asList(""));
-			int i =0;
-			while (i < ids.size()) {
-//			for (String id : ids) {
-				By dns_name_field = By.id(ids.get(i)+"_dns_value");
-				By dns_entry = By.id(ids.get(i));
+			
+			for (String id : ids) {
+				
+				By dns_name_field = By.id(id+"_dns_value");
+				By dns_entry = By.id(id);
 				//example of xpath
 				//By.xpath("//table[@id='id']//tr[last()]//td[last()]");
 				
 				System.out.println(dns_name_field);
 				System.out.println("before checking the elm");
-				availableElement(driver,dns_name_field,ids.get(i));
+				if (availableElement(driver,dns_name_field,id).getText().length()>0) {
+					continue;
+				}
 				
 				WebElement save_dns = availableElement(driver, dns_entry, "none").findElement(By.xpath("//td[last()]//span[contains(@class, 'save')]"));
 				save_dns.click();
+				
+				//selenium cannot find elements with display none so we use javascript
+				
+//				WebDriverWait waitDriver = new WebDriverWait(driver,Duration.ofSeconds(20));
+//
+//				waitDriver.until(new ExpectedCondition<Boolean>() {
+//				    public Boolean apply(WebDriver driver) {
+//				    	WebElement loader_elm=availableElement(driver, loader, "none");
+//				    	JavascriptExecutor je = (JavascriptExecutor)driver;
+//				    	Object style=je.executeScript("return arguments[0].getAttribute('style');", loader_elm);
+//				    	System.out.println("style value of the element is "+style);
+//				        if(style.equals("display: none;"))
+//				            return true;
+//				        else
+//				            return false;
+//				    }
+//				});
+				
 				System.out.println("enregistrer for "+dns_entry+" :"+save_dns);
-				Thread.sleep(3000);
-				i+=1;
+				
 			}
 		} catch (InterruptedException e) {
 			e.printStackTrace();
