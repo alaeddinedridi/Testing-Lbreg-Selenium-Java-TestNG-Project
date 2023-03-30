@@ -3,13 +3,13 @@
 <suite name="Failed suite [Default suite]" guice-stage="DEVELOPMENT">
   <test thread-count="5" name="Default test(failed)">
     <classes>
-      <class name="network.NetworkTests">
+      <class name="network.FirewallTests">
         <methods>
           <include name="goHome"/>
-          <include name="testDNSConfig"/>
+          <include name="testSecurityLevel"/>
           <include name="setUp"/>
         </methods>
-      </class> <!-- network.NetworkTests -->
+      </class> <!-- network.FirewallTests -->
     </classes>
   </test> <!-- Default test(failed) -->
 </suite> <!-- Failed suite [Default suite] -->
