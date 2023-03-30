@@ -8,6 +8,7 @@
           <include name="goHome"/>
           <include name="testSecurityLevel"/>
           <include name="setUp"/>
+          <include name="testAddRules"/>
         </methods>
       </class> <!-- network.FirewallTests -->
     </classes>

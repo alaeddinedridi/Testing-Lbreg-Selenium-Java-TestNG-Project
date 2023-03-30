@@ -9,15 +9,23 @@ import pages.NetworkPage;
 
 public class FirewallTests extends BaseTests {
 
+	FirewallPage firewallPage;
+		
+	@Test(priority = 1)
+	public void testSecurityLevel() {
+		LocalNetworkPage localNetworkPage= favoritesPage.doubleNextPage();
+		firewallPage= localNetworkPage.clickFirewallTile();
+		firewallPage.toFrame();
+		firewallPage.chooseSecurityLevel("custom");
+		firewallPage.saveSecLevel();
+		firewallPage.goBack();
+		localNetworkPage.clickFirewallTile();
+	}
 	
-@Test
-public void testSecurityLevel() {
-	LocalNetworkPage localNetworkPage= favoritesPage.doubleNextPage();
-	FirewallPage firewallPage= localNetworkPage.clickFirewallTile();
-	firewallPage.toFrame();
-	firewallPage.chooseSecurityLevel("custom");
-	firewallPage.saveSecLevel();
 	
-}
-
+	@Test(priority = 2,dependsOnMethods = { "testSecurityLevel" })
+	public void testAddRules() {
+		firewallPage.accessRulesPage();
+	}
+	
 }

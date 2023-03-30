@@ -15,6 +15,7 @@ import org.testng.annotations.BeforeTest;
 
 import io.github.bonigarcia.wdm.WebDriverManager;
 import pages.FavoritesPage;
+import pages.FirewallPage;
 import pages.LoginPage;
 import pages.NetworkPage;
 
@@ -24,6 +25,11 @@ public class BaseTests {
     protected LoginPage loginPage;
     protected FavoritesPage favoritesPage;
     protected NetworkPage networkPage;
+    protected FirewallPage firewallPage;
+    
+    
+    
+    
     @BeforeTest
     public void setUp(){
         WebDriverManager.chromedriver().setup();		
