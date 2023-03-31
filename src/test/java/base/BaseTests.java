@@ -2,13 +2,20 @@ package base;
 
 import static org.testng.Assert.assertTrue;
 
+import java.io.File;
+import java.io.IOException;
 import java.time.Duration;
 import java.util.concurrent.TimeUnit;
 
+import org.apache.commons.io.FileUtils;
+import org.openqa.selenium.OutputType;
+import org.openqa.selenium.TakesScreenshot;
 import org.openqa.selenium.WebDriver;
 import org.openqa.selenium.chrome.ChromeDriver;
 import org.openqa.selenium.chrome.ChromeOptions;
+import org.testng.ITestResult;
 import org.testng.annotations.AfterClass;
+import org.testng.annotations.AfterMethod;
 import org.testng.annotations.BeforeClass;
 import org.testng.annotations.BeforeMethod;
 import org.testng.annotations.BeforeTest;
@@ -36,6 +43,7 @@ public class BaseTests {
         ChromeOptions options = new ChromeOptions();
         options.addArguments("--remote-allow-origins=*");
 		driver = new ChromeDriver(options);
+		
 //		driver.manage().timeouts().implicitlyWait(Duration.ofSeconds(10));
     }
 
@@ -48,6 +56,16 @@ public class BaseTests {
         assertTrue(favoritesPage.isLoggedin(), "Sorry you are not logged in");
     }
 
+    @AfterMethod
+    public void takeScreenshot(ITestResult result) {
+    	try {
+			File scrFile = ((TakesScreenshot)driver).getScreenshotAs(OutputType.FILE);
+			FileUtils.copyFile(scrFile, new File("C:\\Users\\aladdine.dridi\\eclipse-workspace\\Reglisse\\src\\main\\resources\\screenshots\\"+result.getName()+".png"));
+		} catch (IOException e) {
+			e.printStackTrace();
+		}
+    }
+    
 //    @AfterClass
 //    public void tearDown(){
 //        driver.quit();

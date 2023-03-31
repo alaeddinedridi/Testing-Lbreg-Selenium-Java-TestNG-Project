@@ -1,29 +1,36 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<testng-results ignored="0" total="2" passed="2" failed="0" skipped="0">
+<testng-results ignored="0" total="1" passed="1" failed="0" skipped="0">
   <reporter-output>
   </reporter-output>
-  <suite started-at="2023-03-31T09:07:22 WAT" name="Default suite" finished-at="2023-03-31T09:07:40 WAT" duration-ms="18256">
+  <suite started-at="2023-03-31T12:20:18 WAT" name="Default suite" finished-at="2023-03-31T12:21:20 WAT" duration-ms="61877">
     <groups>
     </groups>
-    <test started-at="2023-03-31T09:07:22 WAT" name="Default test" finished-at="2023-03-31T09:07:40 WAT" duration-ms="18256">
-      <class name="network.FirewallTests">
-        <test-method is-config="true" signature="setUp()[pri:0, instance:network.FirewallTests@1e6a3214]" started-at="2023-03-31T09:07:22 WAT" name="setUp" finished-at="2023-03-31T09:07:24 WAT" duration-ms="2292" status="PASS">
+    <test started-at="2023-03-31T12:20:18 WAT" name="Default test" finished-at="2023-03-31T12:21:20 WAT" duration-ms="61877">
+      <class name="wifi.WifiTests">
+        <test-method is-config="true" signature="setUp()[pri:0, instance:wifi.WifiTests@1ffaf86]" started-at="2023-03-31T12:20:18 WAT" name="setUp" finished-at="2023-03-31T12:20:21 WAT" duration-ms="3055" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- setUp -->
-        <test-method is-config="true" signature="goHome()[pri:0, instance:network.FirewallTests@1e6a3214]" started-at="2023-03-31T09:07:24 WAT" name="goHome" finished-at="2023-03-31T09:07:29 WAT" duration-ms="4596" status="PASS">
+        <test-method is-config="true" signature="goHome()[pri:0, instance:wifi.WifiTests@1ffaf86]" started-at="2023-03-31T12:20:21 WAT" name="goHome" finished-at="2023-03-31T12:20:29 WAT" duration-ms="8041" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- goHome -->
-        <test-method signature="testSecurityLevel()[pri:1, instance:network.FirewallTests@1e6a3214]" started-at="2023-03-31T09:07:29 WAT" name="testSecurityLevel" finished-at="2023-03-31T09:07:35 WAT" duration-ms="6028" status="PASS">
+        <test-method signature="testWifiConfiguration()[pri:0, instance:wifi.WifiTests@1ffaf86]" started-at="2023-03-31T12:20:29 WAT" name="testWifiConfiguration" finished-at="2023-03-31T12:21:20 WAT" duration-ms="50591" status="PASS">
           <reporter-output>
           </reporter-output>
-        </test-method> <!-- testSecurityLevel -->
-        <test-method signature="testAddRules()[pri:2, instance:network.FirewallTests@1e6a3214]" started-at="2023-03-31T09:07:35 WAT" name="testAddRules" finished-at="2023-03-31T09:07:40 WAT" depends-on-methods="network.FirewallTests.testSecurityLevel" duration-ms="5296" status="PASS">
+        </test-method> <!-- testWifiConfiguration -->
+        <test-method is-config="true" signature="takeScreenshot(org.testng.ITestResult)[pri:0, instance:wifi.WifiTests@1ffaf86]" started-at="2023-03-31T12:21:20 WAT" name="takeScreenshot" finished-at="2023-03-31T12:21:20 WAT" duration-ms="142" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=testWifiConfiguration status=SUCCESS method=WifiTests.testWifiConfiguration()[pri:0, instance:wifi.WifiTests@1ffaf86] output={null}]]]>
+              </value>
+            </param>
+          </params>
           <reporter-output>
           </reporter-output>
-        </test-method> <!-- testAddRules -->
-      </class> <!-- network.FirewallTests -->
+        </test-method> <!-- takeScreenshot -->
+      </class> <!-- wifi.WifiTests -->
     </test> <!-- Default test -->
   </suite> <!-- Default suite -->
 </testng-results>
