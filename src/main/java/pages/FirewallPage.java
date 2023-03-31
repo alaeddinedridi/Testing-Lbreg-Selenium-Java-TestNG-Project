@@ -1,8 +1,11 @@
 package pages;
 
 import org.openqa.selenium.By;
+import org.openqa.selenium.JavascriptExecutor;
 import org.openqa.selenium.WebDriver;
+import org.openqa.selenium.WebElement;
 import org.openqa.selenium.interactions.Actions;
+import org.openqa.selenium.support.ui.ExpectedConditions;
 
 import base.BasePage;
 
@@ -12,6 +15,19 @@ public class FirewallPage extends BasePage{
 	By saveLevelBtn = By.xpath("//input[@id='submit']");
 	By customRulesLink = By.id("customLink");
 	By returnBtn = By.id("app_close");
+	By addRuleLink = By.id("addRules_ipv4");
+	
+	By ruleName = By.id("application");
+	By protocol = By.id("prococole");
+	By IPSource = By.id("IPsource");
+	By sourceMask = By.id("maskSource");
+	By sourcePort = By.id("portSource");
+	By IPDest = By.id("IPdest");
+	By destMask = By.id("maskDest");
+	By destPort = By.id("portDest");
+	By action = By.id("action");
+	By saveRuleBtn = By.id("popup_confirm_submit");
+	
 	
 	
 	public FirewallPage(WebDriver driver) {
@@ -33,13 +49,38 @@ public class FirewallPage extends BasePage{
 	}
 	
 	public void accessRulesPage() {
+		
 		clickElement(driver, customRulesLink);
 //		try {
 //			Thread.sleep(3000);
-//			new Actions(driver).moveToElement(availableElement(driver,customRulesLink,"none")).click().build().perform();
+//			WebElement elm = availableElement(driver,customRulesLink,"none");
+//			new Actions(driver).moveToElement(elm).click().build().perform();
 //		} catch (InterruptedException e) {
 //			e.printStackTrace();
 //		}
+//		
+//		((JavascriptExecutor)driver).executeScript("arguments[0].click();", clickElement(driver, customRulesLink));
+		
+	}
+	
+	public void addIPv4Rule(String name,String protocol,String IPSource, String sMask, String sPort, String IPDest, String dMask, String dPort,String action) {
+		try {
+			Thread.sleep(3000);
+			clickElement(driver, addRuleLink);
+			availableElement(driver, ruleName, name);
+			selectElement(driver, this.protocol, protocol);
+			availableElement(driver, this.IPSource, IPSource);
+			availableElement(driver, sourceMask, sMask);
+			availableElement(driver, sourcePort, sPort);
+			availableElement(driver, this.IPDest, IPDest);
+			availableElement(driver, destMask, dMask);
+			availableElement(driver, destPort, dPort);
+			selectElement(driver, this.action, action);
+			clickElement(driver, saveRuleBtn);
+		} catch (InterruptedException e) {
+			e.printStackTrace();
+		}
+		
 		
 	}
 	
