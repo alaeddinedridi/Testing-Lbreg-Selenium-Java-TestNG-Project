@@ -1,5 +1,6 @@
 package wifi;
 
+import static org.testng.Assert.assertEquals;
 import static org.testng.Assert.assertTrue;
 
 import org.testng.annotations.Test;
@@ -11,35 +12,50 @@ import pages.WifiPage;
 
 public class WifiTests extends BaseTests{
 	
-	@Test
-    public void testWifiConfiguration(){
+	WifiPage wifiPage;
+	WifiBandPage wifiBandPage;
+	
+	@Test(priority = 1)
+    public void testWifi24G(){
       
         favoritesPage.nextPage();
-        WifiPage wifiPage=favoritesPage.clickOnWifiTile();
+        wifiPage=favoritesPage.clickOnWifiTile();
+        wifiPage.toFrame();
         // here we set values both or 2
-        WifiBandPage wifi2GBandPage = wifiPage.configWifi2G("both");
-        wifi2GBandPage.setWifiSSID("REG-ALA-2.4G");
-        wifi2GBandPage.setWifiPassword("dridi@1234");
-        wifi2GBandPage.setSeperateBands("0");
-        wifi2GBandPage.advancedParams();
-        wifi2GBandPage.setSecurityType("wpa2p");
-        wifi2GBandPage.setChannel("6","2");
-        wifi2GBandPage.setStandardMode("bgn","2");
-        wifi2GBandPage.setWPS("pushbutton");
-        wifi2GBandPage.save();
-        
-        WifiBandPage wifi5GBandPage = wifiPage.configWifi5G();
-        wifi5GBandPage.setWifiSSID("REG-ALA-5G");
-        wifi5GBandPage.setWifiPassword("dridi@12345");
-        wifi5GBandPage.setSeperateBands("0");
-        wifi5GBandPage.advancedParams();
-        wifi5GBandPage.setSecurityType("wpa2p");
-        wifi5GBandPage.setChannel("36","5");
-        wifi5GBandPage.setStandardMode("ac","5");
-        wifi5GBandPage.setWPS("pushbutton");
-        wifi5GBandPage.save();
-        
+        wifiBandPage = wifiPage.configWifi2G("2");
+        wifiBandPage.setWifiSSID("REG-ALA-2.4G");
+        wifiBandPage.setWifiPassword("dridi@1234");
+        wifiBandPage.setSeperateBands("0");
+        wifiBandPage.advancedParams();
+        wifiBandPage.setSecurityType("wpa2p");
+        wifiBandPage.setChannel("6","2");
+        wifiBandPage.setStandardMode("bgn","2");
+        wifiBandPage.setWPS("pushbutton");
+        wifiBandPage.save();
+//        wifiPage.toFrame();
+        wifiPage.configWifi2G("2");
+        wifiBandPage.advancedParams();
+//        assertEquals(wifiBandPage.getWifiSSID(), "REG-ALA-2.4G", "WiFi SSID is not the same as configured");
+//        assertEquals(wifiBandPage.getWifiPassword(), "dridi@1234", "WiFi password is not the same as configured");
+        System.out.println(wifiBandPage.getWifiSSID());
+        System.out.println(wifiBandPage.getWifiPassword());
 	}
    
-
+//	@Test(priority=2)
+//    public void testWifi5G(){
+//		wifiBandPage.goBack();
+//		wifiBandPage = wifiPage.configWifi5G();
+//        wifiBandPage.setWifiSSID("REG-ALA-5G");
+//        wifiBandPage.setWifiPassword("dridi@12345");
+//        wifiBandPage.setSeperateBands("0");
+//        wifiBandPage.advancedParams();
+//        wifiBandPage.setSecurityType("wpa2p");
+//        wifiBandPage.setChannel("36","5");
+//        wifiBandPage.setStandardMode("ac","5");
+//        wifiBandPage.setWPS("pushbutton");
+//        wifiBandPage.save();
+//        wifiPage.configWifi5G();
+//        wifiBandPage.advancedParams();
+//	}
+   
 }

@@ -24,17 +24,31 @@ public class WifiBandPage extends BasePage{
 	private By standard5GMode = By.id("wifi_private_mode5");
 	private By WPS = By.id("wifi_private_wps_enable");
 	private By save = By.id("save");
+	private By returnBtn = By.id("app_close");
+	private WebElement WifiSSIDElement;
+	private WebElement WifiPasswordElement;
+	
 	
 	public WifiBandPage(WebDriver driver) {
 		this.driver=driver;
 	}
 	
 	public void setWifiSSID(String SSID) {
-		availableElement(driver,wifiSSID,SSID);
+		this.WifiSSIDElement = availableElement(driver,wifiSSID,SSID);
+	}
+	
+	public String getWifiSSID() {
+		System.out.println("from page:"+this.WifiSSIDElement);
+		return this.WifiSSIDElement.getAttribute("value");
 	}
 	
 	public void setWifiPassword(String password) {
-		availableElement(driver,wifiPassword,password);
+		this.WifiPasswordElement = availableElement(driver,wifiPassword,password);
+	}
+	
+	public String getWifiPassword() {
+		System.out.println("from page:"+this.WifiPasswordElement);
+		return this.WifiPasswordElement.getAttribute("value");
 	}
 	
 	public void setSeperateBands(String option){
@@ -84,6 +98,10 @@ public class WifiBandPage extends BasePage{
 		clickElement(driver,save);
 	}
 	
+	public void goBack() {
+		clickElement(driver, returnBtn);
+	}
+
 	
 	
 }

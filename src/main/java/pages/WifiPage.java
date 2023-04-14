@@ -18,20 +18,21 @@ public class WifiPage extends BasePage{
 	private By wifi2GLink = By.id("wifi_accesspoint24_link");
 	private By wifi5GLink = By.id("wifi_accesspoint5_link");
 	private By frame = By.id("iframeapp");
-	 
+
+	
 	public WifiPage(WebDriver driver) {
 		this.driver=driver;
 	}
 	
 	public WifiBandPage configWifi2G(String linkType) {
 		
-		WebDriverWait wait = new WebDriverWait(driver,Duration.ofSeconds(40));
-		WebElement iframe= wait.until(ExpectedConditions.presenceOfElementLocated(frame));
-		driver.switchTo().frame(iframe);
+//		WebDriverWait wait = new WebDriverWait(driver,Duration.ofSeconds(40));
+//		WebElement iframe= wait.until(ExpectedConditions.presenceOfElementLocated(frame));
+//		driver.switchTo().frame(iframe);
 		if (linkType.equals("both")) {
-			wait.until(ExpectedConditions.elementToBeClickable(wifiBothLink)).click();
+			clickElement(driver, wifiBothLink);
 		}else if (linkType.equals("2")) {
-			wait.until(ExpectedConditions.elementToBeClickable(wifi2GLink)).click();
+			clickElement(driver, wifi2GLink);
 		}
 		
 		return new WifiBandPage(driver);
@@ -39,11 +40,12 @@ public class WifiPage extends BasePage{
 	}
 	
 	public WifiBandPage configWifi5G() {
-		
-		WebDriverWait wait = new WebDriverWait(driver,Duration.ofSeconds(50));
-		wait.until(ExpectedConditions.elementToBeClickable(wifi5GLink)).click(); 
+		clickElement(driver, wifi5GLink);
 		return new WifiBandPage(driver);
 	}
 	
-
+	
+	public void toFrame(){
+		switchToFrame(driver);
+	}
 }
