@@ -1,61 +1,32 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<testng-results ignored="0" total="1" passed="0" failed="1" skipped="0">
+<testng-results ignored="0" total="2" passed="1" failed="1" skipped="0">
   <reporter-output>
   </reporter-output>
-  <suite started-at="2023-04-14T12:05:32 WAT" name="Default suite" finished-at="2023-04-14T12:05:57 WAT" duration-ms="25382">
+  <suite started-at="2023-04-14T14:07:09 WAT" name="Default suite" finished-at="2023-04-14T14:07:45 WAT" duration-ms="36120">
     <groups>
     </groups>
-    <test started-at="2023-04-14T12:05:32 WAT" name="Default test" finished-at="2023-04-14T12:05:57 WAT" duration-ms="25382">
+    <test started-at="2023-04-14T14:07:09 WAT" name="Default test" finished-at="2023-04-14T14:07:45 WAT" duration-ms="36120">
       <class name="wifi.WifiTests">
-        <test-method is-config="true" signature="setUp()[pri:0, instance:wifi.WifiTests@1a6d8329]" started-at="2023-04-14T12:05:32 WAT" name="setUp" finished-at="2023-04-14T12:05:34 WAT" duration-ms="2745" status="PASS">
+        <test-method is-config="true" signature="setUp()[pri:0, instance:wifi.WifiTests@1a942c18]" started-at="2023-04-14T14:07:09 WAT" name="setUp" finished-at="2023-04-14T14:07:12 WAT" duration-ms="2808" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- setUp -->
-        <test-method is-config="true" signature="goHome()[pri:0, instance:wifi.WifiTests@1a6d8329]" started-at="2023-04-14T12:05:34 WAT" name="goHome" finished-at="2023-04-14T12:05:41 WAT" duration-ms="6599" status="PASS">
+        <test-method is-config="true" signature="goHome()[pri:0, instance:wifi.WifiTests@1a942c18]" started-at="2023-04-14T14:07:12 WAT" name="goHome" finished-at="2023-04-14T14:07:18 WAT" duration-ms="5921" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- goHome -->
-        <test-method signature="testWifi24G()[pri:1, instance:wifi.WifiTests@1a6d8329]" started-at="2023-04-14T12:05:41 WAT" name="testWifi24G" finished-at="2023-04-14T12:05:57 WAT" duration-ms="15859" status="FAIL">
-          <exception class="org.openqa.selenium.StaleElementReferenceException">
+        <test-method signature="testWifi24G()[pri:1, instance:wifi.WifiTests@1a942c18]" started-at="2023-04-14T14:07:18 WAT" name="testWifi24G" finished-at="2023-04-14T14:07:34 WAT" duration-ms="16143" status="FAIL">
+          <exception class="java.lang.AssertionError">
             <message>
-              <![CDATA[stale element reference: element is not attached to the page document
-  (Session info: chrome=111.0.5563.147)
-For documentation on this error, please visit: https://selenium.dev/exceptions/#stale_element_reference
-Build info: version: '4.8.0', revision: '267030adea'
-System info: os.name: 'Windows 10', os.arch: 'amd64', os.version: '10.0', java.version: '17.0.2'
-Driver info: org.openqa.selenium.chrome.ChromeDriver
-Command: [4b27e3d2d801f434254045a1b91e55f9, getElementAttribute {id=b28396f6-07b5-46b2-b9ac-de9524a17ecd, name=value}]
-Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 111.0.5563.147, chrome: {chromedriverVersion: 111.0.5563.64 (c710e93d5b63..., userDataDir: C:\Users\ALADDI~1.DRI\AppDa...}, goog:chromeOptions: {debuggerAddress: localhost:60593}, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: WINDOWS, proxy: Proxy(), se:cdp: ws://localhost:60593/devtoo..., se:cdpVersion: 111.0.5563.147, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
-Element: [[ChromeDriver: chrome on WINDOWS (4b27e3d2d801f434254045a1b91e55f9)] -> id: wifi_private_ssid]
-Session ID: 4b27e3d2d801f434254045a1b91e55f9]]>
+              <![CDATA[The following asserts failed:
+WiFi SSID is not the same as configured expected [REG-ALA-2.4] but found [REG-ALA-2.4G]]]>
             </message>
             <full-stacktrace>
-              <![CDATA[org.openqa.selenium.StaleElementReferenceException: stale element reference: element is not attached to the page document
-  (Session info: chrome=111.0.5563.147)
-For documentation on this error, please visit: https://selenium.dev/exceptions/#stale_element_reference
-Build info: version: '4.8.0', revision: '267030adea'
-System info: os.name: 'Windows 10', os.arch: 'amd64', os.version: '10.0', java.version: '17.0.2'
-Driver info: org.openqa.selenium.chrome.ChromeDriver
-Command: [4b27e3d2d801f434254045a1b91e55f9, getElementAttribute {id=b28396f6-07b5-46b2-b9ac-de9524a17ecd, name=value}]
-Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 111.0.5563.147, chrome: {chromedriverVersion: 111.0.5563.64 (c710e93d5b63..., userDataDir: C:\Users\ALADDI~1.DRI\AppDa...}, goog:chromeOptions: {debuggerAddress: localhost:60593}, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: WINDOWS, proxy: Proxy(), se:cdp: ws://localhost:60593/devtoo..., se:cdpVersion: 111.0.5563.147, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
-Element: [[ChromeDriver: chrome on WINDOWS (4b27e3d2d801f434254045a1b91e55f9)] -> id: wifi_private_ssid]
-Session ID: 4b27e3d2d801f434254045a1b91e55f9
-at java.base/jdk.internal.reflect.NativeConstructorAccessorImpl.newInstance0(Native Method)
-at java.base/jdk.internal.reflect.NativeConstructorAccessorImpl.newInstance(NativeConstructorAccessorImpl.java:77)
-at java.base/jdk.internal.reflect.DelegatingConstructorAccessorImpl.newInstance(DelegatingConstructorAccessorImpl.java:45)
-at java.base/java.lang.reflect.Constructor.newInstanceWithCaller(Constructor.java:499)
-at java.base/java.lang.reflect.Constructor.newInstance(Constructor.java:480)
-at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.createException(W3CHttpResponseCodec.java:200)
-at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:133)
-at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:53)
-at org.openqa.selenium.remote.HttpCommandExecutor.execute(HttpCommandExecutor.java:184)
-at org.openqa.selenium.remote.service.DriverCommandExecutor.invokeExecute(DriverCommandExecutor.java:167)
-at org.openqa.selenium.remote.service.DriverCommandExecutor.execute(DriverCommandExecutor.java:142)
-at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:543)
-at org.openqa.selenium.remote.RemoteWebElement.execute(RemoteWebElement.java:257)
-at org.openqa.selenium.remote.RemoteWebElement.getAttribute(RemoteWebElement.java:158)
-at pages.WifiBandPage.getWifiSSID(WifiBandPage.java:42)
-at wifi.WifiTests.testWifi24G(WifiTests.java:40)
+              <![CDATA[java.lang.AssertionError: The following asserts failed:
+WiFi SSID is not the same as configured expected [REG-ALA-2.4] but found [REG-ALA-2.4G]
+at org.testng.asserts.SoftAssert.assertAll(SoftAssert.java:46)
+at org.testng.asserts.SoftAssert.assertAll(SoftAssert.java:30)
+at wifi.WifiTests.testWifi24G(WifiTests.java:42)
 at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
 at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77)
 at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
@@ -86,15 +57,30 @@ at org.testng.remote.RemoteTestNG.initAndRun(RemoteTestNG.java:251)
 at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:77)
 ]]>
             </full-stacktrace>
-          </exception> <!-- org.openqa.selenium.StaleElementReferenceException -->
+          </exception> <!-- java.lang.AssertionError -->
           <reporter-output>
           </reporter-output>
         </test-method> <!-- testWifi24G -->
-        <test-method is-config="true" signature="takeScreenshot(org.testng.ITestResult)[pri:0, instance:wifi.WifiTests@1a6d8329]" started-at="2023-04-14T12:05:57 WAT" name="takeScreenshot" finished-at="2023-04-14T12:05:57 WAT" duration-ms="128" status="PASS">
+        <test-method is-config="true" signature="takeScreenshot(org.testng.ITestResult)[pri:0, instance:wifi.WifiTests@1a942c18]" started-at="2023-04-14T14:07:34 WAT" name="takeScreenshot" finished-at="2023-04-14T14:07:34 WAT" duration-ms="127" status="PASS">
           <params>
             <param index="0">
               <value>
-                <![CDATA[[TestResult name=testWifi24G status=FAILURE method=WifiTests.testWifi24G()[pri:1, instance:wifi.WifiTests@1a6d8329] output={null}]]]>
+                <![CDATA[[TestResult name=testWifi24G status=FAILURE method=WifiTests.testWifi24G()[pri:1, instance:wifi.WifiTests@1a942c18] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- takeScreenshot -->
+        <test-method signature="testWifi5G()[pri:2, instance:wifi.WifiTests@1a942c18]" started-at="2023-04-14T14:07:34 WAT" name="testWifi5G" finished-at="2023-04-14T14:07:45 WAT" duration-ms="10923" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testWifi5G -->
+        <test-method is-config="true" signature="takeScreenshot(org.testng.ITestResult)[pri:0, instance:wifi.WifiTests@1a942c18]" started-at="2023-04-14T14:07:45 WAT" name="takeScreenshot" finished-at="2023-04-14T14:07:45 WAT" duration-ms="119" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=testWifi5G status=SUCCESS method=WifiTests.testWifi5G()[pri:2, instance:wifi.WifiTests@1a942c18] output={null}]]]>
               </value>
             </param>
           </params>

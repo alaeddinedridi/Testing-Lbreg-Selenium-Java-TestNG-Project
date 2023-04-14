@@ -3,6 +3,7 @@ package pages;
 import java.time.Duration;
 
 import org.openqa.selenium.By;
+import org.openqa.selenium.JavascriptExecutor;
 import org.openqa.selenium.WebDriver;
 import org.openqa.selenium.WebElement;
 import org.openqa.selenium.support.ui.ExpectedConditions;
@@ -26,6 +27,7 @@ public class WifiBandPage extends BasePage{
 	private By save = By.id("save");
 	private By returnBtn = By.id("app_close");
 	private WebElement WifiSSIDElement;
+	private String ssidValue;
 	private WebElement WifiPasswordElement;
 	
 	
@@ -34,12 +36,12 @@ public class WifiBandPage extends BasePage{
 	}
 	
 	public void setWifiSSID(String SSID) {
-		this.WifiSSIDElement = availableElement(driver,wifiSSID,SSID);
+		availableElement(driver,wifiSSID,SSID);
 	}
 	
 	public String getWifiSSID() {
-		System.out.println("from page:"+this.WifiSSIDElement);
-		return this.WifiSSIDElement.getAttribute("value");
+		WifiSSIDElement = availableElement(driver,wifiSSID,"none");
+		return WifiSSIDElement.getAttribute("value");
 	}
 	
 	public void setWifiPassword(String password) {
@@ -47,8 +49,8 @@ public class WifiBandPage extends BasePage{
 	}
 	
 	public String getWifiPassword() {
-		System.out.println("from page:"+this.WifiPasswordElement);
-		return this.WifiPasswordElement.getAttribute("value");
+		WifiPasswordElement = availableElement(driver,wifiPassword,"none");
+		return WifiPasswordElement.getAttribute("value");
 	}
 	
 	public void setSeperateBands(String option){
