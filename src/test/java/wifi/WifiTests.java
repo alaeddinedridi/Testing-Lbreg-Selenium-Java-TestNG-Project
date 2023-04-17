@@ -61,6 +61,14 @@ public class WifiTests extends BaseTests{
         wifiBandPage.save();
         wifiPage.configWifi5G();
         wifiBandPage.advancedParams();
+        SoftAssert softAssert = new SoftAssert();
+        softAssert.assertEquals(wifiBandPage.getWifiSSID(), "REG-ALA-5G", "WiFi  5GHz SSID is not the same as configured");
+        softAssert.assertEquals(wifiBandPage.getWifiPassword(), "dridi@12345", "WiFi  5GHz password is not the same as configured");
+        softAssert.assertEquals(wifiBandPage.getSecurityType(), "wpa2p", "WiFi  5GHz Security type is not the same as configured");
+        softAssert.assertEquals(wifiBandPage.getWifiChannel("5"), "36", "WiFi 5GHz channel is not the same as configured");
+        softAssert.assertEquals(wifiBandPage.getStandardMode("5"), "ac", "WiFi 5GHz standard mode is not the same as configured");
+        softAssert.assertEquals(wifiBandPage.getWPS(), "pushbutton", "WiFi 5GHz WPS mode is not the same as configured");
+        softAssert.assertAll();
 	}
    
 }
