@@ -37,8 +37,12 @@ public class WifiTests extends BaseTests{
         wifiPage.configWifi2G("2");
         wifiBandPage.advancedParams();
         SoftAssert softAssert = new SoftAssert();
-        softAssert.assertEquals(wifiBandPage.getWifiSSID(), "REG-ALA-2.4G", "WiFi SSID is not the same as configured");
-        softAssert.assertEquals(wifiBandPage.getWifiPassword(), "dridi@1234", "WiFi password is not the same as configured");
+        softAssert.assertEquals(wifiBandPage.getWifiSSID(), "REG-ALA-2.4G", "WiFi  2.4GHz SSID is not the same as configured");
+        softAssert.assertEquals(wifiBandPage.getWifiPassword(), "dridi@1234", "WiFi  2.4GHz password is not the same as configured");
+        softAssert.assertEquals(wifiBandPage.getSecurityType(), "wpa2p", "WiFi  2.4GHz Security type is not the same as configured");
+        softAssert.assertEquals(wifiBandPage.getWifiChannel("2"), "6", "WiFi 2.4GHz channel is not the same as configured");
+        softAssert.assertEquals(wifiBandPage.getStandardMode("2"), "bgn", "WiFi 2.4GHz standard mode is not the same as configured");
+        softAssert.assertEquals(wifiBandPage.getWPS(), "pushbutton", "WiFi 2.4GHz WPS mode is not the same as configured");
         softAssert.assertAll();
 	}
    

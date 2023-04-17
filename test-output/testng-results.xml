@@ -2,31 +2,31 @@
 <testng-results ignored="0" total="2" passed="1" failed="1" skipped="0">
   <reporter-output>
   </reporter-output>
-  <suite started-at="2023-04-14T14:07:09 WAT" name="Default suite" finished-at="2023-04-14T14:07:45 WAT" duration-ms="36120">
+  <suite started-at="2023-04-17T08:54:01 WAT" name="Default suite" finished-at="2023-04-17T08:54:43 WAT" duration-ms="42459">
     <groups>
     </groups>
-    <test started-at="2023-04-14T14:07:09 WAT" name="Default test" finished-at="2023-04-14T14:07:45 WAT" duration-ms="36120">
+    <test started-at="2023-04-17T08:54:01 WAT" name="Default test" finished-at="2023-04-17T08:54:43 WAT" duration-ms="42459">
       <class name="wifi.WifiTests">
-        <test-method is-config="true" signature="setUp()[pri:0, instance:wifi.WifiTests@1a942c18]" started-at="2023-04-14T14:07:09 WAT" name="setUp" finished-at="2023-04-14T14:07:12 WAT" duration-ms="2808" status="PASS">
+        <test-method is-config="true" signature="setUp()[pri:0, instance:wifi.WifiTests@1a942c18]" started-at="2023-04-17T08:54:01 WAT" name="setUp" finished-at="2023-04-17T08:54:05 WAT" duration-ms="4002" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- setUp -->
-        <test-method is-config="true" signature="goHome()[pri:0, instance:wifi.WifiTests@1a942c18]" started-at="2023-04-14T14:07:12 WAT" name="goHome" finished-at="2023-04-14T14:07:18 WAT" duration-ms="5921" status="PASS">
+        <test-method is-config="true" signature="goHome()[pri:0, instance:wifi.WifiTests@1a942c18]" started-at="2023-04-17T08:54:05 WAT" name="goHome" finished-at="2023-04-17T08:54:13 WAT" duration-ms="8011" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- goHome -->
-        <test-method signature="testWifi24G()[pri:1, instance:wifi.WifiTests@1a942c18]" started-at="2023-04-14T14:07:18 WAT" name="testWifi24G" finished-at="2023-04-14T14:07:34 WAT" duration-ms="16143" status="FAIL">
+        <test-method signature="testWifi24G()[pri:1, instance:wifi.WifiTests@1a942c18]" started-at="2023-04-17T08:54:13 WAT" name="testWifi24G" finished-at="2023-04-17T08:54:32 WAT" duration-ms="18966" status="FAIL">
           <exception class="java.lang.AssertionError">
             <message>
               <![CDATA[The following asserts failed:
-WiFi SSID is not the same as configured expected [REG-ALA-2.4] but found [REG-ALA-2.4G]]]>
+WiFi 2.4GHz WPS mode is not the same as configured expected [pushbutto] but found [pushbutton]]]>
             </message>
             <full-stacktrace>
               <![CDATA[java.lang.AssertionError: The following asserts failed:
-WiFi SSID is not the same as configured expected [REG-ALA-2.4] but found [REG-ALA-2.4G]
+WiFi 2.4GHz WPS mode is not the same as configured expected [pushbutto] but found [pushbutton]
 at org.testng.asserts.SoftAssert.assertAll(SoftAssert.java:46)
 at org.testng.asserts.SoftAssert.assertAll(SoftAssert.java:30)
-at wifi.WifiTests.testWifi24G(WifiTests.java:42)
+at wifi.WifiTests.testWifi24G(WifiTests.java:46)
 at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
 at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77)
 at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
@@ -61,7 +61,7 @@ at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:77)
           <reporter-output>
           </reporter-output>
         </test-method> <!-- testWifi24G -->
-        <test-method is-config="true" signature="takeScreenshot(org.testng.ITestResult)[pri:0, instance:wifi.WifiTests@1a942c18]" started-at="2023-04-14T14:07:34 WAT" name="takeScreenshot" finished-at="2023-04-14T14:07:34 WAT" duration-ms="127" status="PASS">
+        <test-method is-config="true" signature="takeScreenshot(org.testng.ITestResult)[pri:0, instance:wifi.WifiTests@1a942c18]" started-at="2023-04-17T08:54:32 WAT" name="takeScreenshot" finished-at="2023-04-17T08:54:32 WAT" duration-ms="159" status="PASS">
           <params>
             <param index="0">
               <value>
@@ -72,11 +72,11 @@ at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:77)
           <reporter-output>
           </reporter-output>
         </test-method> <!-- takeScreenshot -->
-        <test-method signature="testWifi5G()[pri:2, instance:wifi.WifiTests@1a942c18]" started-at="2023-04-14T14:07:34 WAT" name="testWifi5G" finished-at="2023-04-14T14:07:45 WAT" duration-ms="10923" status="PASS">
+        <test-method signature="testWifi5G()[pri:2, instance:wifi.WifiTests@1a942c18]" started-at="2023-04-17T08:54:32 WAT" name="testWifi5G" finished-at="2023-04-17T08:54:43 WAT" duration-ms="11145" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- testWifi5G -->
-        <test-method is-config="true" signature="takeScreenshot(org.testng.ITestResult)[pri:0, instance:wifi.WifiTests@1a942c18]" started-at="2023-04-14T14:07:45 WAT" name="takeScreenshot" finished-at="2023-04-14T14:07:45 WAT" duration-ms="119" status="PASS">
+        <test-method is-config="true" signature="takeScreenshot(org.testng.ITestResult)[pri:0, instance:wifi.WifiTests@1a942c18]" started-at="2023-04-17T08:54:43 WAT" name="takeScreenshot" finished-at="2023-04-17T08:54:43 WAT" duration-ms="120" status="PASS">
           <params>
             <param index="0">
               <value>

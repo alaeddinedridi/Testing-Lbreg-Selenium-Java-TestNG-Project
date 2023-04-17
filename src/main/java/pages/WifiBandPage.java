@@ -29,7 +29,10 @@ public class WifiBandPage extends BasePage{
 	private WebElement WifiSSIDElement;
 	private String ssidValue;
 	private WebElement WifiPasswordElement;
-	
+	private WebElement WifiSecTypeElement;
+	private WebElement WifiChannelElement;
+	private WebElement WifiStandardElement;
+	private WebElement WifiWPSElement;
 	
 	public WifiBandPage(WebDriver driver) {
 		this.driver=driver;
@@ -65,6 +68,11 @@ public class WifiBandPage extends BasePage{
 		selectElement(driver,securityType,option);
 	}
 	
+	public String getSecurityType() {
+		WifiSecTypeElement = availableElement(driver,securityType,"none");
+		return WifiSecTypeElement.getAttribute("value");
+	}
+	
 	
 	public void setChannel(String option,String band) {
 		WebElement selectElement=null;
@@ -77,6 +85,16 @@ public class WifiBandPage extends BasePage{
 		
 		Select select = new Select(selectElement);
 		select.selectByValue(option);
+	}
+	
+	public String getWifiChannel(String band) {
+		
+		if (band.equals("5")) {
+			WifiChannelElement = availableElement(driver,radio5GChannel,"none");
+		}else if (band.equals("2")) {
+			WifiChannelElement = availableElement(driver,radioChannel,"none");
+		}
+		return WifiChannelElement.getAttribute("value");
 	}
 	
 	public void setStandardMode(String option,String band) {
@@ -92,8 +110,23 @@ public class WifiBandPage extends BasePage{
 		select.selectByValue(option);
 	}
 	
+	public String getStandardMode(String band) {
+		
+		if (band.equals("5")) {
+			WifiStandardElement = availableElement(driver,standard5GMode,"none");
+		}else if (band.equals("2")) {
+			WifiStandardElement = availableElement(driver,standardMode,"none");
+		}
+		return WifiStandardElement.getAttribute("value");
+	}
+
 	public void setWPS(String option) {
 		selectElement(driver,WPS,option);
+	}
+	
+	public String getWPS() {
+		WifiWPSElement= availableElement(driver,WPS,"none");
+		return WifiWPSElement.getAttribute("value");
 	}
 	
 	public void save() {
