@@ -147,7 +147,7 @@ public class NetworkPage extends BasePage{
 	
 	public void switchTab(String tab_name) {
 		try {
-			Thread.sleep(4000);
+			Thread.sleep(5000);
 			if (tab_name == "npat") {
 				clickElement(driver,npat_tab);
 			}else if (tab_name == "dns") {
