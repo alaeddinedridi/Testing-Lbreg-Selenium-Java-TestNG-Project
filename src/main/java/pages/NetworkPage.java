@@ -37,6 +37,7 @@ public class NetworkPage extends BasePage{
 	private By npat_create_btn = By.id("submit");
 	private By devices = By.id("equip");
 	private By dns_tab= By.id("tab_information_dns");
+	private By upnp_tab = By.id("tab_information_upnp");
 	private By dns_row= By.className("conf-table-row");
 	private By static_devices_list= By.id("tools");
 	private By static_dhcp_btn=By.id("add");
@@ -46,14 +47,29 @@ public class NetworkPage extends BasePage{
 	private By dyndns_psw = By.id("password");
 	private By dyndns_create = By.id("submit");
 	private By loader = By.className("loading_screen");
+	private By returnBtn = By.id("app_close");
+	private By upnp = By.id("UPnPServ_true");
+	private By upnp_confirm = By.id("popup_upnp_confirmation_submit");
 	
 	public NetworkPage(WebDriver driver) {
 		this.driver=driver;
 		
 	}
 	
+	public void goBack() {
+		clickElement(driver, returnBtn);
+	}
+	
 	public void toFrame(){
 		switchToFrame(driver);
+	}
+	
+	public void setUpnp() {
+		clickElement(driver, upnp);
+	}
+	
+	public void saveUpnp() {
+		clickElement(driver, submit);
 	}
 
 	public void setBoardIP(String IP_Addr) {
@@ -69,7 +85,7 @@ public class NetworkPage extends BasePage{
 		availableElement(driver,last_IP,IP_Addr);
 	}
 	
-	public void save() {
+	public void save(String tab) {
 		WebDriverWait wait = new WebDriverWait(driver,Duration.ofSeconds(60));
 		WebElement elm= wait.until(ExpectedConditions.elementToBeClickable(submit));
 		if (elm.isEnabled()) {
@@ -77,8 +93,16 @@ public class NetworkPage extends BasePage{
 		}else {
 			System.out.println("elm not enabled");
 		}
-		WebElement btn_confirm = wait.until(ExpectedConditions.elementToBeClickable(confirm));
-		((JavascriptExecutor)driver).executeScript("arguments[0].click();", btn_confirm);
+		
+		if (tab == "dhcp") {
+			WebElement btn_confirm = wait.until(ExpectedConditions.elementToBeClickable(confirm));
+			((JavascriptExecutor)driver).executeScript("arguments[0].click();", btn_confirm);
+		}else if (tab == "upnp") {
+			WebElement popup_upnp_confirmation = wait.until(ExpectedConditions.elementToBeClickable(upnp_confirm));
+			((JavascriptExecutor)driver).executeScript("arguments[0].click();", popup_upnp_confirmation);
+		}
+		
+		
 	}
 	
 	public void addDHCPStatic() {
@@ -111,6 +135,8 @@ public class NetworkPage extends BasePage{
 				clickElement(driver,dns_tab);
 			}else if (tab_name == "dyndns") {
 				clickElement(driver,dyndns_tab);
+			}else if (tab_name == "upnp") {
+				clickElement(driver, upnp_tab);
 			}
 			
 			
@@ -150,9 +176,10 @@ public class NetworkPage extends BasePage{
 				
 				System.out.println(dns_name_field);
 				System.out.println("before checking the elm");
-				if (availableElement(driver,dns_name_field,id).getText().length()>0) {
-					continue;
-				}
+//				if (availableElement(driver,dns_name_field,id).getAttribute("value").length()>0) {
+//					System.out.println("the value is :" + availableElement(driver,dns_name_field,id).getAttribute("value"));
+//					continue;
+//				}
 				
 				WebElement save_dns = availableElement(driver, dns_entry, "none").findElement(By.xpath("//td[last()]//span[contains(@class, 'save')]"));
 				save_dns.click();

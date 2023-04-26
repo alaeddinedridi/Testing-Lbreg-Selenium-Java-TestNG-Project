@@ -25,34 +25,40 @@ public class NetworkTests extends BaseTests {
 //        networkPage.addDHCPStatic();
 //	}
 	
-//	@Test(priority = 1)
-//	public void testNATPATConfig() {
-//        LocalNetworkPage localNetworkPage= favoritesPage.doubleNextPage();
-//        networkPage= localNetworkPage.clickNetworkTile();
-//        networkPage.toFrame();
+	@Test(priority = 1)
+	public void testNATPATConfig() {
+        LocalNetworkPage localNetworkPage= favoritesPage.doubleNextPage();
+        networkPage= localNetworkPage.clickNetworkTile();
+        networkPage.toFrame();
 //        networkPage.switchTab("npat");
 //        networkPage.createRule("^new^", "test1", "6701", "6701","tcp","192.168.1.100");
-//	}
-	
-//	@Test
-//	public void testDNSConfig() {
-//        LocalNetworkPage localNetworkPage= favoritesPage.doubleNextPage();
-//        NetworkPage networkPage= localNetworkPage.clickNetworkTile();
-//        networkPage.toFrame();
 //        networkPage.switchTab("dns");
-//        networkPage.addDNS("so");
-//        
+//        networkPage.switchTab("npat");
+	}
+	
+//	@Test(priority = 2)
+//	public void testDNSConfig() {
+//        networkPage.switchTab("dns");
+//        networkPage.addDNS("so");  
+//        networkPage.switchTab("dyndns");
+//        networkPage.switchTab("dns");
 //	}
 	
 
-//	@Test(priority = 3)
+//	@Test(priority = 2)
 //	public void testDynDNSConfig() {
-//        LocalNetworkPage localNetworkPage= favoritesPage.doubleNextPage();
-//        NetworkPage networkPage= localNetworkPage.clickNetworkTile();
-//        networkPage.toFrame();
 //        networkPage.switchTab("dyndns");
 //        networkPage.createDyndns("test.dyndns.org","test","test");
+//        networkPage.switchTab("dns");
+//        networkPage.switchTab("dyndns");
 //	}
 	
+	
+	@Test(priority = 3)
+	public void testUpnp() {
+		networkPage.switchTab("upnp");
+		networkPage.setUpnp();
+		networkPage.save("upnp");
+	}
 	
 }

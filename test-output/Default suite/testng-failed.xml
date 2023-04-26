@@ -3,14 +3,14 @@
 <suite name="Failed suite [Default suite]" guice-stage="DEVELOPMENT">
   <test thread-count="5" name="Default test(failed)">
     <classes>
-      <class name="wifi.WifiTests">
+      <class name="network.NetworkTests">
         <methods>
           <include name="goHome"/>
           <include name="takeScreenshot"/>
-          <include name="testWifi24G"/>
           <include name="setUp"/>
+          <include name="testUpnp"/>
         </methods>
-      </class> <!-- wifi.WifiTests -->
+      </class> <!-- network.NetworkTests -->
     </classes>
   </test> <!-- Default test(failed) -->
 </suite> <!-- Failed suite [Default suite] -->
