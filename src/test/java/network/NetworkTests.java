@@ -30,10 +30,10 @@ public class NetworkTests extends BaseTests {
         LocalNetworkPage localNetworkPage= favoritesPage.doubleNextPage();
         networkPage= localNetworkPage.clickNetworkTile();
         networkPage.toFrame();
-//        networkPage.switchTab("npat");
-//        networkPage.createRule("^new^", "test1", "6701", "6701","tcp","192.168.1.100");
-//        networkPage.switchTab("dns");
-//        networkPage.switchTab("npat");
+        networkPage.switchTab("npat");
+        networkPage.createRule("^new^", "test1", "6701", "6701","tcp","192.168.1.100");
+        networkPage.switchTab("dns");
+        networkPage.switchTab("npat");
 	}
 	
 //	@Test(priority = 2)
@@ -45,27 +45,34 @@ public class NetworkTests extends BaseTests {
 //	}
 	
 
-//	@Test(priority = 2)
-//	public void testDynDNSConfig() {
-//        networkPage.switchTab("dyndns");
-//        networkPage.createDyndns("test.dyndns.org","test","test");
-//        networkPage.switchTab("dns");
-//        networkPage.switchTab("dyndns");
-//	}
+	@Test(priority = 5)
+	public void testDynDNSConfig() {
+        networkPage.switchTab("dyndns");
+        networkPage.createDyndns("test.dyndns.org","test","test");
+        networkPage.switchTab("dns");
+        networkPage.switchTab("dyndns");
+	}
 	
 	
-	@Test(priority = 3)
+	@Test(priority = 4)
 	public void testUpnp() {
 		networkPage.switchTab("upnp");
 		networkPage.setUpnp();
 		networkPage.save("upnp");
 	}
 	
-	@Test(priority = 4)
+	@Test(priority = 3)
 	public void testNTP() {
 		networkPage.switchTab("ntp");
 		networkPage.setTime("31");
-		networkPage.saveNTP();
+		networkPage.saveWithoutPopup();
+	}
+	
+	@Test(priority = 2)
+	public void tesDMZ() {
+		networkPage.switchTab("dmz");
+		networkPage.setDMZ("PC-20");
+		networkPage.saveWithoutPopup();
 	}
 	
 }

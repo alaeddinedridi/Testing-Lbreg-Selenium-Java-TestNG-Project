@@ -53,9 +53,10 @@ public class BasePage {
     }
 	
 	protected void selectElement(WebDriver driver,By locator, String option){
-		WebDriverWait wait = new WebDriverWait(driver,Duration.ofSeconds(30));
-		WebElement selectElement = wait.until(ExpectedConditions.presenceOfElementLocated(locator));
+		WebDriverWait wait = new WebDriverWait(driver,Duration.ofSeconds(40));
+		WebElement selectElement = wait.until(ExpectedConditions.visibilityOfElementLocated(locator));
 		Select select = new Select(selectElement);
+		System.out.println("these are the items of the list : "+select.getOptions());
 		select.selectByValue(option);
 	}
 	

@@ -52,6 +52,8 @@ public class NetworkPage extends BasePage{
 	private By upnp_confirm = By.id("popup_upnp_confirmation_submit");
 	private By time_list = By.id("NTPtime");
 	private By ntp_tab = By.id("tab_information_ntp");
+	private By dmz_tab = By.id("tab_information_dmz");
+	private By dmz_list = By.id("DMZEquip");
 	
 	public NetworkPage(WebDriver driver) {
 		this.driver=driver;
@@ -60,6 +62,17 @@ public class NetworkPage extends BasePage{
 	
 	public void setTime(String option){
 		selectElement(driver, time_list, option);
+	}
+	
+	public void setDMZ(String option){
+		try {
+			Thread.sleep(3000);
+			selectElement(driver, dmz_list, option);
+		} catch (InterruptedException e) {
+			// TODO Auto-generated catch block
+			e.printStackTrace();
+		}
+		
 	}
 	
 	public void goBack() {
@@ -74,7 +87,7 @@ public class NetworkPage extends BasePage{
 		clickElement(driver, upnp);
 	}
 	
-	public void saveNTP() {
+	public void saveWithoutPopup() {
 		clickElement(driver, submit);
 	}
 
@@ -145,6 +158,8 @@ public class NetworkPage extends BasePage{
 				clickElement(driver, upnp_tab);
 			}else if (tab_name == "ntp") {
 				clickElement(driver, ntp_tab);
+			}else if (tab_name == "dmz") {
+				clickElement(driver, dmz_tab);
 			}
 			
 			
