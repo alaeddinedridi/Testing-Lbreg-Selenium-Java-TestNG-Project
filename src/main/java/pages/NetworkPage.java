@@ -50,10 +50,16 @@ public class NetworkPage extends BasePage{
 	private By returnBtn = By.id("app_close");
 	private By upnp = By.id("UPnPServ_true");
 	private By upnp_confirm = By.id("popup_upnp_confirmation_submit");
+	private By time_list = By.id("NTPtime");
+	private By ntp_tab = By.id("tab_information_ntp");
 	
 	public NetworkPage(WebDriver driver) {
 		this.driver=driver;
 		
+	}
+	
+	public void setTime(String option){
+		selectElement(driver, time_list, option);
 	}
 	
 	public void goBack() {
@@ -68,7 +74,7 @@ public class NetworkPage extends BasePage{
 		clickElement(driver, upnp);
 	}
 	
-	public void saveUpnp() {
+	public void saveNTP() {
 		clickElement(driver, submit);
 	}
 
@@ -137,6 +143,8 @@ public class NetworkPage extends BasePage{
 				clickElement(driver,dyndns_tab);
 			}else if (tab_name == "upnp") {
 				clickElement(driver, upnp_tab);
+			}else if (tab_name == "ntp") {
+				clickElement(driver, ntp_tab);
 			}
 			
 			

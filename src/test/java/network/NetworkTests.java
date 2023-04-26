@@ -61,4 +61,11 @@ public class NetworkTests extends BaseTests {
 		networkPage.save("upnp");
 	}
 	
+	@Test(priority = 4)
+	public void testNTP() {
+		networkPage.switchTab("ntp");
+		networkPage.setTime("31");
+		networkPage.saveNTP();
+	}
+	
 }

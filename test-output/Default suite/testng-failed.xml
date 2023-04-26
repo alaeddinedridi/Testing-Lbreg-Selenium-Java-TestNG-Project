@@ -7,8 +7,9 @@
         <methods>
           <include name="goHome"/>
           <include name="takeScreenshot"/>
-          <include name="setUp"/>
+          <include name="testNTP"/>
           <include name="testUpnp"/>
+          <include name="setUp"/>
         </methods>
       </class> <!-- network.NetworkTests -->
     </classes>
