@@ -194,19 +194,25 @@ public class NetworkPage extends BasePage{
 				
 				By dns_name_field = By.id(id+"_dns_value");
 				By dns_entry = By.id(id);
+				
+				System.out.println("DNS Name field : "+ dns_name_field);
+				System.out.println("DNS entry" + dns_entry);
 				//example of xpath
 				//By.xpath("//table[@id='id']//tr[last()]//td[last()]");
 				
-				System.out.println(dns_name_field);
-				System.out.println("before checking the elm");
-//				if (availableElement(driver,dns_name_field,id).getAttribute("value").length()>0) {
+				System.out.println("Check if there's a dns name filled");
+				if (availableElement(driver,dns_name_field,"none").getAttribute("value").length()>0) {
 //					System.out.println("the value is :" + availableElement(driver,dns_name_field,id).getAttribute("value"));
-//					continue;
-//				}
-				
+					System.out.println("YES there is a dns");
+					continue;
+				}
+				System.out.println("No DNS name filled");
+				System.out.println("Trying to set DNS");
+				availableElement(driver, dns_name_field, id);
 				WebElement save_dns = availableElement(driver, dns_entry, "none").findElement(By.xpath("//td[last()]//span[contains(@class, 'save')]"));
+				System.out.println("this is the save button : "+save_dns);
 				save_dns.click();
-				
+				System.out.println("DNS set, ohohohoho");
 				//selenium cannot find elements with display none so we use javascript
 				
 //				WebDriverWait waitDriver = new WebDriverWait(driver,Duration.ofSeconds(20));

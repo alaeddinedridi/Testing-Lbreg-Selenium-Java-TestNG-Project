@@ -2,43 +2,43 @@
 <testng-results ignored="0" total="2" passed="2" failed="0" skipped="0">
   <reporter-output>
   </reporter-output>
-  <suite started-at="2023-04-26T14:25:26 WAT" name="Default suite" finished-at="2023-04-26T14:26:00 WAT" duration-ms="33791">
+  <suite started-at="2023-04-27T10:21:57 WAT" name="Default suite" finished-at="2023-04-27T10:22:21 WAT" duration-ms="23940">
     <groups>
     </groups>
-    <test started-at="2023-04-26T14:25:26 WAT" name="Default test" finished-at="2023-04-26T14:26:00 WAT" duration-ms="33791">
+    <test started-at="2023-04-27T10:21:57 WAT" name="Default test" finished-at="2023-04-27T10:22:21 WAT" duration-ms="23940">
       <class name="network.NetworkTests">
-        <test-method is-config="true" signature="setUp()[pri:0, instance:network.NetworkTests@1a942c18]" started-at="2023-04-26T14:25:26 WAT" name="setUp" finished-at="2023-04-26T14:25:29 WAT" duration-ms="2630" status="PASS">
+        <test-method is-config="true" signature="setUp()[pri:0, instance:network.NetworkTests@6574a52c]" started-at="2023-04-27T10:21:57 WAT" name="setUp" finished-at="2023-04-27T10:21:59 WAT" duration-ms="2404" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- setUp -->
-        <test-method is-config="true" signature="goHome()[pri:0, instance:network.NetworkTests@1a942c18]" started-at="2023-04-26T14:25:29 WAT" name="goHome" finished-at="2023-04-26T14:25:36 WAT" duration-ms="7659" status="PASS">
+        <test-method is-config="true" signature="goHome()[pri:0, instance:network.NetworkTests@6574a52c]" started-at="2023-04-27T10:21:59 WAT" name="goHome" finished-at="2023-04-27T10:22:08 WAT" duration-ms="8634" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- goHome -->
-        <test-method signature="testNATPATConfig()[pri:1, instance:network.NetworkTests@1a942c18]" started-at="2023-04-26T14:25:36 WAT" name="testNATPATConfig" finished-at="2023-04-26T14:25:40 WAT" duration-ms="3568" status="PASS">
+        <test-method signature="testNATPATConfig()[pri:1, instance:network.NetworkTests@6574a52c]" started-at="2023-04-27T10:22:08 WAT" name="testNATPATConfig" finished-at="2023-04-27T10:22:13 WAT" duration-ms="5149" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- testNATPATConfig -->
-        <test-method is-config="true" signature="takeScreenshot(org.testng.ITestResult)[pri:0, instance:network.NetworkTests@1a942c18]" started-at="2023-04-26T14:25:40 WAT" name="takeScreenshot" finished-at="2023-04-26T14:25:40 WAT" duration-ms="140" status="PASS">
+        <test-method is-config="true" signature="takeScreenshot(org.testng.ITestResult)[pri:0, instance:network.NetworkTests@6574a52c]" started-at="2023-04-27T10:22:13 WAT" name="takeScreenshot" finished-at="2023-04-27T10:22:13 WAT" duration-ms="153" status="PASS">
           <params>
             <param index="0">
               <value>
-                <![CDATA[[TestResult name=testNATPATConfig status=SUCCESS method=NetworkTests.testNATPATConfig()[pri:1, instance:network.NetworkTests@1a942c18] output={null}]]]>
+                <![CDATA[[TestResult name=testNATPATConfig status=SUCCESS method=NetworkTests.testNATPATConfig()[pri:1, instance:network.NetworkTests@6574a52c] output={null}]]]>
               </value>
             </param>
           </params>
           <reporter-output>
           </reporter-output>
         </test-method> <!-- takeScreenshot -->
-        <test-method signature="testDNSConfig()[pri:2, instance:network.NetworkTests@1a942c18]" started-at="2023-04-26T14:25:40 WAT" name="testDNSConfig" finished-at="2023-04-26T14:26:00 WAT" duration-ms="19598" status="PASS">
+        <test-method signature="testDNSConfig()[pri:2, instance:network.NetworkTests@6574a52c]" started-at="2023-04-27T10:22:13 WAT" name="testDNSConfig" finished-at="2023-04-27T10:22:20 WAT" duration-ms="7435" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- testDNSConfig -->
-        <test-method is-config="true" signature="takeScreenshot(org.testng.ITestResult)[pri:0, instance:network.NetworkTests@1a942c18]" started-at="2023-04-26T14:26:00 WAT" name="takeScreenshot" finished-at="2023-04-26T14:26:00 WAT" duration-ms="139" status="PASS">
+        <test-method is-config="true" signature="takeScreenshot(org.testng.ITestResult)[pri:0, instance:network.NetworkTests@6574a52c]" started-at="2023-04-27T10:22:20 WAT" name="takeScreenshot" finished-at="2023-04-27T10:22:21 WAT" duration-ms="114" status="PASS">
           <params>
             <param index="0">
               <value>
-                <![CDATA[[TestResult name=testDNSConfig status=SUCCESS method=NetworkTests.testDNSConfig()[pri:2, instance:network.NetworkTests@1a942c18] output={null}]]]>
+                <![CDATA[[TestResult name=testDNSConfig status=SUCCESS method=NetworkTests.testDNSConfig()[pri:2, instance:network.NetworkTests@6574a52c] output={null}]]]>
               </value>
             </param>
           </params>

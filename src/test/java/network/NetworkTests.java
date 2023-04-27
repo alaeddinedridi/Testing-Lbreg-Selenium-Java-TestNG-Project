@@ -40,8 +40,8 @@ public class NetworkTests extends BaseTests {
 	public void testDNSConfig() {
         networkPage.switchTab("dns");
         networkPage.addDNS("so");  
-        networkPage.switchTab("dyndns");
-        networkPage.switchTab("dns");
+//        networkPage.switchTab("npat");
+//        networkPage.switchTab("dns");
 	}
 	
 
