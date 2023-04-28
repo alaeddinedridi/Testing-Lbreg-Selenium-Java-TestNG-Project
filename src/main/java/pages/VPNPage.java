@@ -17,9 +17,34 @@ public class VPNPage extends BasePage{
 	private By confirmPassword = By.id("password_confirm");
 	private By save = By.id("changepwd_save");
 	private By enableNomade = By.xpath("//table[contains(@class,'conf-table-ractive conf-table-ractive-full-width')]//div[contains(@class,'conf-table-ractive-checkbox-image')]");
+	private By siteName = By.id("site_name");
+	private By remoteIP = By.id("ip");
+	private By remoteNetworkIP = By.id("distant_ip");
+	private By generateSharedKeyBtn = By.id("generate_ipSec_key_site");
+	private By remoteEquipmentList = By.xpath("//div[contains(@id,'distantEquipSelect')]//div[contains(@class,'select')]");
 	
 	public VPNPage(WebDriver driver) {
 		this.driver=driver;	
+	}
+	
+	public void enterSiteName(String name) {
+		availableElement(driver, siteName,name);
+	}
+	
+	public void selectRemoteEquipment(String option) {
+		selectElement(driver, remoteEquipmentList, option);
+	}
+	
+	public void enterRemoteAddress(String address) {
+		availableElement(driver, remoteIP,address);
+	}
+	
+	public void enterRemoteNetworkIP(String address) {
+		availableElement(driver, remoteNetworkIP,address);
+	}
+	
+	public void generateSharedKey() {
+		clickElement(driver, generateSharedKeyBtn);
 	}
 	
 	public void toggleNomadeStatus() {
