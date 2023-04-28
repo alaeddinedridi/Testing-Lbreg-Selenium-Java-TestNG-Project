@@ -25,6 +25,7 @@ import pages.FavoritesPage;
 import pages.FirewallPage;
 import pages.LoginPage;
 import pages.NetworkPage;
+import pages.VPNPage;
 
 public class BaseTests {
 
@@ -33,7 +34,7 @@ public class BaseTests {
     protected FavoritesPage favoritesPage;
     protected NetworkPage networkPage;
     protected FirewallPage firewallPage;
-    
+    protected VPNPage vpnPage;
     
     
     

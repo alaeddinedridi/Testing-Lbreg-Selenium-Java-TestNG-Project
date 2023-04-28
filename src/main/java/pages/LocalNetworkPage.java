@@ -10,6 +10,7 @@ public class LocalNetworkPage extends BasePage{
 	private WebDriver driver;
 	private By networkTile = By.id("networkAdvanced");
 	private By firewallTile = By.id("networkFirewall");
+	private By vpnTile = By.id("internetVPNTitle");
 	
 	public LocalNetworkPage(WebDriver driver) {
 		this.driver=driver;
@@ -26,4 +27,8 @@ public class LocalNetworkPage extends BasePage{
         return new FirewallPage(driver);
     }
 	
+	public VPNPage clickVPNTile(){
+		clickElement(driver,vpnTile);
+        return new VPNPage(driver);
+    }
 }

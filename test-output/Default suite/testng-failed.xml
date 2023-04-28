@@ -3,14 +3,14 @@
 <suite name="Failed suite [Default suite]" guice-stage="DEVELOPMENT">
   <test thread-count="5" name="Default test(failed)">
     <classes>
-      <class name="network.NetworkTests">
+      <class name="network.VPNTests">
         <methods>
           <include name="goHome"/>
           <include name="takeScreenshot"/>
-          <include name="testDNSConfig"/>
           <include name="setUp"/>
+          <include name="testSite2SiteVPN"/>
         </methods>
-      </class> <!-- network.NetworkTests -->
+      </class> <!-- network.VPNTests -->
     </classes>
   </test> <!-- Default test(failed) -->
 </suite> <!-- Failed suite [Default suite] -->

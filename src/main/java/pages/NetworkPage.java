@@ -3,13 +3,17 @@ package pages;
 import java.time.Duration;
 import java.util.ArrayList;
 import java.util.Arrays;
+import java.util.HashMap;
 import java.util.List;
+import java.util.Map;
+import java.util.Map.Entry;
 import java.util.NoSuchElementException;
 
 import org.openqa.selenium.By;
 import org.openqa.selenium.JavascriptExecutor;
 import org.openqa.selenium.WebDriver;
 import org.openqa.selenium.WebElement;
+import org.openqa.selenium.interactions.Actions;
 import org.openqa.selenium.support.ui.ExpectedCondition;
 import org.openqa.selenium.support.ui.ExpectedConditions;
 import org.openqa.selenium.support.ui.FluentWait;
@@ -182,6 +186,11 @@ public class NetworkPage extends BasePage{
 			List<WebElement> dns_list= wait.until(ExpectedConditions.presenceOfAllElementsLocatedBy(dns_row));
 			List<WebElement> dns_btns=new ArrayList<WebElement>();
 			List<String> ids = new ArrayList<String>();
+			
+			
+			
+			
+			
 			for (int i=1;i<dns_list.size();i++) {
 				ids.add(dns_list.get(i).getAttribute("id"));
 			}
@@ -204,14 +213,32 @@ public class NetworkPage extends BasePage{
 				if (availableElement(driver,dns_name_field,"none").getAttribute("value").length()>0) {
 //					System.out.println("the value is :" + availableElement(driver,dns_name_field,id).getAttribute("value"));
 					System.out.println("YES there is a dns");
+					clickElement(driver, dns_name_field);
 					continue;
 				}
 				System.out.println("No DNS name filled");
 				System.out.println("Trying to set DNS");
 				availableElement(driver, dns_name_field, id);
 				WebElement save_dns = availableElement(driver, dns_entry, "none").findElement(By.xpath("//td[last()]//span[contains(@class, 'save')]"));
-				System.out.println("this is the save button : "+save_dns);
-				save_dns.click();
+				HashMap<String, WebElement> hash_map = new HashMap<String, WebElement>();
+				for (int i=1;i<dns_list.size();i++) {
+					hash_map.put(dns_list.get(i).getAttribute("id"), save_dns);
+				}
+				for (Entry<String, WebElement> set :
+					hash_map.entrySet()) {
+		 
+		            // Printing all elements of a Map
+		            System.out.println(set.getKey() + " = "
+		                               + set.getValue());
+		        }
+				
+				System.out.println("this is the save button : "+hash_map.get(id));
+				clickElement(driver, dns_name_field);
+				new Actions(driver)
+                .click(hash_map.get(id))
+                .perform();
+//				hash_map.get(id).click();
+//				save_dns.click();
 				System.out.println("DNS set, ohohohoho");
 				//selenium cannot find elements with display none so we use javascript
 				

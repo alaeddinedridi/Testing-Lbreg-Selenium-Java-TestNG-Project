@@ -1,0 +1,88 @@
+package pages;
+
+import org.openqa.selenium.By;
+import org.openqa.selenium.WebDriver;
+
+import base.BasePage;
+
+public class VPNPage extends BasePage{
+	
+	private WebDriver driver;
+	private By vpnTile = By.id("internetVPNTitle");
+	private By vpnSite = By.id("tab_vpnSite2site");
+	private By vpnNomade = By.id("tab_vpnNomade");
+	private By add = By.xpath("//div[contains(@id,'content_template_container')]//a[contains(text(), 'Ajouter') or contains(text(), 'Add')]");
+	private By username = By.id("user_name");
+	private By password = By.id("password");
+	private By confirmPassword = By.id("password_confirm");
+	private By save = By.id("changepwd_save");
+	private By enableNomade = By.xpath("//table[contains(@class,'conf-table-ractive conf-table-ractive-full-width')]//div[contains(@class,'conf-table-ractive-checkbox-image')]");
+	
+	public VPNPage(WebDriver driver) {
+		this.driver=driver;	
+	}
+	
+	public void toggleNomadeStatus() {
+		try {
+			Thread.sleep(1500);
+			clickElement(driver, enableNomade);
+		}catch(Exception e) {
+			
+		}
+	}
+	
+	public void addUser() {
+		try {
+			Thread.sleep(3000);
+			clickElement(driver, add);
+		}catch(Exception e) {
+			
+		}
+		
+	}
+	
+	public void createNomade() {
+		try {
+			Thread.sleep(1000);
+			clickElement(driver, save);
+		}catch(Exception e) {
+			
+		}
+		
+	}
+	
+	public void enterUsername(String text) {
+		availableElement(driver, username, text);
+	}
+	
+	public void enterPassword(String psw) {
+		availableElement(driver, password, psw);
+	}
+	
+	public void enterConfirmPassword(String psw) {
+		availableElement(driver, confirmPassword,psw);
+	}
+	
+	
+	public void switchTab(String tab_name) {
+		try {
+			Thread.sleep(3000);
+			if (tab_name == "site") {
+				clickElement(driver,vpnSite);
+			}else if (tab_name == "nomade") {
+				clickElement(driver,vpnNomade);
+			}
+			
+			
+			
+		} catch (Exception e) {
+			// TODO Auto-generated catch block
+			e.printStackTrace();
+		}
+		
+		
+	}
+	
+	
+	
+}
