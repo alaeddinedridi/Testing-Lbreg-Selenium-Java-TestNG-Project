@@ -28,6 +28,7 @@ public class VPNTests extends BaseTests {
 		vpnPage.enterRemoteNetworkIP("192.168.3.0/24");
 		vpnPage.generateSharedKey();
 		vpnPage.selectRemoteEquipment("s2s-dfault");
+		vpnPage.addSite();
 	}
 	
 }

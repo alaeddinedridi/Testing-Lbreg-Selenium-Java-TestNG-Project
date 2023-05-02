@@ -21,10 +21,15 @@ public class VPNPage extends BasePage{
 	private By remoteIP = By.id("ip");
 	private By remoteNetworkIP = By.id("distant_ip");
 	private By generateSharedKeyBtn = By.id("generate_ipSec_key_site");
-	private By remoteEquipmentList = By.xpath("//div[contains(@id,'distantEquipSelect')]//div[contains(@class,'select')]");
+	private By remoteEquipmentList = By.xpath("//div[contains(@id,'distantEquipSelect')]//select[contains(@class,'select')]");
+	private By siteSave = By.id("site_save");
 	
 	public VPNPage(WebDriver driver) {
 		this.driver=driver;	
+	}
+	
+	public void addSite() {
+		clickElement(driver, siteSave);
 	}
 	
 	public void enterSiteName(String name) {
