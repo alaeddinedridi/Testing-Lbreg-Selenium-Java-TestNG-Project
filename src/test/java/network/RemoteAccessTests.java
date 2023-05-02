@@ -11,6 +11,11 @@ public class RemoteAccessTests extends BaseTests{
 	public void testRemoteAccess() {
 		LocalNetworkPage localNetworkPage= favoritesPage.doubleNextPage();
         remoteAccessPage= localNetworkPage.clickRemoteAccessTile();
-        networkPage.toFrame();
+        remoteAccessPage.toFrame();
+        remoteAccessPage.EnableRemoteAccess();
+        remoteAccessPage.enterUser("ALA");
+        remoteAccessPage.enterPassword("Test@1234");
+        remoteAccessPage.enterPort("10544");
+        remoteAccessPage.create();
 	}
 }
