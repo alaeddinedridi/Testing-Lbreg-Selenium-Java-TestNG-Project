@@ -2,24 +2,24 @@
 <testng-results ignored="0" total="2" passed="2" failed="0" skipped="0">
   <reporter-output>
   </reporter-output>
-  <suite started-at="2023-05-02T10:10:50 WAT" name="Default suite" finished-at="2023-05-02T10:11:19 WAT" duration-ms="29223">
+  <suite started-at="2023-05-02T11:38:31 WAT" name="Default suite" finished-at="2023-05-02T11:38:57 WAT" duration-ms="25904">
     <groups>
     </groups>
-    <test started-at="2023-05-02T10:10:50 WAT" name="Default test" finished-at="2023-05-02T10:11:19 WAT" duration-ms="29223">
+    <test started-at="2023-05-02T11:38:31 WAT" name="Default test" finished-at="2023-05-02T11:38:57 WAT" duration-ms="25904">
       <class name="network.VPNTests">
-        <test-method is-config="true" signature="setUp()[pri:0, instance:network.VPNTests@1a942c18]" started-at="2023-05-02T10:10:50 WAT" name="setUp" finished-at="2023-05-02T10:10:53 WAT" duration-ms="3132" status="PASS">
+        <test-method is-config="true" signature="setUp()[pri:0, instance:network.VPNTests@1a942c18]" started-at="2023-05-02T11:38:31 WAT" name="setUp" finished-at="2023-05-02T11:38:33 WAT" duration-ms="2602" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- setUp -->
-        <test-method is-config="true" signature="goHome()[pri:0, instance:network.VPNTests@1a942c18]" started-at="2023-05-02T10:10:53 WAT" name="goHome" finished-at="2023-05-02T10:11:01 WAT" duration-ms="7312" status="PASS">
+        <test-method is-config="true" signature="goHome()[pri:0, instance:network.VPNTests@1a942c18]" started-at="2023-05-02T11:38:34 WAT" name="goHome" finished-at="2023-05-02T11:38:39 WAT" duration-ms="5146" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- goHome -->
-        <test-method signature="testNomadeVPN()[pri:1, instance:network.VPNTests@1a942c18]" started-at="2023-05-02T10:11:01 WAT" name="testNomadeVPN" finished-at="2023-05-02T10:11:15 WAT" duration-ms="14231" status="PASS">
+        <test-method signature="testNomadeVPN()[pri:1, instance:network.VPNTests@1a942c18]" started-at="2023-05-02T11:38:39 WAT" name="testNomadeVPN" finished-at="2023-05-02T11:38:52 WAT" duration-ms="13622" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- testNomadeVPN -->
-        <test-method is-config="true" signature="takeScreenshot(org.testng.ITestResult)[pri:0, instance:network.VPNTests@1a942c18]" started-at="2023-05-02T10:11:15 WAT" name="takeScreenshot" finished-at="2023-05-02T10:11:15 WAT" duration-ms="115" status="PASS">
+        <test-method is-config="true" signature="takeScreenshot(org.testng.ITestResult)[pri:0, instance:network.VPNTests@1a942c18]" started-at="2023-05-02T11:38:52 WAT" name="takeScreenshot" finished-at="2023-05-02T11:38:52 WAT" duration-ms="127" status="PASS">
           <params>
             <param index="0">
               <value>
@@ -30,11 +30,11 @@
           <reporter-output>
           </reporter-output>
         </test-method> <!-- takeScreenshot -->
-        <test-method signature="testSite2SiteVPN()[pri:2, instance:network.VPNTests@1a942c18]" started-at="2023-05-02T10:11:15 WAT" name="testSite2SiteVPN" finished-at="2023-05-02T10:11:19 WAT" duration-ms="4251" status="PASS">
+        <test-method signature="testSite2SiteVPN()[pri:2, instance:network.VPNTests@1a942c18]" started-at="2023-05-02T11:38:52 WAT" name="testSite2SiteVPN" finished-at="2023-05-02T11:38:57 WAT" duration-ms="4205" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- testSite2SiteVPN -->
-        <test-method is-config="true" signature="takeScreenshot(org.testng.ITestResult)[pri:0, instance:network.VPNTests@1a942c18]" started-at="2023-05-02T10:11:19 WAT" name="takeScreenshot" finished-at="2023-05-02T10:11:19 WAT" duration-ms="133" status="PASS">
+        <test-method is-config="true" signature="takeScreenshot(org.testng.ITestResult)[pri:0, instance:network.VPNTests@1a942c18]" started-at="2023-05-02T11:38:57 WAT" name="takeScreenshot" finished-at="2023-05-02T11:38:57 WAT" duration-ms="154" status="PASS">
           <params>
             <param index="0">
               <value>

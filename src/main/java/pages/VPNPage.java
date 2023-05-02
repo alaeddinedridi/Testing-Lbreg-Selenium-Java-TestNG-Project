@@ -16,7 +16,7 @@ public class VPNPage extends BasePage{
 	private By password = By.id("password");
 	private By confirmPassword = By.id("password_confirm");
 	private By save = By.id("changepwd_save");
-	private By enableNomade = By.xpath("//table[contains(@class,'conf-table-ractive conf-table-ractive-full-width')]//div[contains(@class,'conf-table-ractive-checkbox-image')]");
+	private By enableNomade = By.xpath("//div[contains(@class,'conf-table-ractive-checkbox')]//div[contains(@class,'conf-table-ractive-checkbox-image')]");
 	private By siteName = By.id("site_name");
 	private By remoteIP = By.id("ip");
 	private By remoteNetworkIP = By.id("distant_ip");
@@ -52,12 +52,12 @@ public class VPNPage extends BasePage{
 		clickElement(driver, generateSharedKeyBtn);
 	}
 	
-	public void toggleNomadeStatus() {
+	public void EnableNomadeStatus() {
 		try {
-			Thread.sleep(1500);
+			Thread.sleep(3000);
 			clickElement(driver, enableNomade);
 		}catch(Exception e) {
-			
+			System.out.println(e);
 		}
 	}
 	
@@ -66,7 +66,7 @@ public class VPNPage extends BasePage{
 			Thread.sleep(3000);
 			clickElement(driver, add);
 		}catch(Exception e) {
-			
+			System.out.println(e);
 		}
 		
 	}

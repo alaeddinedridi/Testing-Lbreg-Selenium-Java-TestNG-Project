@@ -16,7 +16,7 @@ public class VPNTests extends BaseTests {
 		vpnPage.enterPassword("Test@1234");
 		vpnPage.enterConfirmPassword("Test@1234");
 		vpnPage.createNomade();
-		vpnPage.toggleNomadeStatus();
+		vpnPage.EnableNomadeStatus();
 		vpnPage.switchTab("site");
 	}
 	
