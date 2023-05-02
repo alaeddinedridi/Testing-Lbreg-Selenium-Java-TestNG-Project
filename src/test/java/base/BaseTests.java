@@ -25,6 +25,7 @@ import pages.FavoritesPage;
 import pages.FirewallPage;
 import pages.LoginPage;
 import pages.NetworkPage;
+import pages.RemoteAccessPage;
 import pages.VPNPage;
 
 public class BaseTests {
@@ -35,7 +36,7 @@ public class BaseTests {
     protected NetworkPage networkPage;
     protected FirewallPage firewallPage;
     protected VPNPage vpnPage;
-    
+    protected RemoteAccessPage remoteAccessPage;
     
     
     @BeforeTest

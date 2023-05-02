@@ -11,6 +11,7 @@ public class LocalNetworkPage extends BasePage{
 	private By networkTile = By.id("networkAdvanced");
 	private By firewallTile = By.id("networkFirewall");
 	private By vpnTile = By.id("internetVPNTitle");
+	private By RemoteAccessTile = By.id("internetRemote");
 	
 	public LocalNetworkPage(WebDriver driver) {
 		this.driver=driver;
@@ -30,5 +31,10 @@ public class LocalNetworkPage extends BasePage{
 	public VPNPage clickVPNTile(){
 		clickElement(driver,vpnTile);
         return new VPNPage(driver);
+    }
+	
+	public RemoteAccessPage clickRemoteAccessTile(){
+		clickElement(driver,RemoteAccessTile);
+        return new RemoteAccessPage(driver);
     }
 }
