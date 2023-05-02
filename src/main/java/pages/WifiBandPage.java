@@ -34,6 +34,8 @@ public class WifiBandPage extends BasePage{
 	private WebElement WifiStandardElement;
 	private WebElement WifiWPSElement;
 	
+	
+	
 	public WifiBandPage(WebDriver driver) {
 		this.driver=driver;
 	}

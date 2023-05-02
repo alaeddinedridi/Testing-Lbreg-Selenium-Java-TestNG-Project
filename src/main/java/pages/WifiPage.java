@@ -17,6 +17,7 @@ public class WifiPage extends BasePage{
 	private By wifiBothLink = By.id("wifi_accesspointboth_link");
 	private By wifi2GLink = By.id("wifi_accesspoint24_link");
 	private By wifi5GLink = By.id("wifi_accesspoint5_link");
+	private By wifiGuestLink = By.id("wifi_accesspointguest_link");
 	private By frame = By.id("iframeapp");
 
 	
@@ -44,6 +45,10 @@ public class WifiPage extends BasePage{
 		return new WifiBandPage(driver);
 	}
 	
+	public WifiBandPage configWifiGuest() {
+		clickElement(driver, wifiGuestLink);
+		return new WifiBandPage(driver);
+	}
 	
 	public void toFrame(){
 		switchToFrame(driver);

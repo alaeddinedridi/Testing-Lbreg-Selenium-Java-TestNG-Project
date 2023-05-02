@@ -71,4 +71,10 @@ public class WifiTests extends BaseTests{
         softAssert.assertAll();
 	}
    
+	@Test(priority=3)
+	public void testWifiGuest() {
+		wifiBandPage.goBack();
+		wifiBandPage = wifiPage.configWifiGuest();
+		
+	}
 }
