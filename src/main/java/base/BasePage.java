@@ -39,6 +39,13 @@ public class BasePage {
         return elm;
     }
 	
+	protected WebElement clickElement(WebDriver driver, WebElement element){
+		WebDriverWait wait = new WebDriverWait(driver,Duration.ofSeconds(30));
+		WebElement elm= wait.until(ExpectedConditions.elementToBeClickable(element));
+        elm.click();
+        return elm;
+    }
+	
 	protected WebElement availableElement(WebDriver driver,By locator, String value){
 		WebDriverWait wait = new WebDriverWait(driver,Duration.ofSeconds(20));
 		WebElement elm = wait.until(ExpectedConditions.visibilityOfElementLocated(locator));

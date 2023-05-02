@@ -1,51 +1,121 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<testng-results ignored="0" total="2" passed="2" failed="0" skipped="0">
+<testng-results ignored="0" total="2" passed="1" failed="1" skipped="0">
   <reporter-output>
   </reporter-output>
-  <suite started-at="2023-05-02T11:38:31 WAT" name="Default suite" finished-at="2023-05-02T11:38:57 WAT" duration-ms="25904">
+  <suite started-at="2023-05-02T14:06:18 WAT" name="Default suite" finished-at="2023-05-02T14:06:37 WAT" duration-ms="18942">
     <groups>
     </groups>
-    <test started-at="2023-05-02T11:38:31 WAT" name="Default test" finished-at="2023-05-02T11:38:57 WAT" duration-ms="25904">
-      <class name="network.VPNTests">
-        <test-method is-config="true" signature="setUp()[pri:0, instance:network.VPNTests@1a942c18]" started-at="2023-05-02T11:38:31 WAT" name="setUp" finished-at="2023-05-02T11:38:33 WAT" duration-ms="2602" status="PASS">
+    <test started-at="2023-05-02T14:06:18 WAT" name="Default test" finished-at="2023-05-02T14:06:37 WAT" duration-ms="18942">
+      <class name="network.NetworkTests">
+        <test-method is-config="true" signature="setUp()[pri:0, instance:network.NetworkTests@1a942c18]" started-at="2023-05-02T14:06:18 WAT" name="setUp" finished-at="2023-05-02T14:06:20 WAT" duration-ms="2202" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- setUp -->
-        <test-method is-config="true" signature="goHome()[pri:0, instance:network.VPNTests@1a942c18]" started-at="2023-05-02T11:38:34 WAT" name="goHome" finished-at="2023-05-02T11:38:39 WAT" duration-ms="5146" status="PASS">
+        <test-method is-config="true" signature="goHome()[pri:0, instance:network.NetworkTests@1a942c18]" started-at="2023-05-02T14:06:20 WAT" name="goHome" finished-at="2023-05-02T14:06:24 WAT" duration-ms="4501" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- goHome -->
-        <test-method signature="testNomadeVPN()[pri:1, instance:network.VPNTests@1a942c18]" started-at="2023-05-02T11:38:39 WAT" name="testNomadeVPN" finished-at="2023-05-02T11:38:52 WAT" duration-ms="13622" status="PASS">
+        <test-method signature="testNATPATConfig()[pri:1, instance:network.NetworkTests@1a942c18]" started-at="2023-05-02T14:06:24 WAT" name="testNATPATConfig" finished-at="2023-05-02T14:06:28 WAT" duration-ms="3470" status="PASS">
           <reporter-output>
           </reporter-output>
-        </test-method> <!-- testNomadeVPN -->
-        <test-method is-config="true" signature="takeScreenshot(org.testng.ITestResult)[pri:0, instance:network.VPNTests@1a942c18]" started-at="2023-05-02T11:38:52 WAT" name="takeScreenshot" finished-at="2023-05-02T11:38:52 WAT" duration-ms="127" status="PASS">
+        </test-method> <!-- testNATPATConfig -->
+        <test-method is-config="true" signature="takeScreenshot(org.testng.ITestResult)[pri:0, instance:network.NetworkTests@1a942c18]" started-at="2023-05-02T14:06:28 WAT" name="takeScreenshot" finished-at="2023-05-02T14:06:28 WAT" duration-ms="145" status="PASS">
           <params>
             <param index="0">
               <value>
-                <![CDATA[[TestResult name=testNomadeVPN status=SUCCESS method=VPNTests.testNomadeVPN()[pri:1, instance:network.VPNTests@1a942c18] output={null}]]]>
+                <![CDATA[[TestResult name=testNATPATConfig status=SUCCESS method=NetworkTests.testNATPATConfig()[pri:1, instance:network.NetworkTests@1a942c18] output={null}]]]>
               </value>
             </param>
           </params>
           <reporter-output>
           </reporter-output>
         </test-method> <!-- takeScreenshot -->
-        <test-method signature="testSite2SiteVPN()[pri:2, instance:network.VPNTests@1a942c18]" started-at="2023-05-02T11:38:52 WAT" name="testSite2SiteVPN" finished-at="2023-05-02T11:38:57 WAT" duration-ms="4205" status="PASS">
+        <test-method signature="testDNSConfig()[pri:2, instance:network.NetworkTests@1a942c18]" started-at="2023-05-02T14:06:28 WAT" name="testDNSConfig" finished-at="2023-05-02T14:06:37 WAT" duration-ms="8455" status="FAIL">
+          <exception class="org.openqa.selenium.ElementClickInterceptedException">
+            <message>
+              <![CDATA[element click intercepted: Element <span class="Translation  save txt-underline" data-translation="networkAdvanced.DNS.secondSection.submit">...</span> is not clickable at point (709, 334). Other element would receive the click: <div class="loading_screen" tabindex="0" style="display: block;">...</div>
+  (Session info: chrome=112.0.5615.138)
+Build info: version: '4.8.0', revision: '267030adea'
+System info: os.name: 'Windows 10', os.arch: 'amd64', os.version: '10.0', java.version: '17.0.2'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [ae67df46df2f5885a671edbb52c90515, clickElement {id=d4682775-cc45-45f4-a40c-27372d332097}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 112.0.5615.138, chrome: {chromedriverVersion: 112.0.5615.49 (bd2a7bcb881c..., userDataDir: C:\Users\ALADDI~1.DRI\AppDa...}, goog:chromeOptions: {debuggerAddress: localhost:51838}, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: WINDOWS, proxy: Proxy(), se:cdp: ws://localhost:51838/devtoo..., se:cdpVersion: 112.0.5615.138, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Element: [[[[ChromeDriver: chrome on WINDOWS (ae67df46df2f5885a671edbb52c90515)] -> id: 90:00:DB:CC:DF:77]] -> xpath: //td[last()]//span[contains(@class, 'save')]]
+Session ID: ae67df46df2f5885a671edbb52c90515]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[org.openqa.selenium.ElementClickInterceptedException: element click intercepted: Element <span class="Translation  save txt-underline" data-translation="networkAdvanced.DNS.secondSection.submit">...</span> is not clickable at point (709, 334). Other element would receive the click: <div class="loading_screen" tabindex="0" style="display: block;">...</div>
+  (Session info: chrome=112.0.5615.138)
+Build info: version: '4.8.0', revision: '267030adea'
+System info: os.name: 'Windows 10', os.arch: 'amd64', os.version: '10.0', java.version: '17.0.2'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [ae67df46df2f5885a671edbb52c90515, clickElement {id=d4682775-cc45-45f4-a40c-27372d332097}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 112.0.5615.138, chrome: {chromedriverVersion: 112.0.5615.49 (bd2a7bcb881c..., userDataDir: C:\Users\ALADDI~1.DRI\AppDa...}, goog:chromeOptions: {debuggerAddress: localhost:51838}, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: WINDOWS, proxy: Proxy(), se:cdp: ws://localhost:51838/devtoo..., se:cdpVersion: 112.0.5615.138, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Element: [[[[ChromeDriver: chrome on WINDOWS (ae67df46df2f5885a671edbb52c90515)] -> id: 90:00:DB:CC:DF:77]] -> xpath: //td[last()]//span[contains(@class, 'save')]]
+Session ID: ae67df46df2f5885a671edbb52c90515
+at java.base/jdk.internal.reflect.NativeConstructorAccessorImpl.newInstance0(Native Method)
+at java.base/jdk.internal.reflect.NativeConstructorAccessorImpl.newInstance(NativeConstructorAccessorImpl.java:77)
+at java.base/jdk.internal.reflect.DelegatingConstructorAccessorImpl.newInstance(DelegatingConstructorAccessorImpl.java:45)
+at java.base/java.lang.reflect.Constructor.newInstanceWithCaller(Constructor.java:499)
+at java.base/java.lang.reflect.Constructor.newInstance(Constructor.java:480)
+at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.createException(W3CHttpResponseCodec.java:200)
+at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:133)
+at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:53)
+at org.openqa.selenium.remote.HttpCommandExecutor.execute(HttpCommandExecutor.java:184)
+at org.openqa.selenium.remote.service.DriverCommandExecutor.invokeExecute(DriverCommandExecutor.java:167)
+at org.openqa.selenium.remote.service.DriverCommandExecutor.execute(DriverCommandExecutor.java:142)
+at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:543)
+at org.openqa.selenium.remote.RemoteWebElement.execute(RemoteWebElement.java:257)
+at org.openqa.selenium.remote.RemoteWebElement.click(RemoteWebElement.java:78)
+at base.BasePage.clickElement(BasePage.java:45)
+at pages.NetworkPage.addDNS(NetworkPage.java:228)
+at network.NetworkTests.testDNSConfig(NetworkTests.java:42)
+at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77)
+at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+at java.base/java.lang.reflect.Method.invoke(Method.java:568)
+at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:139)
+at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:677)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:221)
+at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:50)
+at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:969)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:194)
+at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:148)
+at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:128)
+at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
+at org.testng.TestRunner.privateRun(TestRunner.java:829)
+at org.testng.TestRunner.run(TestRunner.java:602)
+at org.testng.SuiteRunner.runTest(SuiteRunner.java:437)
+at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:431)
+at org.testng.SuiteRunner.privateRun(SuiteRunner.java:391)
+at org.testng.SuiteRunner.run(SuiteRunner.java:330)
+at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+at org.testng.TestNG.runSuitesSequentially(TestNG.java:1256)
+at org.testng.TestNG.runSuitesLocally(TestNG.java:1176)
+at org.testng.TestNG.runSuites(TestNG.java:1099)
+at org.testng.TestNG.run(TestNG.java:1067)
+at org.testng.remote.AbstractRemoteTestNG.run(AbstractRemoteTestNG.java:115)
+at org.testng.remote.RemoteTestNG.initAndRun(RemoteTestNG.java:251)
+at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:77)
+]]>
+            </full-stacktrace>
+          </exception> <!-- org.openqa.selenium.ElementClickInterceptedException -->
           <reporter-output>
           </reporter-output>
-        </test-method> <!-- testSite2SiteVPN -->
-        <test-method is-config="true" signature="takeScreenshot(org.testng.ITestResult)[pri:0, instance:network.VPNTests@1a942c18]" started-at="2023-05-02T11:38:57 WAT" name="takeScreenshot" finished-at="2023-05-02T11:38:57 WAT" duration-ms="154" status="PASS">
+        </test-method> <!-- testDNSConfig -->
+        <test-method is-config="true" signature="takeScreenshot(org.testng.ITestResult)[pri:0, instance:network.NetworkTests@1a942c18]" started-at="2023-05-02T14:06:37 WAT" name="takeScreenshot" finished-at="2023-05-02T14:06:37 WAT" duration-ms="119" status="PASS">
           <params>
             <param index="0">
               <value>
-                <![CDATA[[TestResult name=testSite2SiteVPN status=SUCCESS method=VPNTests.testSite2SiteVPN()[pri:2, instance:network.VPNTests@1a942c18] output={null}]]]>
+                <![CDATA[[TestResult name=testDNSConfig status=FAILURE method=NetworkTests.testDNSConfig()[pri:2, instance:network.NetworkTests@1a942c18] output={null}]]]>
               </value>
             </param>
           </params>
           <reporter-output>
           </reporter-output>
         </test-method> <!-- takeScreenshot -->
-      </class> <!-- network.VPNTests -->
+      </class> <!-- network.NetworkTests -->
     </test> <!-- Default test -->
   </suite> <!-- Default suite -->
 </testng-results>

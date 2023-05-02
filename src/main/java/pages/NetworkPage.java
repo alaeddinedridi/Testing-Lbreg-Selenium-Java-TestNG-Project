@@ -199,7 +199,8 @@ public class NetworkPage extends BasePage{
 			//remove empty elements
 			ids.removeAll(Arrays.asList(""));
 			
-			for (String id : ids) {
+			
+			for (String id: ids) {
 				
 				By dns_name_field = By.id(id+"_dns_value");
 				By dns_entry = By.id(id);
@@ -211,53 +212,23 @@ public class NetworkPage extends BasePage{
 				
 				System.out.println("Check if there's a dns name filled");
 				if (availableElement(driver,dns_name_field,"none").getAttribute("value").length()>0) {
-//					System.out.println("the value is :" + availableElement(driver,dns_name_field,id).getAttribute("value"));
-					System.out.println("YES there is a dns");
+					System.out.println("YES there is a dns so skiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiip");
 					clickElement(driver, dns_name_field);
 					continue;
 				}
 				System.out.println("No DNS name filled");
 				System.out.println("Trying to set DNS");
-				availableElement(driver, dns_name_field, id);
+//				availableElement(driver, dns_name_field, id);
+				
 				WebElement save_dns = availableElement(driver, dns_entry, "none").findElement(By.xpath("//td[last()]//span[contains(@class, 'save')]"));
-				HashMap<String, WebElement> hash_map = new HashMap<String, WebElement>();
-				for (int i=1;i<dns_list.size();i++) {
-					hash_map.put(dns_list.get(i).getAttribute("id"), save_dns);
-				}
-				for (Entry<String, WebElement> set :
-					hash_map.entrySet()) {
-		 
-		            // Printing all elements of a Map
-		            System.out.println(set.getKey() + " = "
-		                               + set.getValue());
-		        }
 				
-				System.out.println("this is the save button : "+hash_map.get(id));
-				clickElement(driver, dns_name_field);
-				new Actions(driver)
-                .click(hash_map.get(id))
-                .perform();
-//				hash_map.get(id).click();
-//				save_dns.click();
+			
+				//clickElement(driver, dns_name_field);
+				
+				clickElement(driver, save_dns);
 				System.out.println("DNS set, ohohohoho");
+				
 				//selenium cannot find elements with display none so we use javascript
-				
-//				WebDriverWait waitDriver = new WebDriverWait(driver,Duration.ofSeconds(20));
-//
-//				waitDriver.until(new ExpectedCondition<Boolean>() {
-//				    public Boolean apply(WebDriver driver) {
-//				    	WebElement loader_elm=availableElement(driver, loader, "none");
-//				    	JavascriptExecutor je = (JavascriptExecutor)driver;
-//				    	Object style=je.executeScript("return arguments[0].getAttribute('style');", loader_elm);
-//				    	System.out.println("style value of the element is "+style);
-//				        if(style.equals("display: none;"))
-//				            return true;
-//				        else
-//				            return false;
-//				    }
-//				});
-				
-				System.out.println("enregistrer for "+dns_entry+" :"+save_dns);
 				
 			}
 		} catch (InterruptedException e) {

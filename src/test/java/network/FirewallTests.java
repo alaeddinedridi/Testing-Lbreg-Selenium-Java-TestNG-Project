@@ -29,6 +29,7 @@ public class FirewallTests extends BaseTests {
 		
 		firewallPage.accessRulesPage();
 		firewallPage.addIPv4Rule("test1","TCP","192.168.1.15","255.255.255.0","1-65500","172.16.33.10","255.255.255.0","6709","Accept");
+		firewallPage.addIPv4Rule("test2","TCP","172.16.33.10","255.255.255.0","1-65500","192.168.1.15","255.255.255.0","6710","Drop");
 	}
 	
 }
