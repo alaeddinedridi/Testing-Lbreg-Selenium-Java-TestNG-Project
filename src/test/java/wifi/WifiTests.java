@@ -23,9 +23,9 @@ public class WifiTests extends BaseTests{
         wifiPage=favoritesPage.clickOnWifiTile();
         wifiPage.toFrame();
         // here we set values both or 2
-        wifiBandPage = wifiPage.configWifi2G("both");
-        wifiBandPage.setWifiSSID("REG-ALA-2.4G");
-        wifiBandPage.setWifiPassword("dridi@1234");
+        wifiBandPage = wifiPage.configWifi2G("2");
+        wifiBandPage.setWifiSSID("REG-ALA-2.4G","2G");
+        wifiBandPage.setWifiPassword("dridi@1234","2G");
         wifiBandPage.setSeperateBands("0");
         wifiBandPage.advancedParams();
         wifiBandPage.setSecurityType("wpa2p");
@@ -50,8 +50,8 @@ public class WifiTests extends BaseTests{
     public void testWifi5G(){
 		wifiBandPage.goBack();
 		wifiBandPage = wifiPage.configWifi5G();
-        wifiBandPage.setWifiSSID("REG-ALA-5G");
-        wifiBandPage.setWifiPassword("dridi@12345");
+        wifiBandPage.setWifiSSID("REG-ALA-5G","5G");
+        wifiBandPage.setWifiPassword("dridi@12345","5G");
         wifiBandPage.setSeperateBands("0");
         wifiBandPage.advancedParams();
         wifiBandPage.setSecurityType("wpa2p");
@@ -75,6 +75,11 @@ public class WifiTests extends BaseTests{
 	public void testWifiGuest() {
 		wifiBandPage.goBack();
 		wifiBandPage = wifiPage.configWifiGuest();
-		
+		wifiBandPage.enableGuestWifi();
+		wifiBandPage.setWifiSSID("REG-ALA-Guest","guest");
+		wifiBandPage.setSecurityType("wpa2p");
+		wifiBandPage.setWifiPassword("test@guest", "guest");
+		wifiBandPage.setGuestWifiDuration("0");
+		wifiBandPage.save();
 	}
 }

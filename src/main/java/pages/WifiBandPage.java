@@ -15,10 +15,15 @@ import base.BasePage;
 public class WifiBandPage extends BasePage{
 	private WebDriver driver;
 	private By wifiSSID = By.id("wifi_private_ssid");
+	private By wifiGuestSSID = By.id("wifi_guest_ssid"); 
+	private By wifiGuestDuration = By.id("wifi_guest_duration");
+	private By wifiGuestEnable = By.id("wifi_guest_activation_id_1");
 	private By wifiPassword = By.id("wifi_private_securitykey");
+	private By wifiGuestPassword = By.id("wifi_guest_securitykey");
 	private By seperateBand = By.id("wifi_private_different_ssid");
 	private By advancedParamsLink = By.id("advanced_parameters_link");
 	private By securityType = By.id("wifi_private_securitytype");
+	private By guestsecurityType = By.id("wifi_guest_securitytype");
 	private By radioChannel = By.id("wifi_private_radiochannel_mode");
 	private By radio5GChannel = By.id("wifi_private_radiochannel_mode2");
 	private By standardMode = By.id("wifi_private_mode24");
@@ -27,7 +32,6 @@ public class WifiBandPage extends BasePage{
 	private By save = By.id("save");
 	private By returnBtn = By.id("app_close");
 	private WebElement WifiSSIDElement;
-	private String ssidValue;
 	private WebElement WifiPasswordElement;
 	private WebElement WifiSecTypeElement;
 	private WebElement WifiChannelElement;
@@ -40,8 +44,23 @@ public class WifiBandPage extends BasePage{
 		this.driver=driver;
 	}
 	
-	public void setWifiSSID(String SSID) {
-		availableElement(driver,wifiSSID,SSID);
+	public void enableGuestWifi() {
+		clickElement(driver, wifiGuestEnable);
+	}
+	
+	public void setGuestWifiDuration(String option) {
+		selectElement(driver, wifiGuestDuration, option);
+	}
+	
+	public void setWifiSSID(String SSID,String wifi) {
+		if (wifi == "guest") {
+			availableElement(driver,wifiGuestSSID,SSID);
+		}else if (wifi == "2G") {
+			availableElement(driver,wifiSSID,SSID);
+		}else if (wifi == "5G") {
+			availableElement(driver,wifiSSID,SSID);
+		}
+		
 	}
 	
 	public String getWifiSSID() {
@@ -49,8 +68,15 @@ public class WifiBandPage extends BasePage{
 		return WifiSSIDElement.getAttribute("value");
 	}
 	
-	public void setWifiPassword(String password) {
-		this.WifiPasswordElement = availableElement(driver,wifiPassword,password);
+	public void setWifiPassword(String password,String wifi) {
+		if (wifi == "guest") {
+			this.WifiPasswordElement= availableElement(driver,wifiGuestPassword,password);
+		}else if (wifi == "2G") {
+			this.WifiPasswordElement = availableElement(driver,wifiPassword,password);
+		}else if (wifi == "5G") {
+			this.WifiPasswordElement = availableElement(driver,wifiPassword,password);
+		}
+		
 	}
 	
 	public String getWifiPassword() {
