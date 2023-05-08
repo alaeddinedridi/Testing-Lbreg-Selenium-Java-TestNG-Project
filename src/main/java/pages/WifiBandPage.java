@@ -37,7 +37,7 @@ public class WifiBandPage extends BasePage{
 	private WebElement WifiChannelElement;
 	private WebElement WifiStandardElement;
 	private WebElement WifiWPSElement;
-	
+	private By confirm = By.id("popup_guest_confirm_submit");
 	
 	
 	public WifiBandPage(WebDriver driver) {
@@ -92,13 +92,45 @@ public class WifiBandPage extends BasePage{
 		clickElement(driver,advancedParamsLink);
 	}
 	
-	public void setSecurityType(String option) {
-		selectElement(driver,securityType,option);
+	public void setSecurityType(String option,String wifi) {
+		
+		if (wifi == "guest") {
+			selectElement(driver,guestsecurityType,option);
+			
+		}else if (wifi == "2G") {
+			selectElement(driver,securityType,option);
+		
+		}else if (wifi == "5G") {
+			selectElement(driver,securityType,option);
+		
+		}
+		
 	}
 	
-	public String getSecurityType() {
-		WifiSecTypeElement = availableElement(driver,securityType,"none");
+	public void saveWithPopup() {
+		WebDriverWait wait = new WebDriverWait(driver,Duration.ofSeconds(60));
+		WebElement elm= wait.until(ExpectedConditions.elementToBeClickable(save));
+		if (elm.isEnabled()) {
+			((JavascriptExecutor)driver).executeScript("arguments[0].click();", elm);			
+		}else {
+			System.out.println("elm not enabled");
+		}
+		
+		WebElement btn_confirm = wait.until(ExpectedConditions.elementToBeClickable(confirm));
+		((JavascriptExecutor)driver).executeScript("arguments[0].click();", btn_confirm);
+	}
+	
+	public String getSecurityType(String wifi) {
+		
+		if (wifi == "guest") {
+			WifiSecTypeElement = availableElement(driver,guestsecurityType,"none");
+		}else if (wifi == "2G") {
+			WifiSecTypeElement = availableElement(driver,securityType,"none");
+		}else if (wifi == "5G") {
+			WifiSecTypeElement = availableElement(driver,securityType,"none");
+		}
 		return WifiSecTypeElement.getAttribute("value");
+		
 	}
 	
 	

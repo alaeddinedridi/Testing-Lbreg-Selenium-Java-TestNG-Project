@@ -50,7 +50,7 @@
               <ul>
                 <li>
                   <a href="#" panel-name="test-xml-Default_suite" class="navigator-link ">
-                    <span>C:\Users\aladdine.dridi\AppData\Local\Temp\testng-eclipse--776795436\testng-customsuite.xml</span>
+                    <span>C:\Users\aladdine.dridi\AppData\Local\Temp\testng-eclipse-111057462\testng-customsuite.xml</span>
                   </a> <!-- navigator-link  -->
                 </li>
                 <li>
@@ -92,7 +92,7 @@
               <div class="suite-section-content">
                 <ul>
                   <li>
-                    <span class="method-stats">3 methods, 1 failed,   2 passed</span>
+                    <span class="method-stats">2 methods, 1 failed,   1 passed</span>
                   </li>
                   <li>
                     <span class="method-list-title failed">Failed methods</span>
@@ -103,7 +103,7 @@
                     <div class="method-list-content failed suite-Default_suite">
                       <span>
                         <img src="failed.png" width="3%"/>
-                        <a href="#" panel-name="suite-Default_suite" title="wifi.WifiTests" class="method navigator-link" hash-for-method="testWifi24G">testWifi24G</a> <!-- method navigator-link -->
+                        <a href="#" panel-name="suite-Default_suite" title="wifi.WifiTests" class="method navigator-link" hash-for-method="testWifiGuest">testWifiGuest</a> <!-- method navigator-link -->
                       </span>
                       <br/>
                     </div> <!-- method-list-content failed suite-Default_suite -->
@@ -117,12 +117,7 @@
                     <div class="method-list-content passed suite-Default_suite">
                       <span>
                         <img src="passed.png" width="3%"/>
-                        <a href="#" panel-name="suite-Default_suite" title="wifi.WifiTests" class="method navigator-link" hash-for-method="testWifi5G">testWifi5G</a> <!-- method navigator-link -->
-                      </span>
-                      <br/>
-                      <span>
-                        <img src="passed.png" width="3%"/>
-                        <a href="#" panel-name="suite-Default_suite" title="wifi.WifiTests" class="method navigator-link" hash-for-method="testWifiGuest">testWifiGuest</a> <!-- method navigator-link -->
+                        <a href="#" panel-name="suite-Default_suite" title="wifi.WifiTests" class="method navigator-link" hash-for-method="testWifi24G">testWifi24G</a> <!-- method navigator-link -->
                       </span>
                       <br/>
                     </div> <!-- method-list-content passed suite-Default_suite -->
@@ -145,20 +140,19 @@
             <div class="main-panel-content rounded-window-bottom">
               <div class="method">
                 <div class="method-content">
-                  <a name="testWifi24G">
-                  </a> <!-- testWifi24G -->
-                  <span class="method-name">testWifi24G</span>
-                  <div class="stack-trace">org.openqa.selenium.TimeoutException: Expected condition failed: waiting for element to be clickable: By.id: wifi_accesspoint24_link (tried for 30 second(s) with 500 milliseconds interval)
+                  <a name="testWifiGuest">
+                  </a> <!-- testWifiGuest -->
+                  <span class="method-name">testWifiGuest</span>
+                  <div class="stack-trace">org.openqa.selenium.TimeoutException: Expected condition failed: waiting for element to be clickable: By.id: popup_guest_confirm_submit (tried for 60 second(s) with 500 milliseconds interval)
 Build info: version: &apos;4.8.0&apos;, revision: &apos;267030adea&apos;
 System info: os.name: &apos;Windows 10&apos;, os.arch: &apos;amd64&apos;, os.version: &apos;10.0&apos;, java.version: &apos;17.0.2&apos;
 Driver info: org.openqa.selenium.chrome.ChromeDriver
-Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 112.0.5615.138, chrome: {chromedriverVersion: 112.0.5615.49 (bd2a7bcb881c..., userDataDir: C:\Users\ALADDI~1.DRI\AppDa...}, goog:chromeOptions: {debuggerAddress: localhost:64809}, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: WINDOWS, proxy: Proxy(), se:cdp: ws://localhost:64809/devtoo..., se:cdpVersion: 112.0.5615.138, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
-Session ID: 67d305f4fc09eaf72468c420d726815b
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 112.0.5615.138, chrome: {chromedriverVersion: 112.0.5615.49 (bd2a7bcb881c..., userDataDir: C:\Users\ALADDI~1.DRI\AppDa...}, goog:chromeOptions: {debuggerAddress: localhost:55419}, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: WINDOWS, proxy: Proxy(), se:cdp: ws://localhost:55419/devtoo..., se:cdpVersion: 112.0.5615.138, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 851368a235bc0ea4ff73e1991aa4e556
 	at org.openqa.selenium.support.ui.WebDriverWait.timeoutException(WebDriverWait.java:87)
 	at org.openqa.selenium.support.ui.FluentWait.until(FluentWait.java:231)
-	at base.BasePage.clickElement(BasePage.java:37)
-	at pages.WifiPage.configWifi2G(WifiPage.java:36)
-	at wifi.WifiTests.testWifi24G(WifiTests.java:37)
+	at pages.WifiBandPage.saveWithPopup(WifiBandPage.java:119)
+	at wifi.WifiTests.testWifiGuest(WifiTests.java:83)
 	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
 	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77)
 	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
@@ -201,16 +195,9 @@ Session ID: 67d305f4fc09eaf72468c420d726815b
             <div class="main-panel-content rounded-window-bottom">
               <div class="method">
                 <div class="method-content">
-                  <a name="testWifi5G">
-                  </a> <!-- testWifi5G -->
-                  <span class="method-name">testWifi5G</span>
-                </div> <!-- method-content -->
-              </div> <!-- method -->
-              <div class="method">
-                <div class="method-content">
-                  <a name="testWifiGuest">
-                  </a> <!-- testWifiGuest -->
-                  <span class="method-name">testWifiGuest</span>
+                  <a name="testWifi24G">
+                  </a> <!-- testWifi24G -->
+                  <span class="method-name">testWifi24G</span>
                 </div> <!-- method-content -->
               </div> <!-- method -->
             </div> <!-- main-panel-content rounded-window-bottom -->
@@ -218,7 +205,7 @@ Session ID: 67d305f4fc09eaf72468c420d726815b
         </div> <!-- panel Default_suite -->
         <div panel-name="test-xml-Default_suite" class="panel">
           <div class="main-panel-header rounded-window-top">
-            <span class="header-content">C:\Users\aladdine.dridi\AppData\Local\Temp\testng-eclipse--776795436\testng-customsuite.xml</span>
+            <span class="header-content">C:\Users\aladdine.dridi\AppData\Local\Temp\testng-eclipse-111057462\testng-customsuite.xml</span>
           </div> <!-- main-panel-header rounded-window-top -->
           <div class="main-panel-content rounded-window-bottom">
             <pre>
@@ -267,19 +254,15 @@ data.addColumn('number', 'Number');
 data.addColumn('string', 'Method');
 data.addColumn('string', 'Class');
 data.addColumn('number', 'Time (ms)');
-data.addRows(3);
+data.addRows(2);
 data.setCell(0, 0, 0)
-data.setCell(0, 1, 'testWifi24G')
+data.setCell(0, 1, 'testWifiGuest')
 data.setCell(0, 2, 'wifi.WifiTests')
-data.setCell(0, 3, 45479);
+data.setCell(0, 3, 65607);
 data.setCell(1, 0, 1)
-data.setCell(1, 1, 'testWifi5G')
+data.setCell(1, 1, 'testWifi24G')
 data.setCell(1, 2, 'wifi.WifiTests')
-data.setCell(1, 3, 24706);
-data.setCell(2, 0, 2)
-data.setCell(2, 1, 'testWifiGuest')
-data.setCell(2, 2, 'wifi.WifiTests')
-data.setCell(2, 3, 2262);
+data.setCell(1, 3, 2886);
 window.suiteTableData['Default_suite']= { tableData: data, tableDiv: 'times-div-Default_suite'}
 return data;
 }
@@ -317,33 +300,25 @@ return data;
               </div> <!-- configuration-test before -->
               <div class="configuration-class before">
                 <span class="method-name">goHome</span>
-                <span class="method-start">22649 ms</span>
+                <span class="method-start">2943 ms</span>
               </div> <!-- configuration-class before -->
+              <div class="test-method">
+                <span class="method-name">testWifi24G</span>
+                <span class="method-start">7636 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">takeScreenshot([TestResult name=testWifi24G status=SUCCESS method=WifiTests.testWifi24G()[pri:1, instance:wifi.Wifi...)</span>
+                <span class="method-start">10525 ms</span>
+              </div> <!-- configuration-method after -->
               <div class="test-method">
                 <img src="failed.png">
                 </img>
-                <span class="method-name">testWifi24G</span>
-                <span class="method-start">27762 ms</span>
-              </div> <!-- test-method -->
-              <div class="configuration-method after">
-                <span class="method-name">takeScreenshot([TestResult name=testWifi24G status=FAILURE method=WifiTests.testWifi24G()[pri:1, instance:wifi.Wifi...)</span>
-                <span class="method-start">73246 ms</span>
-              </div> <!-- configuration-method after -->
-              <div class="test-method">
-                <span class="method-name">testWifi5G</span>
-                <span class="method-start">73527 ms</span>
-              </div> <!-- test-method -->
-              <div class="configuration-method after">
-                <span class="method-name">takeScreenshot([TestResult name=testWifi5G status=SUCCESS method=WifiTests.testWifi5G()[pri:2, instance:wifi.WifiTe...)</span>
-                <span class="method-start">98234 ms</span>
-              </div> <!-- configuration-method after -->
-              <div class="test-method">
                 <span class="method-name">testWifiGuest</span>
-                <span class="method-start">98339 ms</span>
+                <span class="method-start">10653 ms</span>
               </div> <!-- test-method -->
               <div class="configuration-method after">
-                <span class="method-name">takeScreenshot([TestResult name=testWifiGuest status=SUCCESS method=WifiTests.testWifiGuest()[pri:3, instance:wifi....)</span>
-                <span class="method-start">100602 ms</span>
+                <span class="method-name">takeScreenshot([TestResult name=testWifiGuest status=FAILURE method=WifiTests.testWifiGuest()[pri:2, instance:wifi....)</span>
+                <span class="method-start">76264 ms</span>
               </div> <!-- configuration-method after -->
           </div> <!-- main-panel-content rounded-window-bottom -->
         </div> <!-- panel -->
