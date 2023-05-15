@@ -7,8 +7,8 @@
         <methods>
           <include name="goHome"/>
           <include name="takeScreenshot"/>
+          <include name="testWifi24G"/>
           <include name="setUp"/>
-          <include name="testWifiGuest"/>
         </methods>
       </class> <!-- wifi.WifiTests -->
     </classes>

@@ -61,9 +61,13 @@ public class BaseTests {
     @AfterMethod
     public void takeScreenshot(ITestResult result) {
     	try {
+    		Thread.sleep(3000);
 			File scrFile = ((TakesScreenshot)driver).getScreenshotAs(OutputType.FILE);
 			FileUtils.copyFile(scrFile, new File("C:\\Users\\aladdine.dridi\\eclipse-workspace\\Reglisse\\src\\main\\resources\\screenshots\\"+result.getName()+".png"));
 		} catch (IOException e) {
+			e.printStackTrace();
+		} catch (InterruptedException e) {
+			// TODO Auto-generated catch block
 			e.printStackTrace();
 		}
     }

@@ -1,51 +1,118 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<testng-results ignored="0" total="2" passed="2" failed="0" skipped="0">
+<testng-results ignored="0" total="3" passed="2" failed="1" skipped="0">
   <reporter-output>
   </reporter-output>
-  <suite started-at="2023-05-08T13:29:06 WAT" name="Default suite" finished-at="2023-05-08T13:29:34 WAT" duration-ms="27252">
+  <suite started-at="2023-05-10T11:58:21 WAT" name="Default suite" finished-at="2023-05-10T12:00:27 WAT" duration-ms="126481">
     <groups>
     </groups>
-    <test started-at="2023-05-08T13:29:06 WAT" name="Default test" finished-at="2023-05-08T13:29:34 WAT" duration-ms="27252">
-      <class name="network.FirewallTests">
-        <test-method is-config="true" signature="setUp()[pri:0, instance:network.FirewallTests@71ba6d4e]" started-at="2023-05-08T13:29:06 WAT" name="setUp" finished-at="2023-05-08T13:29:09 WAT" duration-ms="2908" status="PASS">
+    <test started-at="2023-05-10T11:58:21 WAT" name="Default test" finished-at="2023-05-10T12:00:27 WAT" duration-ms="126481">
+      <class name="wifi.WifiTests">
+        <test-method is-config="true" signature="setUp()[pri:0, instance:wifi.WifiTests@55a147cc]" started-at="2023-05-10T11:58:21 WAT" name="setUp" finished-at="2023-05-10T11:58:38 WAT" duration-ms="17230" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- setUp -->
-        <test-method is-config="true" signature="goHome()[pri:0, instance:network.FirewallTests@71ba6d4e]" started-at="2023-05-08T13:29:09 WAT" name="goHome" finished-at="2023-05-08T13:29:15 WAT" duration-ms="5308" status="PASS">
+        <test-method is-config="true" signature="goHome()[pri:0, instance:wifi.WifiTests@55a147cc]" started-at="2023-05-10T11:58:38 WAT" name="goHome" finished-at="2023-05-10T11:58:51 WAT" duration-ms="12195" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- goHome -->
-        <test-method signature="testSecurityLevel()[pri:1, instance:network.FirewallTests@71ba6d4e]" started-at="2023-05-08T13:29:15 WAT" name="testSecurityLevel" finished-at="2023-05-08T13:29:22 WAT" duration-ms="7514" status="PASS">
+        <test-method signature="testWifi24G()[pri:1, instance:wifi.WifiTests@55a147cc]" started-at="2023-05-10T11:58:51 WAT" name="testWifi24G" finished-at="2023-05-10T11:59:44 WAT" duration-ms="53566" status="FAIL">
+          <exception class="org.openqa.selenium.TimeoutException">
+            <message>
+              <![CDATA[Expected condition failed: waiting for element to be clickable: By.id: wifi_accesspoint24_link (tried for 30 second(s) with 500 milliseconds interval)
+Build info: version: '4.8.0', revision: '267030adea'
+System info: os.name: 'Windows 10', os.arch: 'amd64', os.version: '10.0', java.version: '17.0.2'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 112.0.5615.138, chrome: {chromedriverVersion: 112.0.5615.49 (bd2a7bcb881c..., userDataDir: C:\Users\ALADDI~1.DRI\AppDa...}, goog:chromeOptions: {debuggerAddress: localhost:52094}, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: WINDOWS, proxy: Proxy(), se:cdp: ws://localhost:52094/devtoo..., se:cdpVersion: 112.0.5615.138, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: a2b68feb3216593ac2dd093795ce7eaf]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[org.openqa.selenium.TimeoutException: Expected condition failed: waiting for element to be clickable: By.id: wifi_accesspoint24_link (tried for 30 second(s) with 500 milliseconds interval)
+Build info: version: '4.8.0', revision: '267030adea'
+System info: os.name: 'Windows 10', os.arch: 'amd64', os.version: '10.0', java.version: '17.0.2'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 112.0.5615.138, chrome: {chromedriverVersion: 112.0.5615.49 (bd2a7bcb881c..., userDataDir: C:\Users\ALADDI~1.DRI\AppDa...}, goog:chromeOptions: {debuggerAddress: localhost:52094}, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: WINDOWS, proxy: Proxy(), se:cdp: ws://localhost:52094/devtoo..., se:cdpVersion: 112.0.5615.138, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: a2b68feb3216593ac2dd093795ce7eaf
+at org.openqa.selenium.support.ui.WebDriverWait.timeoutException(WebDriverWait.java:87)
+at org.openqa.selenium.support.ui.FluentWait.until(FluentWait.java:231)
+at base.BasePage.clickElement(BasePage.java:37)
+at pages.WifiPage.configWifi2G(WifiPage.java:36)
+at wifi.WifiTests.testWifi24G(WifiTests.java:37)
+at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77)
+at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+at java.base/java.lang.reflect.Method.invoke(Method.java:568)
+at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:139)
+at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:677)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:221)
+at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:50)
+at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:969)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:194)
+at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:148)
+at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:128)
+at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
+at org.testng.TestRunner.privateRun(TestRunner.java:829)
+at org.testng.TestRunner.run(TestRunner.java:602)
+at org.testng.SuiteRunner.runTest(SuiteRunner.java:437)
+at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:431)
+at org.testng.SuiteRunner.privateRun(SuiteRunner.java:391)
+at org.testng.SuiteRunner.run(SuiteRunner.java:330)
+at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+at org.testng.TestNG.runSuitesSequentially(TestNG.java:1256)
+at org.testng.TestNG.runSuitesLocally(TestNG.java:1176)
+at org.testng.TestNG.runSuites(TestNG.java:1099)
+at org.testng.TestNG.run(TestNG.java:1067)
+at org.testng.remote.AbstractRemoteTestNG.run(AbstractRemoteTestNG.java:115)
+at org.testng.remote.RemoteTestNG.initAndRun(RemoteTestNG.java:251)
+at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:77)
+]]>
+            </full-stacktrace>
+          </exception> <!-- org.openqa.selenium.TimeoutException -->
           <reporter-output>
           </reporter-output>
-        </test-method> <!-- testSecurityLevel -->
-        <test-method is-config="true" signature="takeScreenshot(org.testng.ITestResult)[pri:0, instance:network.FirewallTests@71ba6d4e]" started-at="2023-05-08T13:29:22 WAT" name="takeScreenshot" finished-at="2023-05-08T13:29:22 WAT" duration-ms="182" status="PASS">
+        </test-method> <!-- testWifi24G -->
+        <test-method is-config="true" signature="takeScreenshot(org.testng.ITestResult)[pri:0, instance:wifi.WifiTests@55a147cc]" started-at="2023-05-10T11:59:44 WAT" name="takeScreenshot" finished-at="2023-05-10T11:59:47 WAT" duration-ms="3200" status="PASS">
           <params>
             <param index="0">
               <value>
-                <![CDATA[[TestResult name=testSecurityLevel status=SUCCESS method=FirewallTests.testSecurityLevel()[pri:1, instance:network.FirewallTests@71ba6d4e] output={null}]]]>
+                <![CDATA[[TestResult name=testWifi24G status=FAILURE method=WifiTests.testWifi24G()[pri:1, instance:wifi.WifiTests@55a147cc] output={null}]]]>
               </value>
             </param>
           </params>
           <reporter-output>
           </reporter-output>
         </test-method> <!-- takeScreenshot -->
-        <test-method signature="testAddRules()[pri:2, instance:network.FirewallTests@71ba6d4e]" started-at="2023-05-08T13:29:22 WAT" name="testAddRules" finished-at="2023-05-08T13:29:33 WAT" depends-on-methods="network.FirewallTests.testSecurityLevel" duration-ms="11179" status="PASS">
+        <test-method signature="testWifi5G()[pri:2, instance:wifi.WifiTests@55a147cc]" started-at="2023-05-10T11:59:47 WAT" name="testWifi5G" finished-at="2023-05-10T12:00:17 WAT" duration-ms="29874" status="PASS">
           <reporter-output>
           </reporter-output>
-        </test-method> <!-- testAddRules -->
-        <test-method is-config="true" signature="takeScreenshot(org.testng.ITestResult)[pri:0, instance:network.FirewallTests@71ba6d4e]" started-at="2023-05-08T13:29:33 WAT" name="takeScreenshot" finished-at="2023-05-08T13:29:34 WAT" duration-ms="116" status="PASS">
+        </test-method> <!-- testWifi5G -->
+        <test-method is-config="true" signature="takeScreenshot(org.testng.ITestResult)[pri:0, instance:wifi.WifiTests@55a147cc]" started-at="2023-05-10T12:00:17 WAT" name="takeScreenshot" finished-at="2023-05-10T12:00:20 WAT" duration-ms="3146" status="PASS">
           <params>
             <param index="0">
               <value>
-                <![CDATA[[TestResult name=testAddRules status=SUCCESS method=FirewallTests.testAddRules()[pri:2, instance:network.FirewallTests@71ba6d4e] output={null}]]]>
+                <![CDATA[[TestResult name=testWifi5G status=SUCCESS method=WifiTests.testWifi5G()[pri:2, instance:wifi.WifiTests@55a147cc] output={null}]]]>
               </value>
             </param>
           </params>
           <reporter-output>
           </reporter-output>
         </test-method> <!-- takeScreenshot -->
-      </class> <!-- network.FirewallTests -->
+        <test-method signature="testWifiGuest()[pri:3, instance:wifi.WifiTests@55a147cc]" started-at="2023-05-10T12:00:20 WAT" name="testWifiGuest" finished-at="2023-05-10T12:00:24 WAT" duration-ms="3809" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testWifiGuest -->
+        <test-method is-config="true" signature="takeScreenshot(org.testng.ITestResult)[pri:0, instance:wifi.WifiTests@55a147cc]" started-at="2023-05-10T12:00:24 WAT" name="takeScreenshot" finished-at="2023-05-10T12:00:27 WAT" duration-ms="3194" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=testWifiGuest status=SUCCESS method=WifiTests.testWifiGuest()[pri:3, instance:wifi.WifiTests@55a147cc] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- takeScreenshot -->
+      </class> <!-- wifi.WifiTests -->
     </test> <!-- Default test -->
   </suite> <!-- Default suite -->
 </testng-results>

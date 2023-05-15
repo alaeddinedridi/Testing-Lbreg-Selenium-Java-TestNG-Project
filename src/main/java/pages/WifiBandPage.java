@@ -37,6 +37,7 @@ public class WifiBandPage extends BasePage{
 	private WebElement WifiChannelElement;
 	private WebElement WifiStandardElement;
 	private WebElement WifiWPSElement;
+	private WebElement WifiDurationElement;
 	private By confirm = By.id("popup_guest_confirm_submit");
 	
 	
@@ -46,6 +47,10 @@ public class WifiBandPage extends BasePage{
 	
 	public void enableGuestWifi() {
 		clickElement(driver, wifiGuestEnable);
+	}
+	
+	public boolean isGuestWifiEnabled() {
+		return true;
 	}
 	
 	public void setGuestWifiDuration(String option) {
@@ -63,8 +68,18 @@ public class WifiBandPage extends BasePage{
 		
 	}
 	
-	public String getWifiSSID() {
-		WifiSSIDElement = availableElement(driver,wifiSSID,"none");
+	public String getWifiGuestDuration() {
+		WifiDurationElement= availableElement(driver,wifiGuestDuration,"none");
+		return WifiDurationElement.getAttribute("value");
+	}
+	
+	public String getWifiSSID(String wifi) {
+		if (wifi == "guest") {
+			WifiSSIDElement = availableElement(driver,wifiGuestSSID,"none");
+		}else {
+			WifiSSIDElement = availableElement(driver,wifiSSID,"none");
+		}
+		
 		return WifiSSIDElement.getAttribute("value");
 	}
 	
@@ -79,8 +94,13 @@ public class WifiBandPage extends BasePage{
 		
 	}
 	
-	public String getWifiPassword() {
-		WifiPasswordElement = availableElement(driver,wifiPassword,"none");
+	public String getWifiPassword(String wifi) {
+		if (wifi == "guest") {
+			WifiPasswordElement = availableElement(driver,wifiGuestPassword,"none");
+		}else {
+			WifiPasswordElement = availableElement(driver,wifiPassword,"none");
+		}
+		
 		return WifiPasswordElement.getAttribute("value");
 	}
 	
@@ -149,9 +169,9 @@ public class WifiBandPage extends BasePage{
 	
 	public String getWifiChannel(String band) {
 		
-		if (band.equals("5")) {
+		if (band.equals("5G")) {
 			WifiChannelElement = availableElement(driver,radio5GChannel,"none");
-		}else if (band.equals("2")) {
+		}else if (band.equals("2G")) {
 			WifiChannelElement = availableElement(driver,radioChannel,"none");
 		}
 		return WifiChannelElement.getAttribute("value");
@@ -172,9 +192,9 @@ public class WifiBandPage extends BasePage{
 	
 	public String getStandardMode(String band) {
 		
-		if (band.equals("5")) {
+		if (band.equals("5G")) {
 			WifiStandardElement = availableElement(driver,standard5GMode,"none");
-		}else if (band.equals("2")) {
+		}else if (band.equals("2G")) {
 			WifiStandardElement = availableElement(driver,standardMode,"none");
 		}
 		return WifiStandardElement.getAttribute("value");
