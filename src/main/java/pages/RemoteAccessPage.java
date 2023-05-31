@@ -20,7 +20,7 @@ public class RemoteAccessPage extends BasePage{
 	}
 	
 	public void EnableRemoteAccess(){
-		clickElement(driver, enableCheckbox);
+		clickElement(driver, enableCheckbox,"normal");
 	}
 	
 	public void enterUser(String user) {
@@ -36,7 +36,7 @@ public class RemoteAccessPage extends BasePage{
 	}
 	
 	public void create() {
-		clickElement(driver, submit);
+		clickElement(driver, submit,"normal");
 	}
 	
 	public void toFrame(){

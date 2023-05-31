@@ -31,9 +31,9 @@ public class WifiPage extends BasePage{
 //		WebElement iframe= wait.until(ExpectedConditions.presenceOfElementLocated(frame));
 //		driver.switchTo().frame(iframe);
 		if (linkType.equals("both")) {
-			clickElement(driver, wifiBothLink);
+			clickElement(driver, wifiBothLink,"normal");
 		}else if (linkType.equals("2")) {
-			clickElement(driver, wifi2GLink);
+			clickElement(driver, wifi2GLink,"normal");
 		}
 		
 		return new WifiBandPage(driver);
@@ -41,12 +41,12 @@ public class WifiPage extends BasePage{
 	}
 	
 	public WifiBandPage configWifi5G() {
-		clickElement(driver, wifi5GLink);
+		clickElement(driver, wifi5GLink,"normal");
 		return new WifiBandPage(driver);
 	}
 	
 	public WifiBandPage configWifiGuest() {
-		clickElement(driver, wifiGuestLink);
+		clickElement(driver, wifiGuestLink,"normal");
 		return new WifiBandPage(driver);
 	}
 	

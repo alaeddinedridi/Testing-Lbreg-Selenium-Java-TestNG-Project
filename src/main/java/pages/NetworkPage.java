@@ -58,6 +58,7 @@ public class NetworkPage extends BasePage{
 	private By ntp_tab = By.id("tab_information_ntp");
 	private By dmz_tab = By.id("tab_information_dmz");
 	private By dmz_list = By.id("DMZEquip");
+	private By dns_table = By.id("dchp_ip_list_table");
 	
 	public NetworkPage(WebDriver driver) {
 		this.driver=driver;
@@ -80,7 +81,7 @@ public class NetworkPage extends BasePage{
 	}
 	
 	public void goBack() {
-		clickElement(driver, returnBtn);
+		clickElement(driver, returnBtn,"normal");
 	}
 	
 	public void toFrame(){
@@ -88,11 +89,11 @@ public class NetworkPage extends BasePage{
 	}
 	
 	public void setUpnp() {
-		clickElement(driver, upnp);
+		clickElement(driver, upnp,"normal");
 	}
 	
 	public void saveWithoutPopup() {
-		clickElement(driver, submit);
+		clickElement(driver, submit,"normal");
 	}
 
 	public void setBoardIP(String IP_Addr) {
@@ -139,7 +140,7 @@ public class NetworkPage extends BasePage{
 			for (int i=0;i<devices.size()-1;i++) {
 //				static_devices.add(devices.get(i).getText());
 				selectElement(driver,static_devices_list,devices.get(i).getText());
-				clickElement(driver, static_dhcp_btn);
+				clickElement(driver, static_dhcp_btn,"normal");
 			}
 			
 			System.out.println(static_devices);
@@ -153,17 +154,17 @@ public class NetworkPage extends BasePage{
 		try {
 			Thread.sleep(5000);
 			if (tab_name == "npat") {
-				clickElement(driver,npat_tab);
+				clickElement(driver,npat_tab,"normal");
 			}else if (tab_name == "dns") {
-				clickElement(driver,dns_tab);
+				clickElement(driver,dns_tab,"normal");
 			}else if (tab_name == "dyndns") {
-				clickElement(driver,dyndns_tab);
+				clickElement(driver,dyndns_tab,"normal");
 			}else if (tab_name == "upnp") {
-				clickElement(driver, upnp_tab);
+				clickElement(driver, upnp_tab,"normal");
 			}else if (tab_name == "ntp") {
-				clickElement(driver, ntp_tab);
+				clickElement(driver, ntp_tab,"normal");
 			}else if (tab_name == "dmz") {
-				clickElement(driver, dmz_tab);
+				clickElement(driver, dmz_tab,"normal");
 			}
 			
 			
@@ -193,44 +194,85 @@ public class NetworkPage extends BasePage{
 			
 			for (int i=1;i<dns_list.size();i++) {
 				ids.add(dns_list.get(i).getAttribute("id"));
+				
 			}
 			
 			
 			//remove empty elements
 			ids.removeAll(Arrays.asList(""));
 			
+//			System.out.println("these are the ids : "+ids);
+//			System.out.println("DNS BUTTONS:" + dns_btns);
 			
 			for (String id: ids) {
 				
 				By dns_name_field = By.id(id+"_dns_value");
 				By dns_entry = By.id(id);
-				
-				System.out.println("DNS Name field : "+ dns_name_field);
-				System.out.println("DNS entry" + dns_entry);
+//				System.out.println("MR DNS");
+//				System.out.println("DNS Name field : "+ dns_name_field);
+//				System.out.println("DNS entry" + dns_entry);
 				//example of xpath
 				//By.xpath("//table[@id='id']//tr[last()]//td[last()]");
 				
-				System.out.println("Check if there's a dns name filled");
-				if (availableElement(driver,dns_name_field,"none").getAttribute("value").length()>0) {
-					System.out.println("YES there is a dns so skiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiip");
-					clickElement(driver, dns_name_field);
-					continue;
-				}
-				System.out.println("No DNS name filled");
-				System.out.println("Trying to set DNS");
-//				availableElement(driver, dns_name_field, id);
+//				System.out.println("Check if there's a dns name filled");
+//				if (availableElement(driver,dns_name_field,"none").getAttribute("value").length()>0) {
+//					System.out.println("YES there is a dns so skiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiip");
+//					clickElement(driver, dns_name_field);
+//					continue;
+//				}
+//				System.out.println("No DNS name filled");
+//				System.out.println("Trying to set DNS");
+//				WebElement save_dns = availableElement(driver, dns_entry, "none").findElement(By.xpath("//td[last()]//a//span[@role='button']"));
 				
-				WebElement save_dns = availableElement(driver, dns_entry, "none").findElement(By.xpath("//td[last()]//span[contains(@class, 'save')]"));
+				if (availableElement(driver,dns_name_field,"none").getAttribute("value").length()<=0) {
+					availableElement(driver, dns_name_field, name);
+					WebElement save_dns = availableElement(driver, dns_entry, "none").findElement(By.xpath("//td[last()]//a//span[@role='button']"));
+//					Thread.sleep(1000);
+//					System.out.println("The button: "+save_dns);
+//					((JavascriptExecutor)driver).executeScript("arguments[0].innerText='this one';", save_dns);
+//					Thread.sleep(1000);
+//					((JavascriptExecutor)driver).executeScript("arguments[0].innerText='Changed';", save_dns);
+//					System.out.println("changed text");
+					
+//					dns_btns.add(save_dns);
+					// will be commented right now 
+//					clickElement(driver, availableElement(driver, dns_entry, "none").findElement(By.xpath("//td[last()-1]")));
+//					
+//					((JavascriptExecutor)driver).executeScript("arguments[0].click();", save_dns);
+					clickElement(driver, save_dns,"normal");
+					
+//					System.out.println("Save button: "+save_dns);
+				}
+				
+				
+				
 				
 			
 				//clickElement(driver, dns_name_field);
 				
-				clickElement(driver, save_dns);
-				System.out.println("DNS set, ohohohoho");
+//				System.out.println("DNS set, ohohohoho");
 				
 				//selenium cannot find elements with display none so we use javascript
 				
 			}
+//			System.out.println("DNS BUTTONS:" + dns_btns);
+			
+			
+//			for (WebElement btn: dns_btns) {
+//				Thread.sleep(1000);
+//				System.out.println("The button: "+btn);
+//				((JavascriptExecutor)driver).executeScript("arguments[0].innerText='this one';", btn);
+//				Thread.sleep(1000);
+//				((JavascriptExecutor)driver).executeScript("arguments[0].innerText='Changed';", btn);
+//				System.out.println("changed text");
+//			}
+			
+//			new Actions(driver)
+//            .moveToElement(dns_btns.get(0))
+//            .perform();
+//			
+//			clickElement(driver, dns_btns.get(0));
+			
 		} catch (InterruptedException e) {
 			e.printStackTrace();
 		}
@@ -246,7 +288,7 @@ public class NetworkPage extends BasePage{
 			availableElement(driver,npat_int_port,int_port);
 			selectElement(driver,npat_protocol,Protocol_option);
 			selectElement(driver,devices,devices_option);
-			clickElement(driver,npat_create_btn);
+			clickElement(driver,npat_create_btn,"normal");
 		} catch (InterruptedException e) {
 			
 			e.printStackTrace();
@@ -260,7 +302,7 @@ public class NetworkPage extends BasePage{
 		availableElement(driver,dyndns_hostname,domain_name);
 		availableElement(driver,dyndns_user,user);
 		availableElement(driver,dyndns_psw,password);
-		clickElement(driver,dyndns_create);
+		clickElement(driver,dyndns_create,"normal");
 	}
 	
 }

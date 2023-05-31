@@ -1,6 +1,7 @@
 package pages;
 
 import org.openqa.selenium.By;
+import org.openqa.selenium.JavascriptExecutor;
 import org.openqa.selenium.WebDriver;
 
 import base.BasePage;
@@ -29,7 +30,7 @@ public class VPNPage extends BasePage{
 	}
 	
 	public void addSite() {
-		clickElement(driver, siteSave);
+		clickElement(driver, siteSave,"normal");
 	}
 	
 	public void enterSiteName(String name) {
@@ -49,13 +50,14 @@ public class VPNPage extends BasePage{
 	}
 	
 	public void generateSharedKey() {
-		clickElement(driver, generateSharedKeyBtn);
+		clickElement(driver, generateSharedKeyBtn,"normal");
 	}
 	
 	public void EnableNomadeStatus() {
 		try {
-			Thread.sleep(3000);
-			clickElement(driver, enableNomade);
+			Thread.sleep(4000);
+//			((JavascriptExecutor)driver).executeScript("arguments[0].click();", enableNomade);
+			clickElement(driver, enableNomade,"js");
 		}catch(Exception e) {
 			System.out.println(e);
 		}
@@ -64,7 +66,7 @@ public class VPNPage extends BasePage{
 	public void addUser() {
 		try {
 			Thread.sleep(3000);
-			clickElement(driver, add);
+			clickElement(driver, add,"normal");
 		}catch(Exception e) {
 			System.out.println(e);
 		}
@@ -74,7 +76,7 @@ public class VPNPage extends BasePage{
 	public void createNomade() {
 		try {
 			Thread.sleep(1000);
-			clickElement(driver, save);
+			clickElement(driver, save,"normal");
 		}catch(Exception e) {
 			
 		}
@@ -98,9 +100,9 @@ public class VPNPage extends BasePage{
 		try {
 			Thread.sleep(3000);
 			if (tab_name == "site") {
-				clickElement(driver,vpnSite);
+				clickElement(driver,vpnSite,"normal");
 			}else if (tab_name == "nomade") {
-				clickElement(driver,vpnNomade);
+				clickElement(driver,vpnNomade,"normal");
 			}
 			
 			

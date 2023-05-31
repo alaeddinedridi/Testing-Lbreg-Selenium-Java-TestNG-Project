@@ -19,22 +19,22 @@ public class LocalNetworkPage extends BasePage{
 	
 	
 	public NetworkPage clickNetworkTile(){
-		clickElement(driver,networkTile);
+		clickElement(driver,networkTile,"normal");
         return new NetworkPage(driver);
     }
 	
 	public FirewallPage clickFirewallTile(){
-		clickElement(driver,firewallTile);
+		clickElement(driver,firewallTile,"normal");
         return new FirewallPage(driver);
     }
 	
 	public VPNPage clickVPNTile(){
-		clickElement(driver,vpnTile);
+		clickElement(driver,vpnTile,"normal");
         return new VPNPage(driver);
     }
 	
 	public RemoteAccessPage clickRemoteAccessTile(){
-		clickElement(driver,RemoteAccessTile);
+		clickElement(driver,RemoteAccessTile,"normal");
         return new RemoteAccessPage(driver);
     }
 }

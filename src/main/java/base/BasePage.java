@@ -4,6 +4,7 @@ package base;
 import java.time.Duration;
 
 import org.openqa.selenium.By;
+import org.openqa.selenium.JavascriptExecutor;
 import org.openqa.selenium.WebDriver;
 import org.openqa.selenium.WebElement;
 import org.openqa.selenium.support.ui.ExpectedConditions;
@@ -32,17 +33,27 @@ public class BasePage {
 //    }
     
     
-	protected WebElement clickElement(WebDriver driver, By locator){
+	protected WebElement clickElement(WebDriver driver, By locator,String method){
 		WebDriverWait wait = new WebDriverWait(driver,Duration.ofSeconds(30));
 		WebElement elm= wait.until(ExpectedConditions.elementToBeClickable(locator));
-        elm.click();
+		if (method == "normal") {
+			elm.click();
+		}
+		else if (method == "js") {
+			((JavascriptExecutor)driver).executeScript("arguments[0].click();", elm);
+		}
         return elm;
     }
 	
-	protected WebElement clickElement(WebDriver driver, WebElement element){
+	protected WebElement clickElement(WebDriver driver, WebElement element,String method){
 		WebDriverWait wait = new WebDriverWait(driver,Duration.ofSeconds(30));
 		WebElement elm= wait.until(ExpectedConditions.elementToBeClickable(element));
-        elm.click();
+		if (method == "normal") {
+			elm.click();
+		}
+		else if (method == "js") {
+			((JavascriptExecutor)driver).executeScript("arguments[0].click();", elm);
+		}
         return elm;
     }
 	

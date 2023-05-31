@@ -43,15 +43,15 @@ public class FirewallPage extends BasePage{
 	}
 	
 	public void saveSecLevel() {
-		clickElement(driver, saveLevelBtn);
-		clickElement(driver, returnBtn);
+		clickElement(driver, saveLevelBtn,"normal");
+		clickElement(driver, returnBtn,"normal");
 //		new Actions(driver).moveToElement(availableElement(driver,saveLevelBtn,"none")).click().build().perform();
 	}
 	
 	public void accessRulesPage() {
 		try {
 			Thread.sleep(3000);
-			clickElement(driver, customRulesLink);
+			clickElement(driver, customRulesLink,"normal");
 		} catch (InterruptedException e) {
 			e.printStackTrace();
 		}
@@ -71,7 +71,7 @@ public class FirewallPage extends BasePage{
 	public void addIPv4Rule(String name,String protocol,String IPSource, String sMask, String sPort, String IPDest, String dMask, String dPort,String action) {
 		try {
 			Thread.sleep(3000);
-			clickElement(driver, addRuleLink);
+			clickElement(driver, addRuleLink,"normal");
 			availableElement(driver, ruleName, name);
 			selectElement(driver, this.protocol, protocol);
 			availableElement(driver, this.IPSource, IPSource);
@@ -81,7 +81,7 @@ public class FirewallPage extends BasePage{
 			availableElement(driver, destMask, dMask);
 			availableElement(driver, destPort, dPort);
 			selectElement(driver, this.action, action);
-			clickElement(driver, saveRuleBtn);
+			clickElement(driver, saveRuleBtn,"normal");
 		} catch (InterruptedException e) {
 			e.printStackTrace();
 		}
@@ -90,6 +90,6 @@ public class FirewallPage extends BasePage{
 	}
 	
 	public void goBack() {
-		clickElement(driver, returnBtn);
+		clickElement(driver, returnBtn,"normal");
 	}
 }
