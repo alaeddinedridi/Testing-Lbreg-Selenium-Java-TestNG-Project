@@ -100,9 +100,9 @@ public class VPNPage extends BasePage{
 		try {
 			Thread.sleep(3000);
 			if (tab_name == "site") {
-				clickElement(driver,vpnSite,"normal");
+				clickElement(driver,vpnSite,"js");
 			}else if (tab_name == "nomade") {
-				clickElement(driver,vpnNomade,"normal");
+				clickElement(driver,vpnNomade,"js");
 			}
 			
 			

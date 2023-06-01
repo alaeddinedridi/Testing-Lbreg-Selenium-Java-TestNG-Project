@@ -239,7 +239,7 @@ public class NetworkPage extends BasePage{
 //					clickElement(driver, availableElement(driver, dns_entry, "none").findElement(By.xpath("//td[last()-1]")));
 //					
 //					((JavascriptExecutor)driver).executeScript("arguments[0].click();", save_dns);
-					clickElement(driver, save_dns,"normal");
+					clickElement(driver, save_dns,"js");
 					
 //					System.out.println("Save button: "+save_dns);
 				}

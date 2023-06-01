@@ -78,11 +78,11 @@ public class WifiTests extends BaseTests{
 		wifiBandPage.enableGuestWifi();
 		wifiBandPage.setWifiSSID("REG-ALA-Guest","guest");
 		wifiBandPage.setSecurityType("wpa2p","guest");
-		wifiBandPage.setWifiPassword("test@guest", "guest");
+		wifiBandPage.setWifiPassword("dridi@guest", "guest");
 		wifiBandPage.setGuestWifiDuration("0");
 		wifiBandPage.saveWithPopup();
 		SoftAssert softAssert = new SoftAssert();
-		softAssert.assertEquals(wifiBandPage.getWifiSSID("guest"), "REG-ALA-guest", "WiFi  5GHz SSID is not the same as configured");
+		softAssert.assertEquals(wifiBandPage.getWifiSSID("guest"), "REG-ALA-Guest", "WiFi  5GHz SSID is not the same as configured");
 		softAssert.assertEquals(wifiBandPage.getWifiPassword("guest"), "dridi@guest", "WiFi  guest password is not the same as configured");
 		softAssert.assertEquals(wifiBandPage.getSecurityType("guest"), "wpa2p", "WiFi  guest Security type is not the same as configured");
 		softAssert.assertEquals(wifiBandPage.getWifiGuestDuration(), "0", "WiFi guest duration is not the same as configured");

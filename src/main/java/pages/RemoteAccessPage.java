@@ -2,6 +2,7 @@ package pages;
 
 import org.openqa.selenium.By;
 import org.openqa.selenium.WebDriver;
+import org.openqa.selenium.WebElement;
 
 import base.BasePage;
 
@@ -23,16 +24,40 @@ public class RemoteAccessPage extends BasePage{
 		clickElement(driver, enableCheckbox,"normal");
 	}
 	
+	public boolean isRemoteAccessEnabled() {
+		WebElement elm = availableElement(driver, enableCheckbox, "none");
+		if (elm.isSelected()) {
+			return true;
+		}
+		return false;
+	}
+	
+	
 	public void enterUser(String user) {
 		availableElement(driver, login, user);
+	}
+	
+	public String getUsername() {
+		WebElement elm = availableElement(driver, login, "none");
+		return elm.getAttribute("value");
 	}
 	
 	public void enterPassword(String pass) {
 		availableElement(driver, password, pass);
 	}
 	
+	public String getPassword() {
+		WebElement elm = availableElement(driver, password, "none");
+		return elm.getAttribute("value");
+	}
+	
 	public void enterPort(String port) {
 		availableElement(driver, this.port, port);
+	}
+	
+	public String getPort() {
+		WebElement elm = availableElement(driver, this.port, "none");
+		return elm.getAttribute("value");
 	}
 	
 	public void create() {
