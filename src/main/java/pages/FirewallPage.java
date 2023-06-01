@@ -94,6 +94,12 @@ public class FirewallPage extends BasePage{
 	}
 	
 	public boolean findRules(int rules,String rule2,String rule1) {
+		try {
+			Thread.sleep(2000);
+		} catch (InterruptedException e) {
+			// TODO Auto-generated catch block
+			e.printStackTrace();
+		}
 		List<WebElement> elms= availableElement(driver, ip4Table, "none").findElements(By.xpath("//tr//td[1]"));
 		List<String> elmsNames = new ArrayList<String>();
 		int nbrRulesFound=0;
@@ -103,16 +109,21 @@ public class FirewallPage extends BasePage{
 			System.out.println(elmsNames);
 		}
 		
-//		for (int i =0;i<=elmsNames.size()-1;i++) {
-//			System.out.println("Name of rule " + i + " :"+ elmsNames.get(i));	
-//			if (elmsNames.get(i) == rule1 || elmsNames.get(i) == rule2) {
-//				nbrRulesFound+=1;
-//			}
-//		}
-//		
-//		if (nbrRulesFound == rules) {
-//			return true;
-//		}
+		for (int i =0;i<=elmsNames.size()-1;i++) {
+			System.out.println("Name of rule " + i + " :"+ elmsNames.get(i));	
+			System.out.println("before comparing");
+			
+			if (elmsNames.get(i).equals(rule1) | elmsNames.get(i).equals(rule2)) {
+				System.out.println("inside comparison");
+				nbrRulesFound+=1;
+			}
+		}
+		
+		System.out.println("before last :"+nbrRulesFound);
+		if (nbrRulesFound == rules) {
+			System.out.println("inside last");
+			return true;
+		}
 		
 		return false;
 	}
