@@ -1,5 +1,9 @@
 package pages;
 
+import java.util.ArrayList;
+import java.util.Arrays;
+import java.util.List;
+
 import org.openqa.selenium.By;
 import org.openqa.selenium.JavascriptExecutor;
 import org.openqa.selenium.WebDriver;
@@ -27,7 +31,7 @@ public class FirewallPage extends BasePage{
 	By destPort = By.id("portDest");
 	By action = By.id("action");
 	By saveRuleBtn = By.id("popup_confirm_submit");
-	
+	By ip4Table = By.id("firewall_list_ipv4_table");
 	
 	
 	public FirewallPage(WebDriver driver) {
@@ -87,6 +91,30 @@ public class FirewallPage extends BasePage{
 		}
 		
 		
+	}
+	
+	public boolean findRules(int rules,String rule2,String rule1) {
+		List<WebElement> elms= availableElement(driver, ip4Table, "none").findElements(By.xpath("//tr//td[1]"));
+		List<String> elmsNames = new ArrayList<String>();
+		int nbrRulesFound=0;
+		for (int i = elms.size()-1; i>=(elms.size()-1)-rules; i--) {
+			elmsNames.add(elms.get(i).getText());
+			elmsNames.removeAll(Arrays.asList(""));
+			System.out.println(elmsNames);
+		}
+		
+//		for (int i =0;i<=elmsNames.size()-1;i++) {
+//			System.out.println("Name of rule " + i + " :"+ elmsNames.get(i));	
+//			if (elmsNames.get(i) == rule1 || elmsNames.get(i) == rule2) {
+//				nbrRulesFound+=1;
+//			}
+//		}
+//		
+//		if (nbrRulesFound == rules) {
+//			return true;
+//		}
+		
+		return false;
 	}
 	
 	public void goBack() {
