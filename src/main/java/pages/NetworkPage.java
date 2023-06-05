@@ -59,6 +59,11 @@ public class NetworkPage extends BasePage{
 	private By dmz_tab = By.id("tab_information_dmz");
 	private By dmz_list = By.id("DMZEquip");
 	private By dns_table = By.id("dchp_ip_list_table");
+	private By npatTable= By.id("nat_rules_list_table");
+	private By dnsTable = By.id("dchp_ip_list_table");
+	private By dynDNSTable = By.id("dydns_services_list_table");
+	private By dmzDeviceMsg = By.id("currentDevice");
+	
 	
 	public NetworkPage(WebDriver driver) {
 		this.driver=driver;
@@ -303,6 +308,46 @@ public class NetworkPage extends BasePage{
 		availableElement(driver,dyndns_user,user);
 		availableElement(driver,dyndns_psw,password);
 		clickElement(driver,dyndns_create,"normal");
+	}
+	
+	
+	public boolean findRule(String service, String rule) {
+		WebElement elm;
+		
+		try {
+			Thread.sleep(2000);
+		} catch (InterruptedException e) {
+			e.printStackTrace();
+		}
+		
+		if (service == "NPAT") {
+			elm= availableElement(driver, npatTable, "none").findElement(By.xpath("//tr//td[2]"));
+			if (elm.getText().equals(rule)) {
+				return true;
+			}
+		}else if (service =="DNS") {
+			elm= availableElement(driver, dnsTable, "none").findElement(By.xpath("//tr//td[2]//input"));
+			if (elm.getAttribute("value").equals(rule)) {
+				return true;
+			}
+		}else if (service == "dynDNS") {
+			elm= availableElement(driver, dynDNSTable, "none").findElement(By.xpath("//tr//td[2]"));
+			if (elm.getText().equals(rule)) {
+				return true;
+			}
+		}
+		
+//		System.out.println("VPN user :"+elm.getText());
+		
+		return false;
+	}
+	
+	public boolean isSetDMZ(String device) {
+		WebElement dmzDevice = availableElement(driver, dmzDeviceMsg, "none");
+		if (dmzDevice.getText().contains(device)) {
+			return true;
+		}
+		return false;
 	}
 	
 }

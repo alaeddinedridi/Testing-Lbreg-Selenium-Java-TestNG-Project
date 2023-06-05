@@ -3,6 +3,7 @@ package network;
 import static org.testng.Assert.assertTrue;
 
 import org.testng.annotations.Test;
+import org.testng.asserts.SoftAssert;
 
 import base.BaseTests;
 import pages.FavoritesPage;
@@ -36,6 +37,12 @@ public class NetworkTests extends BaseTests {
         networkPage.createRule("^new^", "test3", "6703", "6703","tcp,udp","192.168.1.100");
         networkPage.switchTab("dns");
         networkPage.switchTab("npat");
+        
+        SoftAssert softAssert = new SoftAssert();
+        softAssert.assertTrue(networkPage.findRule("NPAT","test1"), "NAT/PAT rule 1 not found");
+        softAssert.assertTrue(networkPage.findRule("NPAT","test2"), "NAT/PAT rule 2 not found");
+        softAssert.assertTrue(networkPage.findRule("NPAT","test3"), "NAT/PAT rule 3 not found");
+        softAssert.assertAll();
 	}
 	
 	@Test(priority = 6)
@@ -44,6 +51,9 @@ public class NetworkTests extends BaseTests {
         networkPage.addDNS("aladns");  
         networkPage.switchTab("npat");
         networkPage.switchTab("dns");
+        SoftAssert softAssert = new SoftAssert();
+        softAssert.assertTrue(networkPage.findRule("DNS","aladns"), "DNS name was not set");
+        softAssert.assertAll();
 	}
 	
 
@@ -53,6 +63,9 @@ public class NetworkTests extends BaseTests {
         networkPage.createDyndns("test.dyndns.org","test","test");
         networkPage.switchTab("dns");
         networkPage.switchTab("dyndns");
+        SoftAssert softAssert = new SoftAssert();
+        softAssert.assertTrue(networkPage.findRule("dynDNS","test.dyndns.org"), "DynDNS not found");
+        softAssert.assertAll();
 	}
 	
 	
@@ -75,6 +88,12 @@ public class NetworkTests extends BaseTests {
 		networkPage.switchTab("dmz");
 		networkPage.setDMZ("Device-20");
 		networkPage.saveWithoutPopup();
+		
+		networkPage.switchTab("dyndns");
+		networkPage.switchTab("dmz");
+		SoftAssert softAssert = new SoftAssert();
+        softAssert.assertTrue(networkPage.isSetDMZ("Device-20"), "DMZ device not found");
+        softAssert.assertAll();
 	}
 	
 }
