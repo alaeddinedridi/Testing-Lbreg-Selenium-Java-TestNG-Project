@@ -1,51 +1,111 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<testng-results ignored="0" total="2" passed="2" failed="0" skipped="0">
+<testng-results ignored="0" total="6" passed="6" failed="0" skipped="0">
   <reporter-output>
   </reporter-output>
-  <suite started-at="2023-06-05T09:33:57 WAT" name="Default suite" finished-at="2023-06-05T09:34:50 WAT" duration-ms="53019">
+  <suite started-at="2023-06-05T13:03:34 WAT" name="Default suite" finished-at="2023-06-05T13:05:29 WAT" duration-ms="114223">
     <groups>
     </groups>
-    <test started-at="2023-06-05T09:33:57 WAT" name="Default test" finished-at="2023-06-05T09:34:50 WAT" duration-ms="53019">
-      <class name="network.VPNTests">
-        <test-method is-config="true" signature="setUp()[pri:0, instance:network.VPNTests@66d3eec0]" started-at="2023-06-05T09:33:57 WAT" name="setUp" finished-at="2023-06-05T09:33:59 WAT" duration-ms="2196" status="PASS">
+    <test started-at="2023-06-05T13:03:34 WAT" name="Default test" finished-at="2023-06-05T13:05:29 WAT" duration-ms="114223">
+      <class name="network.NetworkTests">
+        <test-method is-config="true" signature="setUp()[pri:0, instance:network.NetworkTests@3c77d488]" started-at="2023-06-05T13:03:34 WAT" name="setUp" finished-at="2023-06-05T13:03:37 WAT" duration-ms="2625" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- setUp -->
-        <test-method is-config="true" signature="goHome()[pri:0, instance:network.VPNTests@66d3eec0]" started-at="2023-06-05T09:33:59 WAT" name="goHome" finished-at="2023-06-05T09:34:07 WAT" duration-ms="7412" status="PASS">
+        <test-method is-config="true" signature="goHome()[pri:0, instance:network.NetworkTests@3c77d488]" started-at="2023-06-05T13:03:37 WAT" name="goHome" finished-at="2023-06-05T13:03:42 WAT" duration-ms="4915" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- goHome -->
-        <test-method signature="testNomadeVPN()[pri:1, instance:network.VPNTests@66d3eec0]" started-at="2023-06-05T09:34:07 WAT" name="testNomadeVPN" finished-at="2023-06-05T09:34:28 WAT" duration-ms="21555" status="PASS">
+        <test-method signature="testNATPATConfig()[pri:1, instance:network.NetworkTests@3c77d488]" started-at="2023-06-05T13:03:42 WAT" name="testNATPATConfig" finished-at="2023-06-05T13:04:16 WAT" duration-ms="33602" status="PASS">
           <reporter-output>
           </reporter-output>
-        </test-method> <!-- testNomadeVPN -->
-        <test-method is-config="true" signature="takeScreenshot(org.testng.ITestResult)[pri:0, instance:network.VPNTests@66d3eec0]" started-at="2023-06-05T09:34:28 WAT" name="takeScreenshot" finished-at="2023-06-05T09:34:31 WAT" duration-ms="3123" status="PASS">
+        </test-method> <!-- testNATPATConfig -->
+        <test-method is-config="true" signature="takeScreenshot(org.testng.ITestResult)[pri:0, instance:network.NetworkTests@3c77d488]" started-at="2023-06-05T13:04:16 WAT" name="takeScreenshot" finished-at="2023-06-05T13:04:19 WAT" duration-ms="3120" status="PASS">
           <params>
             <param index="0">
               <value>
-                <![CDATA[[TestResult name=testNomadeVPN status=SUCCESS method=VPNTests.testNomadeVPN()[pri:1, instance:network.VPNTests@66d3eec0] output={null}]]]>
+                <![CDATA[[TestResult name=testNATPATConfig status=SUCCESS method=NetworkTests.testNATPATConfig()[pri:1, instance:network.NetworkTests@3c77d488] output={null}]]]>
               </value>
             </param>
           </params>
           <reporter-output>
           </reporter-output>
         </test-method> <!-- takeScreenshot -->
-        <test-method signature="testSite2SiteVPN()[pri:2, instance:network.VPNTests@66d3eec0]" started-at="2023-06-05T09:34:31 WAT" name="testSite2SiteVPN" finished-at="2023-06-05T09:34:47 WAT" duration-ms="15566" status="PASS">
+        <test-method signature="tesDMZ()[pri:2, instance:network.NetworkTests@3c77d488]" started-at="2023-06-05T13:04:19 WAT" name="tesDMZ" finished-at="2023-06-05T13:04:27 WAT" duration-ms="8374" status="PASS">
           <reporter-output>
           </reporter-output>
-        </test-method> <!-- testSite2SiteVPN -->
-        <test-method is-config="true" signature="takeScreenshot(org.testng.ITestResult)[pri:0, instance:network.VPNTests@66d3eec0]" started-at="2023-06-05T09:34:47 WAT" name="takeScreenshot" finished-at="2023-06-05T09:34:50 WAT" duration-ms="3120" status="PASS">
+        </test-method> <!-- tesDMZ -->
+        <test-method is-config="true" signature="takeScreenshot(org.testng.ITestResult)[pri:0, instance:network.NetworkTests@3c77d488]" started-at="2023-06-05T13:04:27 WAT" name="takeScreenshot" finished-at="2023-06-05T13:04:30 WAT" duration-ms="3124" status="PASS">
           <params>
             <param index="0">
               <value>
-                <![CDATA[[TestResult name=testSite2SiteVPN status=SUCCESS method=VPNTests.testSite2SiteVPN()[pri:2, instance:network.VPNTests@66d3eec0] output={null}]]]>
+                <![CDATA[[TestResult name=tesDMZ status=SUCCESS method=NetworkTests.tesDMZ()[pri:2, instance:network.NetworkTests@3c77d488] output={null}]]]>
               </value>
             </param>
           </params>
           <reporter-output>
           </reporter-output>
         </test-method> <!-- takeScreenshot -->
-      </class> <!-- network.VPNTests -->
+        <test-method signature="testNTP()[pri:3, instance:network.NetworkTests@3c77d488]" started-at="2023-06-05T13:04:30 WAT" name="testNTP" finished-at="2023-06-05T13:04:36 WAT" duration-ms="5868" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testNTP -->
+        <test-method is-config="true" signature="takeScreenshot(org.testng.ITestResult)[pri:0, instance:network.NetworkTests@3c77d488]" started-at="2023-06-05T13:04:36 WAT" name="takeScreenshot" finished-at="2023-06-05T13:04:39 WAT" duration-ms="3119" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=testNTP status=SUCCESS method=NetworkTests.testNTP()[pri:3, instance:network.NetworkTests@3c77d488] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- takeScreenshot -->
+        <test-method signature="testUpnp()[pri:4, instance:network.NetworkTests@3c77d488]" started-at="2023-06-05T13:04:39 WAT" name="testUpnp" finished-at="2023-06-05T13:04:45 WAT" duration-ms="5900" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testUpnp -->
+        <test-method is-config="true" signature="takeScreenshot(org.testng.ITestResult)[pri:0, instance:network.NetworkTests@3c77d488]" started-at="2023-06-05T13:04:45 WAT" name="takeScreenshot" finished-at="2023-06-05T13:04:48 WAT" duration-ms="3110" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=testUpnp status=SUCCESS method=NetworkTests.testUpnp()[pri:4, instance:network.NetworkTests@3c77d488] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- takeScreenshot -->
+        <test-method signature="testDynDNSConfig()[pri:5, instance:network.NetworkTests@3c77d488]" started-at="2023-06-05T13:04:48 WAT" name="testDynDNSConfig" finished-at="2023-06-05T13:05:05 WAT" duration-ms="16479" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testDynDNSConfig -->
+        <test-method is-config="true" signature="takeScreenshot(org.testng.ITestResult)[pri:0, instance:network.NetworkTests@3c77d488]" started-at="2023-06-05T13:05:05 WAT" name="takeScreenshot" finished-at="2023-06-05T13:05:08 WAT" duration-ms="3114" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=testDynDNSConfig status=SUCCESS method=NetworkTests.testDynDNSConfig()[pri:5, instance:network.NetworkTests@3c77d488] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- takeScreenshot -->
+        <test-method signature="testDNSConfig()[pri:6, instance:network.NetworkTests@3c77d488]" started-at="2023-06-05T13:05:08 WAT" name="testDNSConfig" finished-at="2023-06-05T13:05:25 WAT" duration-ms="17695" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testDNSConfig -->
+        <test-method is-config="true" signature="takeScreenshot(org.testng.ITestResult)[pri:0, instance:network.NetworkTests@3c77d488]" started-at="2023-06-05T13:05:25 WAT" name="takeScreenshot" finished-at="2023-06-05T13:05:29 WAT" duration-ms="3119" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=testDNSConfig status=SUCCESS method=NetworkTests.testDNSConfig()[pri:6, instance:network.NetworkTests@3c77d488] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- takeScreenshot -->
+      </class> <!-- network.NetworkTests -->
     </test> <!-- Default test -->
   </suite> <!-- Default suite -->
 </testng-results>
