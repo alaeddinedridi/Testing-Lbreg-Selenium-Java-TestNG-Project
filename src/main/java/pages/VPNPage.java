@@ -1,8 +1,13 @@
 package pages;
 
+import java.util.ArrayList;
+import java.util.Arrays;
+import java.util.List;
+
 import org.openqa.selenium.By;
 import org.openqa.selenium.JavascriptExecutor;
 import org.openqa.selenium.WebDriver;
+import org.openqa.selenium.WebElement;
 
 import base.BasePage;
 
@@ -24,6 +29,7 @@ public class VPNPage extends BasePage{
 	private By generateSharedKeyBtn = By.id("generate_ipSec_key_site");
 	private By remoteEquipmentList = By.xpath("//div[contains(@id,'distantEquipSelect')]//select[contains(@class,'select')]");
 	private By siteSave = By.id("site_save");
+	private By usersTable = By.xpath("//table");
 	
 	public VPNPage(WebDriver driver) {
 		this.driver=driver;	
@@ -115,6 +121,20 @@ public class VPNPage extends BasePage{
 		
 	}
 	
-	
+	public boolean findUser(String vpnName) {
+		try {
+			Thread.sleep(2000);
+		} catch (InterruptedException e) {
+			e.printStackTrace();
+		}
+		WebElement elm= availableElement(driver, usersTable, "none").findElement(By.xpath("//tr//td[2]//span"));
+		System.out.println("VPN user :"+elm.getText());
+		if (elm.getText().equals(vpnName)) {
+			return true;
+		}
+
+		
+		return false;
+	}
 	
 }

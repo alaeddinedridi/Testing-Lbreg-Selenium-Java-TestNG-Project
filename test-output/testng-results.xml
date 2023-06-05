@@ -1,36 +1,51 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<testng-results ignored="0" total="1" passed="1" failed="0" skipped="0">
+<testng-results ignored="0" total="2" passed="2" failed="0" skipped="0">
   <reporter-output>
   </reporter-output>
-  <suite started-at="2023-06-01T14:13:40 WAT" name="Default suite" finished-at="2023-06-01T14:14:10 WAT" duration-ms="29615">
+  <suite started-at="2023-06-05T09:33:57 WAT" name="Default suite" finished-at="2023-06-05T09:34:50 WAT" duration-ms="53019">
     <groups>
     </groups>
-    <test started-at="2023-06-01T14:13:40 WAT" name="Default test" finished-at="2023-06-01T14:14:10 WAT" duration-ms="29615">
-      <class name="network.FirewallTests">
-        <test-method is-config="true" signature="setUp()[pri:0, instance:network.FirewallTests@1af2d44a]" started-at="2023-06-01T14:13:40 WAT" name="setUp" finished-at="2023-06-01T14:13:43 WAT" duration-ms="2826" status="PASS">
+    <test started-at="2023-06-05T09:33:57 WAT" name="Default test" finished-at="2023-06-05T09:34:50 WAT" duration-ms="53019">
+      <class name="network.VPNTests">
+        <test-method is-config="true" signature="setUp()[pri:0, instance:network.VPNTests@66d3eec0]" started-at="2023-06-05T09:33:57 WAT" name="setUp" finished-at="2023-06-05T09:33:59 WAT" duration-ms="2196" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- setUp -->
-        <test-method is-config="true" signature="goHome()[pri:0, instance:network.FirewallTests@1af2d44a]" started-at="2023-06-01T14:13:43 WAT" name="goHome" finished-at="2023-06-01T14:13:50 WAT" duration-ms="6378" status="PASS">
+        <test-method is-config="true" signature="goHome()[pri:0, instance:network.VPNTests@66d3eec0]" started-at="2023-06-05T09:33:59 WAT" name="goHome" finished-at="2023-06-05T09:34:07 WAT" duration-ms="7412" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- goHome -->
-        <test-method signature="testAddRules()[pri:1, instance:network.FirewallTests@1af2d44a]" started-at="2023-06-01T14:13:50 WAT" name="testAddRules" finished-at="2023-06-01T14:14:07 WAT" duration-ms="17208" status="PASS">
+        <test-method signature="testNomadeVPN()[pri:1, instance:network.VPNTests@66d3eec0]" started-at="2023-06-05T09:34:07 WAT" name="testNomadeVPN" finished-at="2023-06-05T09:34:28 WAT" duration-ms="21555" status="PASS">
           <reporter-output>
           </reporter-output>
-        </test-method> <!-- testAddRules -->
-        <test-method is-config="true" signature="takeScreenshot(org.testng.ITestResult)[pri:0, instance:network.FirewallTests@1af2d44a]" started-at="2023-06-01T14:14:07 WAT" name="takeScreenshot" finished-at="2023-06-01T14:14:10 WAT" duration-ms="3161" status="PASS">
+        </test-method> <!-- testNomadeVPN -->
+        <test-method is-config="true" signature="takeScreenshot(org.testng.ITestResult)[pri:0, instance:network.VPNTests@66d3eec0]" started-at="2023-06-05T09:34:28 WAT" name="takeScreenshot" finished-at="2023-06-05T09:34:31 WAT" duration-ms="3123" status="PASS">
           <params>
             <param index="0">
               <value>
-                <![CDATA[[TestResult name=testAddRules status=SUCCESS method=FirewallTests.testAddRules()[pri:1, instance:network.FirewallTests@1af2d44a] output={null}]]]>
+                <![CDATA[[TestResult name=testNomadeVPN status=SUCCESS method=VPNTests.testNomadeVPN()[pri:1, instance:network.VPNTests@66d3eec0] output={null}]]]>
               </value>
             </param>
           </params>
           <reporter-output>
           </reporter-output>
         </test-method> <!-- takeScreenshot -->
-      </class> <!-- network.FirewallTests -->
+        <test-method signature="testSite2SiteVPN()[pri:2, instance:network.VPNTests@66d3eec0]" started-at="2023-06-05T09:34:31 WAT" name="testSite2SiteVPN" finished-at="2023-06-05T09:34:47 WAT" duration-ms="15566" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testSite2SiteVPN -->
+        <test-method is-config="true" signature="takeScreenshot(org.testng.ITestResult)[pri:0, instance:network.VPNTests@66d3eec0]" started-at="2023-06-05T09:34:47 WAT" name="takeScreenshot" finished-at="2023-06-05T09:34:50 WAT" duration-ms="3120" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=testSite2SiteVPN status=SUCCESS method=VPNTests.testSite2SiteVPN()[pri:2, instance:network.VPNTests@66d3eec0] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- takeScreenshot -->
+      </class> <!-- network.VPNTests -->
     </test> <!-- Default test -->
   </suite> <!-- Default suite -->
 </testng-results>
