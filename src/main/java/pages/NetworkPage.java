@@ -303,6 +303,11 @@ public class NetworkPage extends BasePage{
 	}
 	
 	public void createDyndns(String domain_name,String user, String password) {
+		try {
+			Thread.sleep(2000);
+		} catch (InterruptedException e) {
+			e.printStackTrace();
+		}
 		selectElement(driver,dyndns_type,"dyndns");
 		availableElement(driver,dyndns_hostname,domain_name);
 		availableElement(driver,dyndns_user,user);

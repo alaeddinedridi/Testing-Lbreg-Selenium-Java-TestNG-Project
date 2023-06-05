@@ -8,9 +8,6 @@
           <include name="goHome"/>
           <include name="takeScreenshot"/>
           <include name="testNATPATConfig"/>
-          <include name="testDynDNSConfig"/>
-          <include name="testNTP"/>
-          <include name="testUpnp"/>
           <include name="tesDMZ"/>
           <include name="setUp"/>
         </methods>
