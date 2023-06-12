@@ -25,7 +25,7 @@
       <span class="top-banner-title-font">Test results</span>
       <button id="button" class="button">Switch Retro Theme</button> <!-- button -->
       <br/>
-      <span class="top-banner-font-1">1 suite, 2 failed tests</span>
+      <span class="top-banner-font-1">1 suite</span>
     </div> <!-- top-banner-root -->
     <div class="navigator-root">
       <div class="navigator-suite-header">
@@ -39,7 +39,7 @@
         <div class="rounded-window">
           <div class="suite-header light-rounded-window-top">
             <a href="#" panel-name="suite-Default_suite" class="navigator-link">
-              <span class="suite-name border-failed">Default suite</span>
+              <span class="suite-name border-passed">Default suite</span>
             </a> <!-- navigator-link -->
           </div> <!-- suite-header light-rounded-window-top -->
           <div class="navigator-suite-content">
@@ -50,7 +50,7 @@
               <ul>
                 <li>
                   <a href="#" panel-name="test-xml-Default_suite" class="navigator-link ">
-                    <span>C:\Users\aladdine.dridi\AppData\Local\Temp\testng-eclipse-1964968519\testng-customsuite.xml</span>
+                    <span>C:\Users\aladdine.dridi\AppData\Local\Temp\testng-eclipse--2056472508\testng-customsuite.xml</span>
                   </a> <!-- navigator-link  -->
                 </li>
                 <li>
@@ -92,26 +92,7 @@
               <div class="suite-section-content">
                 <ul>
                   <li>
-                    <span class="method-stats">6 methods, 2 failed,   4 passed</span>
-                  </li>
-                  <li>
-                    <span class="method-list-title failed">Failed methods</span>
-                    <span class="show-or-hide-methods failed">
-                      <a href="#" panel-name="suite-Default_suite" class="hide-methods failed suite-Default_suite"> (hide)</a> <!-- hide-methods failed suite-Default_suite -->
-                      <a href="#" panel-name="suite-Default_suite" class="show-methods failed suite-Default_suite"> (show)</a> <!-- show-methods failed suite-Default_suite -->
-                    </span>
-                    <div class="method-list-content failed suite-Default_suite">
-                      <span>
-                        <img src="failed.png" width="3%"/>
-                        <a href="#" panel-name="suite-Default_suite" title="network.NetworkTests" class="method navigator-link" hash-for-method="tesDMZ">tesDMZ</a> <!-- method navigator-link -->
-                      </span>
-                      <br/>
-                      <span>
-                        <img src="failed.png" width="3%"/>
-                        <a href="#" panel-name="suite-Default_suite" title="network.NetworkTests" class="method navigator-link" hash-for-method="testNATPATConfig">testNATPATConfig</a> <!-- method navigator-link -->
-                      </span>
-                      <br/>
-                    </div> <!-- method-list-content failed suite-Default_suite -->
+                    <span class="method-stats">3 methods,   3 passed</span>
                   </li>
                   <li>
                     <span class="method-list-title passed">Passed methods</span>
@@ -122,22 +103,17 @@
                     <div class="method-list-content passed suite-Default_suite">
                       <span>
                         <img src="passed.png" width="3%"/>
-                        <a href="#" panel-name="suite-Default_suite" title="network.NetworkTests" class="method navigator-link" hash-for-method="testDNSConfig">testDNSConfig</a> <!-- method navigator-link -->
+                        <a href="#" panel-name="suite-Default_suite" title="wifi.WifiTests" class="method navigator-link" hash-for-method="testWifi24G">testWifi24G</a> <!-- method navigator-link -->
                       </span>
                       <br/>
                       <span>
                         <img src="passed.png" width="3%"/>
-                        <a href="#" panel-name="suite-Default_suite" title="network.NetworkTests" class="method navigator-link" hash-for-method="testDynDNSConfig">testDynDNSConfig</a> <!-- method navigator-link -->
+                        <a href="#" panel-name="suite-Default_suite" title="wifi.WifiTests" class="method navigator-link" hash-for-method="testWifi5G">testWifi5G</a> <!-- method navigator-link -->
                       </span>
                       <br/>
                       <span>
                         <img src="passed.png" width="3%"/>
-                        <a href="#" panel-name="suite-Default_suite" title="network.NetworkTests" class="method navigator-link" hash-for-method="testNTP">testNTP</a> <!-- method navigator-link -->
-                      </span>
-                      <br/>
-                      <span>
-                        <img src="passed.png" width="3%"/>
-                        <a href="#" panel-name="suite-Default_suite" title="network.NetworkTests" class="method navigator-link" hash-for-method="testUpnp">testUpnp</a> <!-- method navigator-link -->
+                        <a href="#" panel-name="suite-Default_suite" title="wifi.WifiTests" class="method navigator-link" hash-for-method="testWifiGuest">testWifiGuest</a> <!-- method navigator-link -->
                       </span>
                       <br/>
                     </div> <!-- method-list-content passed suite-Default_suite -->
@@ -152,136 +128,31 @@
     <div class="wrapper">
       <div class="main-panel-root">
         <div panel-name="suite-Default_suite" class="panel Default_suite">
-          <div class="suite-Default_suite-class-failed">
-            <div class="main-panel-header rounded-window-top">
-              <img src="failed.png"/>
-              <span class="class-name">network.NetworkTests</span>
-            </div> <!-- main-panel-header rounded-window-top -->
-            <div class="main-panel-content rounded-window-bottom">
-              <div class="method">
-                <div class="method-content">
-                  <a name="tesDMZ">
-                  </a> <!-- tesDMZ -->
-                  <span class="method-name">tesDMZ</span>
-                  <div class="stack-trace">org.openqa.selenium.NoSuchElementException: Cannot locate option with value: Device-20
-For documentation on this error, please visit: https://selenium.dev/exceptions/#no_such_element
-Build info: version: &apos;4.8.0&apos;, revision: &apos;267030adea&apos;
-System info: os.name: &apos;Windows 10&apos;, os.arch: &apos;amd64&apos;, os.version: &apos;10.0&apos;, java.version: &apos;17.0.2&apos;
-Driver info: driver.version: unknown
-	at org.openqa.selenium.support.ui.Select.findOptionsByValue(Select.java:291)
-	at org.openqa.selenium.support.ui.Select.selectByValue(Select.java:194)
-	at base.BasePage.selectElement(BasePage.java:78)
-	at pages.NetworkPage.setDMZ(NetworkPage.java:80)
-	at network.NetworkTests.tesDMZ(NetworkTests.java:89)
-	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
-	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77)
-	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
-	at java.base/java.lang.reflect.Method.invoke(Method.java:568)
-	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:139)
-	at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:677)
-	at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:221)
-	at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:50)
-	at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:969)
-	at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:194)
-	at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:148)
-	at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:128)
-	at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
-	at org.testng.TestRunner.privateRun(TestRunner.java:829)
-	at org.testng.TestRunner.run(TestRunner.java:602)
-	at org.testng.SuiteRunner.runTest(SuiteRunner.java:437)
-	at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:431)
-	at org.testng.SuiteRunner.privateRun(SuiteRunner.java:391)
-	at org.testng.SuiteRunner.run(SuiteRunner.java:330)
-	at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
-	at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
-	at org.testng.TestNG.runSuitesSequentially(TestNG.java:1256)
-	at org.testng.TestNG.runSuitesLocally(TestNG.java:1176)
-	at org.testng.TestNG.runSuites(TestNG.java:1099)
-	at org.testng.TestNG.run(TestNG.java:1067)
-	at org.testng.remote.AbstractRemoteTestNG.run(AbstractRemoteTestNG.java:115)
-	at org.testng.remote.RemoteTestNG.initAndRun(RemoteTestNG.java:251)
-	at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:77)
-
-</div> <!-- stack-trace -->
-                </div> <!-- method-content -->
-              </div> <!-- method -->
-              <div class="method">
-                <div class="method-content">
-                  <a name="testNATPATConfig">
-                  </a> <!-- testNATPATConfig -->
-                  <span class="method-name">testNATPATConfig</span>
-                  <div class="stack-trace">java.lang.AssertionError: The following asserts failed:
-	NAT/PAT rule 2 not found expected [true] but found [false],
-	NAT/PAT rule 3 not found expected [true] but found [false]
-	at org.testng.asserts.SoftAssert.assertAll(SoftAssert.java:46)
-	at org.testng.asserts.SoftAssert.assertAll(SoftAssert.java:30)
-	at network.NetworkTests.testNATPATConfig(NetworkTests.java:45)
-	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
-	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77)
-	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
-	at java.base/java.lang.reflect.Method.invoke(Method.java:568)
-	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:139)
-	at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:677)
-	at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:221)
-	at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:50)
-	at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:969)
-	at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:194)
-	at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:148)
-	at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:128)
-	at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
-	at org.testng.TestRunner.privateRun(TestRunner.java:829)
-	at org.testng.TestRunner.run(TestRunner.java:602)
-	at org.testng.SuiteRunner.runTest(SuiteRunner.java:437)
-	at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:431)
-	at org.testng.SuiteRunner.privateRun(SuiteRunner.java:391)
-	at org.testng.SuiteRunner.run(SuiteRunner.java:330)
-	at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
-	at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
-	at org.testng.TestNG.runSuitesSequentially(TestNG.java:1256)
-	at org.testng.TestNG.runSuitesLocally(TestNG.java:1176)
-	at org.testng.TestNG.runSuites(TestNG.java:1099)
-	at org.testng.TestNG.run(TestNG.java:1067)
-	at org.testng.remote.AbstractRemoteTestNG.run(AbstractRemoteTestNG.java:115)
-	at org.testng.remote.RemoteTestNG.initAndRun(RemoteTestNG.java:251)
-	at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:77)
-
-</div> <!-- stack-trace -->
-                </div> <!-- method-content -->
-              </div> <!-- method -->
-            </div> <!-- main-panel-content rounded-window-bottom -->
-          </div> <!-- suite-Default_suite-class-failed -->
           <div class="suite-Default_suite-class-passed">
             <div class="main-panel-header rounded-window-top">
               <img src="passed.png"/>
-              <span class="class-name">network.NetworkTests</span>
+              <span class="class-name">wifi.WifiTests</span>
             </div> <!-- main-panel-header rounded-window-top -->
             <div class="main-panel-content rounded-window-bottom">
               <div class="method">
                 <div class="method-content">
-                  <a name="testDNSConfig">
-                  </a> <!-- testDNSConfig -->
-                  <span class="method-name">testDNSConfig</span>
+                  <a name="testWifi24G">
+                  </a> <!-- testWifi24G -->
+                  <span class="method-name">testWifi24G</span>
                 </div> <!-- method-content -->
               </div> <!-- method -->
               <div class="method">
                 <div class="method-content">
-                  <a name="testDynDNSConfig">
-                  </a> <!-- testDynDNSConfig -->
-                  <span class="method-name">testDynDNSConfig</span>
+                  <a name="testWifi5G">
+                  </a> <!-- testWifi5G -->
+                  <span class="method-name">testWifi5G</span>
                 </div> <!-- method-content -->
               </div> <!-- method -->
               <div class="method">
                 <div class="method-content">
-                  <a name="testNTP">
-                  </a> <!-- testNTP -->
-                  <span class="method-name">testNTP</span>
-                </div> <!-- method-content -->
-              </div> <!-- method -->
-              <div class="method">
-                <div class="method-content">
-                  <a name="testUpnp">
-                  </a> <!-- testUpnp -->
-                  <span class="method-name">testUpnp</span>
+                  <a name="testWifiGuest">
+                  </a> <!-- testWifiGuest -->
+                  <span class="method-name">testWifiGuest</span>
                 </div> <!-- method-content -->
               </div> <!-- method -->
             </div> <!-- main-panel-content rounded-window-bottom -->
@@ -289,7 +160,7 @@ Driver info: driver.version: unknown
         </div> <!-- panel Default_suite -->
         <div panel-name="test-xml-Default_suite" class="panel">
           <div class="main-panel-header rounded-window-top">
-            <span class="header-content">C:\Users\aladdine.dridi\AppData\Local\Temp\testng-eclipse-1964968519\testng-customsuite.xml</span>
+            <span class="header-content">C:\Users\aladdine.dridi\AppData\Local\Temp\testng-eclipse--2056472508\testng-customsuite.xml</span>
           </div> <!-- main-panel-header rounded-window-top -->
           <div class="main-panel-content rounded-window-bottom">
             <pre>
@@ -298,7 +169,7 @@ Driver info: driver.version: unknown
 &lt;suite name=&quot;Default suite&quot; guice-stage=&quot;DEVELOPMENT&quot;&gt;
   &lt;test thread-count=&quot;5&quot; name=&quot;Default test&quot; verbose=&quot;2&quot;&gt;
     &lt;classes&gt;
-      &lt;class name=&quot;network.NetworkTests&quot;/&gt;
+      &lt;class name=&quot;wifi.WifiTests&quot;/&gt;
     &lt;/classes&gt;
   &lt;/test&gt; &lt;!-- Default test --&gt;
 &lt;/suite&gt; &lt;!-- Default suite --&gt;
@@ -338,36 +209,24 @@ data.addColumn('number', 'Number');
 data.addColumn('string', 'Method');
 data.addColumn('string', 'Class');
 data.addColumn('number', 'Time (ms)');
-data.addRows(6);
+data.addRows(3);
 data.setCell(0, 0, 0)
-data.setCell(0, 1, 'testNATPATConfig')
-data.setCell(0, 2, 'network.NetworkTests')
-data.setCell(0, 3, 40620);
+data.setCell(0, 1, 'testWifi24G')
+data.setCell(0, 2, 'wifi.WifiTests')
+data.setCell(0, 3, 30740);
 data.setCell(1, 0, 1)
-data.setCell(1, 1, 'testDynDNSConfig')
-data.setCell(1, 2, 'network.NetworkTests')
-data.setCell(1, 3, 20041);
+data.setCell(1, 1, 'testWifi5G')
+data.setCell(1, 2, 'wifi.WifiTests')
+data.setCell(1, 3, 15744);
 data.setCell(2, 0, 2)
-data.setCell(2, 1, 'testDNSConfig')
-data.setCell(2, 2, 'network.NetworkTests')
-data.setCell(2, 3, 19775);
-data.setCell(3, 0, 3)
-data.setCell(3, 1, 'tesDMZ')
-data.setCell(3, 2, 'network.NetworkTests')
-data.setCell(3, 3, 8215);
-data.setCell(4, 0, 4)
-data.setCell(4, 1, 'testUpnp')
-data.setCell(4, 2, 'network.NetworkTests')
-data.setCell(4, 3, 5929);
-data.setCell(5, 0, 5)
-data.setCell(5, 1, 'testNTP')
-data.setCell(5, 2, 'network.NetworkTests')
-data.setCell(5, 3, 5929);
+data.setCell(2, 1, 'testWifiGuest')
+data.setCell(2, 2, 'wifi.WifiTests')
+data.setCell(2, 3, 3686);
 window.suiteTableData['Default_suite']= { tableData: data, tableDiv: 'times-div-Default_suite'}
 return data;
 }
               </script>
-              <span class="suite-total-time">Total running time: 1 minutes</span>
+              <span class="suite-total-time">Total running time: 50 seconds</span>
               <div id="times-div-Default_suite">
               </div> <!-- times-div-Default_suite -->
             </div> <!-- times-div -->
@@ -393,66 +252,38 @@ return data;
           </div> <!-- main-panel-header rounded-window-top -->
           <div class="main-panel-content rounded-window-bottom">
             <div class="chronological-class">
-              <div class="chronological-class-name">network.NetworkTests</div> <!-- chronological-class-name -->
+              <div class="chronological-class-name">wifi.WifiTests</div> <!-- chronological-class-name -->
               <div class="configuration-test before">
                 <span class="method-name">setUp</span>
                 <span class="method-start">0 ms</span>
               </div> <!-- configuration-test before -->
               <div class="configuration-class before">
                 <span class="method-name">goHome</span>
-                <span class="method-start">2449 ms</span>
+                <span class="method-start">4942 ms</span>
               </div> <!-- configuration-class before -->
               <div class="test-method">
-                <img src="failed.png">
-                </img>
-                <span class="method-name">testNATPATConfig</span>
-                <span class="method-start">8251 ms</span>
+                <span class="method-name">testWifi24G</span>
+                <span class="method-start">17760 ms</span>
               </div> <!-- test-method -->
               <div class="configuration-method after">
-                <span class="method-name">takeScreenshot([TestResult name=testNATPATConfig status=FAILURE method=NetworkTests.testNATPATConfig()[pri:1, insta...)</span>
-                <span class="method-start">48878 ms</span>
+                <span class="method-name">takeScreenshot([TestResult name=testWifi24G status=SUCCESS method=WifiTests.testWifi24G()[pri:1, instance:wifi.Wifi...)</span>
+                <span class="method-start">48504 ms</span>
               </div> <!-- configuration-method after -->
               <div class="test-method">
-                <img src="failed.png">
-                </img>
-                <span class="method-name">tesDMZ</span>
-                <span class="method-start">52000 ms</span>
+                <span class="method-name">testWifi5G</span>
+                <span class="method-start">51670 ms</span>
               </div> <!-- test-method -->
               <div class="configuration-method after">
-                <span class="method-name">takeScreenshot([TestResult name=tesDMZ status=FAILURE method=NetworkTests.tesDMZ()[pri:2, instance:network.NetworkT...)</span>
-                <span class="method-start">60219 ms</span>
+                <span class="method-name">takeScreenshot([TestResult name=testWifi5G status=SUCCESS method=WifiTests.testWifi5G()[pri:2, instance:wifi.WifiTe...)</span>
+                <span class="method-start">67415 ms</span>
               </div> <!-- configuration-method after -->
               <div class="test-method">
-                <span class="method-name">testNTP</span>
-                <span class="method-start">63319 ms</span>
+                <span class="method-name">testWifiGuest</span>
+                <span class="method-start">70543 ms</span>
               </div> <!-- test-method -->
               <div class="configuration-method after">
-                <span class="method-name">takeScreenshot([TestResult name=testNTP status=SUCCESS method=NetworkTests.testNTP()[pri:3, instance:network.Networ...)</span>
-                <span class="method-start">69249 ms</span>
-              </div> <!-- configuration-method after -->
-              <div class="test-method">
-                <span class="method-name">testUpnp</span>
-                <span class="method-start">72378 ms</span>
-              </div> <!-- test-method -->
-              <div class="configuration-method after">
-                <span class="method-name">takeScreenshot([TestResult name=testUpnp status=SUCCESS method=NetworkTests.testUpnp()[pri:4, instance:network.Netw...)</span>
-                <span class="method-start">78308 ms</span>
-              </div> <!-- configuration-method after -->
-              <div class="test-method">
-                <span class="method-name">testDynDNSConfig</span>
-                <span class="method-start">81429 ms</span>
-              </div> <!-- test-method -->
-              <div class="configuration-method after">
-                <span class="method-name">takeScreenshot([TestResult name=testDynDNSConfig status=SUCCESS method=NetworkTests.testDynDNSConfig()[pri:5, insta...)</span>
-                <span class="method-start">101471 ms</span>
-              </div> <!-- configuration-method after -->
-              <div class="test-method">
-                <span class="method-name">testDNSConfig</span>
-                <span class="method-start">104586 ms</span>
-              </div> <!-- test-method -->
-              <div class="configuration-method after">
-                <span class="method-name">takeScreenshot([TestResult name=testDNSConfig status=SUCCESS method=NetworkTests.testDNSConfig()[pri:6, instance:ne...)</span>
-                <span class="method-start">124362 ms</span>
+                <span class="method-name">takeScreenshot([TestResult name=testWifiGuest status=SUCCESS method=WifiTests.testWifiGuest()[pri:3, instance:wifi....)</span>
+                <span class="method-start">74230 ms</span>
               </div> <!-- configuration-method after -->
           </div> <!-- main-panel-content rounded-window-bottom -->
         </div> <!-- panel -->

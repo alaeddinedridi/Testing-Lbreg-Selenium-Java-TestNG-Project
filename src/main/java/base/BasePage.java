@@ -78,6 +78,13 @@ public class BasePage {
 		select.selectByValue(option);
 	}
 	
+	protected String getSelectedElement(WebDriver driver,By locator) {
+		WebDriverWait wait = new WebDriverWait(driver,Duration.ofSeconds(40));
+		WebElement selectElement = wait.until(ExpectedConditions.visibilityOfElementLocated(locator));
+		Select select = new Select(selectElement);
+		return select.getFirstSelectedOption().getAttribute("value");
+	}
+	
 	public void nextSlide(WebDriver driver) {
 		 WebDriverWait wait = new WebDriverWait(driver,Duration.ofSeconds(30));
 		 wait.until(ExpectedConditions.elementToBeClickable(right_arrow)).click(); 

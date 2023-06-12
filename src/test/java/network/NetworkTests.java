@@ -81,6 +81,13 @@ public class NetworkTests extends BaseTests {
 		networkPage.switchTab("ntp");
 		networkPage.setTime("31");
 		networkPage.saveWithoutPopup();
+		
+		networkPage.switchTab("upnp");
+		
+		SoftAssert softAssert = new SoftAssert();
+        softAssert.assertEquals(networkPage.getTime(),"31", "Selected time is different");
+        softAssert.assertAll();
+		
 	}
 	
 	@Test(priority = 2)

@@ -74,6 +74,10 @@ public class NetworkPage extends BasePage{
 		selectElement(driver, time_list, option);
 	}
 	
+	public String getTime() {
+		return getSelectedElement(driver,time_list);
+	}
+	
 	public void setDMZ(String option){
 		try {
 			Thread.sleep(3000);
@@ -95,6 +99,10 @@ public class NetworkPage extends BasePage{
 	
 	public void setUpnp() {
 		clickElement(driver, upnp,"normal");
+	}
+	
+	public boolean getUpnp() {
+		return true;
 	}
 	
 	public void saveWithoutPopup() {

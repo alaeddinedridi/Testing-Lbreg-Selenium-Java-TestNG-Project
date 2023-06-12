@@ -1,205 +1,66 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<testng-results ignored="0" total="6" passed="4" failed="2" skipped="0">
+<testng-results ignored="0" total="3" passed="3" failed="0" skipped="0">
   <reporter-output>
   </reporter-output>
-  <suite started-at="2023-06-05T16:48:43 WAT" name="Default suite" finished-at="2023-06-05T16:50:50 WAT" duration-ms="127462">
+  <suite started-at="2023-06-12T12:45:27 WAT" name="Default suite" finished-at="2023-06-12T12:46:45 WAT" duration-ms="77395">
     <groups>
     </groups>
-    <test started-at="2023-06-05T16:48:43 WAT" name="Default test" finished-at="2023-06-05T16:50:50 WAT" duration-ms="127462">
-      <class name="network.NetworkTests">
-        <test-method is-config="true" signature="setUp()[pri:0, instance:network.NetworkTests@3c77d488]" started-at="2023-06-05T16:48:43 WAT" name="setUp" finished-at="2023-06-05T16:48:45 WAT" duration-ms="2435" status="PASS">
+    <test started-at="2023-06-12T12:45:27 WAT" name="Default test" finished-at="2023-06-12T12:46:45 WAT" duration-ms="77395">
+      <class name="wifi.WifiTests">
+        <test-method is-config="true" signature="setUp()[pri:0, instance:wifi.WifiTests@55a147cc]" started-at="2023-06-12T12:45:27 WAT" name="setUp" finished-at="2023-06-12T12:45:32 WAT" duration-ms="4923" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- setUp -->
-        <test-method is-config="true" signature="goHome()[pri:0, instance:network.NetworkTests@3c77d488]" started-at="2023-06-05T16:48:45 WAT" name="goHome" finished-at="2023-06-05T16:48:51 WAT" duration-ms="5789" status="PASS">
+        <test-method is-config="true" signature="goHome()[pri:0, instance:wifi.WifiTests@55a147cc]" started-at="2023-06-12T12:45:32 WAT" name="goHome" finished-at="2023-06-12T12:45:45 WAT" duration-ms="12804" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- goHome -->
-        <test-method signature="testNATPATConfig()[pri:1, instance:network.NetworkTests@3c77d488]" started-at="2023-06-05T16:48:51 WAT" name="testNATPATConfig" finished-at="2023-06-05T16:49:31 WAT" duration-ms="40620" status="FAIL">
-          <exception class="java.lang.AssertionError">
-            <message>
-              <![CDATA[The following asserts failed:
-NAT/PAT rule 2 not found expected [true] but found [false],
-NAT/PAT rule 3 not found expected [true] but found [false]]]>
-            </message>
-            <full-stacktrace>
-              <![CDATA[java.lang.AssertionError: The following asserts failed:
-NAT/PAT rule 2 not found expected [true] but found [false],
-NAT/PAT rule 3 not found expected [true] but found [false]
-at org.testng.asserts.SoftAssert.assertAll(SoftAssert.java:46)
-at org.testng.asserts.SoftAssert.assertAll(SoftAssert.java:30)
-at network.NetworkTests.testNATPATConfig(NetworkTests.java:45)
-at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
-at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77)
-at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
-at java.base/java.lang.reflect.Method.invoke(Method.java:568)
-at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:139)
-at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:677)
-at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:221)
-at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:50)
-at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:969)
-at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:194)
-at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:148)
-at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:128)
-at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
-at org.testng.TestRunner.privateRun(TestRunner.java:829)
-at org.testng.TestRunner.run(TestRunner.java:602)
-at org.testng.SuiteRunner.runTest(SuiteRunner.java:437)
-at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:431)
-at org.testng.SuiteRunner.privateRun(SuiteRunner.java:391)
-at org.testng.SuiteRunner.run(SuiteRunner.java:330)
-at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
-at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
-at org.testng.TestNG.runSuitesSequentially(TestNG.java:1256)
-at org.testng.TestNG.runSuitesLocally(TestNG.java:1176)
-at org.testng.TestNG.runSuites(TestNG.java:1099)
-at org.testng.TestNG.run(TestNG.java:1067)
-at org.testng.remote.AbstractRemoteTestNG.run(AbstractRemoteTestNG.java:115)
-at org.testng.remote.RemoteTestNG.initAndRun(RemoteTestNG.java:251)
-at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:77)
-]]>
-            </full-stacktrace>
-          </exception> <!-- java.lang.AssertionError -->
+        <test-method signature="testWifi24G()[pri:1, instance:wifi.WifiTests@55a147cc]" started-at="2023-06-12T12:45:45 WAT" name="testWifi24G" finished-at="2023-06-12T12:46:16 WAT" duration-ms="30740" status="PASS">
           <reporter-output>
           </reporter-output>
-        </test-method> <!-- testNATPATConfig -->
-        <test-method is-config="true" signature="takeScreenshot(org.testng.ITestResult)[pri:0, instance:network.NetworkTests@3c77d488]" started-at="2023-06-05T16:49:31 WAT" name="takeScreenshot" finished-at="2023-06-05T16:49:35 WAT" duration-ms="3120" status="PASS">
+        </test-method> <!-- testWifi24G -->
+        <test-method is-config="true" signature="takeScreenshot(org.testng.ITestResult)[pri:0, instance:wifi.WifiTests@55a147cc]" started-at="2023-06-12T12:46:16 WAT" name="takeScreenshot" finished-at="2023-06-12T12:46:19 WAT" duration-ms="3163" status="PASS">
           <params>
             <param index="0">
               <value>
-                <![CDATA[[TestResult name=testNATPATConfig status=FAILURE method=NetworkTests.testNATPATConfig()[pri:1, instance:network.NetworkTests@3c77d488] output={null}]]]>
+                <![CDATA[[TestResult name=testWifi24G status=SUCCESS method=WifiTests.testWifi24G()[pri:1, instance:wifi.WifiTests@55a147cc] output={null}]]]>
               </value>
             </param>
           </params>
           <reporter-output>
           </reporter-output>
         </test-method> <!-- takeScreenshot -->
-        <test-method signature="tesDMZ()[pri:2, instance:network.NetworkTests@3c77d488]" started-at="2023-06-05T16:49:35 WAT" name="tesDMZ" finished-at="2023-06-05T16:49:43 WAT" duration-ms="8215" status="FAIL">
-          <exception class="org.openqa.selenium.NoSuchElementException">
-            <message>
-              <![CDATA[Cannot locate option with value: Device-20
-For documentation on this error, please visit: https://selenium.dev/exceptions/#no_such_element
-Build info: version: '4.8.0', revision: '267030adea'
-System info: os.name: 'Windows 10', os.arch: 'amd64', os.version: '10.0', java.version: '17.0.2'
-Driver info: driver.version: unknown]]>
-            </message>
-            <full-stacktrace>
-              <![CDATA[org.openqa.selenium.NoSuchElementException: Cannot locate option with value: Device-20
-For documentation on this error, please visit: https://selenium.dev/exceptions/#no_such_element
-Build info: version: '4.8.0', revision: '267030adea'
-System info: os.name: 'Windows 10', os.arch: 'amd64', os.version: '10.0', java.version: '17.0.2'
-Driver info: driver.version: unknown
-at org.openqa.selenium.support.ui.Select.findOptionsByValue(Select.java:291)
-at org.openqa.selenium.support.ui.Select.selectByValue(Select.java:194)
-at base.BasePage.selectElement(BasePage.java:78)
-at pages.NetworkPage.setDMZ(NetworkPage.java:80)
-at network.NetworkTests.tesDMZ(NetworkTests.java:89)
-at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
-at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77)
-at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
-at java.base/java.lang.reflect.Method.invoke(Method.java:568)
-at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:139)
-at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:677)
-at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:221)
-at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:50)
-at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:969)
-at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:194)
-at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:148)
-at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:128)
-at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
-at org.testng.TestRunner.privateRun(TestRunner.java:829)
-at org.testng.TestRunner.run(TestRunner.java:602)
-at org.testng.SuiteRunner.runTest(SuiteRunner.java:437)
-at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:431)
-at org.testng.SuiteRunner.privateRun(SuiteRunner.java:391)
-at org.testng.SuiteRunner.run(SuiteRunner.java:330)
-at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
-at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
-at org.testng.TestNG.runSuitesSequentially(TestNG.java:1256)
-at org.testng.TestNG.runSuitesLocally(TestNG.java:1176)
-at org.testng.TestNG.runSuites(TestNG.java:1099)
-at org.testng.TestNG.run(TestNG.java:1067)
-at org.testng.remote.AbstractRemoteTestNG.run(AbstractRemoteTestNG.java:115)
-at org.testng.remote.RemoteTestNG.initAndRun(RemoteTestNG.java:251)
-at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:77)
-]]>
-            </full-stacktrace>
-          </exception> <!-- org.openqa.selenium.NoSuchElementException -->
+        <test-method signature="testWifi5G()[pri:2, instance:wifi.WifiTests@55a147cc]" started-at="2023-06-12T12:46:19 WAT" name="testWifi5G" finished-at="2023-06-12T12:46:35 WAT" duration-ms="15744" status="PASS">
           <reporter-output>
           </reporter-output>
-        </test-method> <!-- tesDMZ -->
-        <test-method is-config="true" signature="takeScreenshot(org.testng.ITestResult)[pri:0, instance:network.NetworkTests@3c77d488]" started-at="2023-06-05T16:49:43 WAT" name="takeScreenshot" finished-at="2023-06-05T16:49:46 WAT" duration-ms="3099" status="PASS">
+        </test-method> <!-- testWifi5G -->
+        <test-method is-config="true" signature="takeScreenshot(org.testng.ITestResult)[pri:0, instance:wifi.WifiTests@55a147cc]" started-at="2023-06-12T12:46:35 WAT" name="takeScreenshot" finished-at="2023-06-12T12:46:38 WAT" duration-ms="3127" status="PASS">
           <params>
             <param index="0">
               <value>
-                <![CDATA[[TestResult name=tesDMZ status=FAILURE method=NetworkTests.tesDMZ()[pri:2, instance:network.NetworkTests@3c77d488] output={null}]]]>
+                <![CDATA[[TestResult name=testWifi5G status=SUCCESS method=WifiTests.testWifi5G()[pri:2, instance:wifi.WifiTests@55a147cc] output={null}]]]>
               </value>
             </param>
           </params>
           <reporter-output>
           </reporter-output>
         </test-method> <!-- takeScreenshot -->
-        <test-method signature="testNTP()[pri:3, instance:network.NetworkTests@3c77d488]" started-at="2023-06-05T16:49:46 WAT" name="testNTP" finished-at="2023-06-05T16:49:52 WAT" duration-ms="5929" status="PASS">
+        <test-method signature="testWifiGuest()[pri:3, instance:wifi.WifiTests@55a147cc]" started-at="2023-06-12T12:46:38 WAT" name="testWifiGuest" finished-at="2023-06-12T12:46:42 WAT" duration-ms="3686" status="PASS">
           <reporter-output>
           </reporter-output>
-        </test-method> <!-- testNTP -->
-        <test-method is-config="true" signature="takeScreenshot(org.testng.ITestResult)[pri:0, instance:network.NetworkTests@3c77d488]" started-at="2023-06-05T16:49:52 WAT" name="takeScreenshot" finished-at="2023-06-05T16:49:55 WAT" duration-ms="3128" status="PASS">
+        </test-method> <!-- testWifiGuest -->
+        <test-method is-config="true" signature="takeScreenshot(org.testng.ITestResult)[pri:0, instance:wifi.WifiTests@55a147cc]" started-at="2023-06-12T12:46:42 WAT" name="takeScreenshot" finished-at="2023-06-12T12:46:45 WAT" duration-ms="3154" status="PASS">
           <params>
             <param index="0">
               <value>
-                <![CDATA[[TestResult name=testNTP status=SUCCESS method=NetworkTests.testNTP()[pri:3, instance:network.NetworkTests@3c77d488] output={null}]]]>
+                <![CDATA[[TestResult name=testWifiGuest status=SUCCESS method=WifiTests.testWifiGuest()[pri:3, instance:wifi.WifiTests@55a147cc] output={null}]]]>
               </value>
             </param>
           </params>
           <reporter-output>
           </reporter-output>
         </test-method> <!-- takeScreenshot -->
-        <test-method signature="testUpnp()[pri:4, instance:network.NetworkTests@3c77d488]" started-at="2023-06-05T16:49:55 WAT" name="testUpnp" finished-at="2023-06-05T16:50:01 WAT" duration-ms="5929" status="PASS">
-          <reporter-output>
-          </reporter-output>
-        </test-method> <!-- testUpnp -->
-        <test-method is-config="true" signature="takeScreenshot(org.testng.ITestResult)[pri:0, instance:network.NetworkTests@3c77d488]" started-at="2023-06-05T16:50:01 WAT" name="takeScreenshot" finished-at="2023-06-05T16:50:04 WAT" duration-ms="3120" status="PASS">
-          <params>
-            <param index="0">
-              <value>
-                <![CDATA[[TestResult name=testUpnp status=SUCCESS method=NetworkTests.testUpnp()[pri:4, instance:network.NetworkTests@3c77d488] output={null}]]]>
-              </value>
-            </param>
-          </params>
-          <reporter-output>
-          </reporter-output>
-        </test-method> <!-- takeScreenshot -->
-        <test-method signature="testDynDNSConfig()[pri:5, instance:network.NetworkTests@3c77d488]" started-at="2023-06-05T16:50:04 WAT" name="testDynDNSConfig" finished-at="2023-06-05T16:50:24 WAT" duration-ms="20041" status="PASS">
-          <reporter-output>
-          </reporter-output>
-        </test-method> <!-- testDynDNSConfig -->
-        <test-method is-config="true" signature="takeScreenshot(org.testng.ITestResult)[pri:0, instance:network.NetworkTests@3c77d488]" started-at="2023-06-05T16:50:24 WAT" name="takeScreenshot" finished-at="2023-06-05T16:50:27 WAT" duration-ms="3113" status="PASS">
-          <params>
-            <param index="0">
-              <value>
-                <![CDATA[[TestResult name=testDynDNSConfig status=SUCCESS method=NetworkTests.testDynDNSConfig()[pri:5, instance:network.NetworkTests@3c77d488] output={null}]]]>
-              </value>
-            </param>
-          </params>
-          <reporter-output>
-          </reporter-output>
-        </test-method> <!-- takeScreenshot -->
-        <test-method signature="testDNSConfig()[pri:6, instance:network.NetworkTests@3c77d488]" started-at="2023-06-05T16:50:27 WAT" name="testDNSConfig" finished-at="2023-06-05T16:50:47 WAT" duration-ms="19775" status="PASS">
-          <reporter-output>
-          </reporter-output>
-        </test-method> <!-- testDNSConfig -->
-        <test-method is-config="true" signature="takeScreenshot(org.testng.ITestResult)[pri:0, instance:network.NetworkTests@3c77d488]" started-at="2023-06-05T16:50:47 WAT" name="takeScreenshot" finished-at="2023-06-05T16:50:50 WAT" duration-ms="3088" status="PASS">
-          <params>
-            <param index="0">
-              <value>
-                <![CDATA[[TestResult name=testDNSConfig status=SUCCESS method=NetworkTests.testDNSConfig()[pri:6, instance:network.NetworkTests@3c77d488] output={null}]]]>
-              </value>
-            </param>
-          </params>
-          <reporter-output>
-          </reporter-output>
-        </test-method> <!-- takeScreenshot -->
-      </class> <!-- network.NetworkTests -->
+      </class> <!-- wifi.WifiTests -->
     </test> <!-- Default test -->
   </suite> <!-- Default suite -->
 </testng-results>
