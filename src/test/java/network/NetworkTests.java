@@ -46,13 +46,15 @@ public class NetworkTests extends BaseTests {
 	}
 	
 	@Test(priority = 6)
-	public void testDNSConfig() {
-        networkPage.switchTab("dns");
-        networkPage.addDNS("aladns");  
-        networkPage.switchTab("npat");
-        networkPage.switchTab("dns");
-        SoftAssert softAssert = new SoftAssert();
-        softAssert.assertTrue(networkPage.findRule("DNS","aladns"), "DNS name was not set");
+	public void testDMZ() {
+		networkPage.switchTab("dmz");
+		networkPage.setDMZ("Device-20");
+		networkPage.saveWithoutPopup();
+		
+		networkPage.switchTab("dyndns");
+		networkPage.switchTab("dmz");
+		SoftAssert softAssert = new SoftAssert();
+        softAssert.assertTrue(networkPage.isSetDMZ("Device-20"), "DMZ device not found");
         softAssert.assertAll();
 	}
 	
@@ -91,15 +93,13 @@ public class NetworkTests extends BaseTests {
 	}
 	
 	@Test(priority = 2)
-	public void tesDMZ() {
-		networkPage.switchTab("dmz");
-		networkPage.setDMZ("Device-20");
-		networkPage.saveWithoutPopup();
-		
-		networkPage.switchTab("dyndns");
-		networkPage.switchTab("dmz");
-		SoftAssert softAssert = new SoftAssert();
-        softAssert.assertTrue(networkPage.isSetDMZ("Device-20"), "DMZ device not found");
+	public void testDNSConfig() {
+        networkPage.switchTab("dns");
+        networkPage.addDNS("aladns");  
+        networkPage.switchTab("npat");
+        networkPage.switchTab("dns");
+        SoftAssert softAssert = new SoftAssert();
+        softAssert.assertTrue(networkPage.findRule("DNS","aladns"), "DNS name was not set");
         softAssert.assertAll();
 	}
 	
