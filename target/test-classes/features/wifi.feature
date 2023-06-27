@@ -16,11 +16,24 @@
 #""
 ## (Comments)
 #Sample Feature Definition Template
+
+
 Feature: Test wifi functionality
 
+	Background: User is Logged In
+			Given browser is open
+  		And user is on login page
+  		When user enters password
+  		And clicks on login
+  		Then user is navigated to the favorites page
+	
+	
+	
   Scenario: Check that wifi is well configured
-    Given browser is open
-    And user is on login page
-    When user enters password
-    And clicks on login
-    Then user is navigated to the favorites page
+    Given user is on favorites page
+    When user clicks on wifi tuile
+   	And user is navigated to the wifi page
+		When user clicks on the wifi band he wants to configure
+		Then user is navigated to the wifi band page
+ 
+ 	
