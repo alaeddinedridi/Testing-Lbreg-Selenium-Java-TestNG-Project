@@ -17,11 +17,11 @@
 ## (Comments)
 #Sample Feature Definition Template
 #Author: alaeddine.dridi@etudiant-isi.utm.tn
-Feature: Test login functionality
+#Feature: Test login functionality
 
-  Scenario: Check login is successful with valid credentials
-    Given browser is open
-    And user is on login page
-    When user enters password
-    And clicks on login
-    Then user is navigated to the favorites page
+#  Scenario: Check login is successful with valid credentials
+#    Given browser is open
+#    And user is on login page
+#    When user enters password
+#    And clicks on login
+#    Then user is navigated to the favorites page

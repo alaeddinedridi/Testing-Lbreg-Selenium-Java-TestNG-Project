@@ -20,7 +20,7 @@
 
 Feature: Test wifi functionality
 
-	Background: User is Logged In
+	Background: Login the user
 			Given browser is open
   		And user is on login page
   		When user enters password
@@ -29,11 +29,15 @@ Feature: Test wifi functionality
 	
 	
 	
-  Scenario: Check that wifi is well configured
-    Given user is on favorites page
+  Scenario: Configure wifi 2.4Ghz
     When user clicks on wifi tuile
    	And user is navigated to the wifi page
 		When user clicks on the wifi band he wants to configure
 		Then user is navigated to the wifi band page
  
  	
+	Scenario: Configure wifi 5Ghz
+    When user clicks on wifi tuile
+   	And user is navigated to the wifi page
+		When user clicks on the wifi band he wants to configure
+		Then user is navigated to the wifi band page

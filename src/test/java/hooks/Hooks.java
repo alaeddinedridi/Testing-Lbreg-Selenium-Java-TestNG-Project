@@ -4,14 +4,16 @@ import org.openqa.selenium.WebDriver;
 import org.openqa.selenium.chrome.ChromeDriver;
 import org.openqa.selenium.chrome.ChromeOptions;
 
+import io.cucumber.java.AfterAll;
 import io.cucumber.java.Before;
+import io.cucumber.java.BeforeAll;
 import io.github.bonigarcia.wdm.WebDriverManager;
 
 public class Hooks {
 
 	private WebDriver driver;
 	
-	@Before
+	@BeforeAll
 	 public void setUp(){
         WebDriverManager.chromedriver().setup();		
         ChromeOptions options = new ChromeOptions();
@@ -21,6 +23,11 @@ public class Hooks {
 		//	driver.manage().timeouts().implicitlyWait(Duration.ofSeconds(10));
     }
 	
+	@AfterAll
+		public void tearDown(){
+		driver.quit();
+	}
 	
+
 	
 }
