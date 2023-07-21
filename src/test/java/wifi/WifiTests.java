@@ -23,7 +23,7 @@ public class WifiTests extends BaseTests{
         wifiPage=favoritesPage.clickOnWifiTile();
         wifiPage.toFrame();
         // here we set values both or 2
-        wifiBandPage = wifiPage.configWifi2G("2");
+        wifiBandPage = wifiPage.configWifi2G("both");
         wifiBandPage.setWifiSSID("Safran-ALA-2.4G","2G");
         wifiBandPage.setWifiPassword("dridi@1234","2G");
         wifiBandPage.setSeperateBands("0");

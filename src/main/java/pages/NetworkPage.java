@@ -56,6 +56,7 @@ public class NetworkPage extends BasePage{
 	private By dynDNSTable = By.id("dydns_services_list_table");
 	private By dmzDeviceMsg = By.id("currentDevice");
 	private By dhcp_tab = By.id("tab_information_dhcp");
+	private By StaticDHCPIPField = By.id("ip");
 	
 	public NetworkPage(WebDriver driver) {
 		this.driver=driver;
@@ -162,8 +163,14 @@ public class NetworkPage extends BasePage{
 			System.out.println("devices are : "+devices);
 			for (int i=0;i<devices.size()-1;i++) {
 //				static_devices.add(devices.get(i).getText());
-				selectElement(driver,static_devices_list,devices.get(i).getText());
-				clickElement(driver, static_dhcp_btn,"normal");
+				if (availableElement(driver, StaticDHCPIPField, "none").getAttribute("value").contains("192.168.1.")) {
+					System.out.println("add static");
+					selectElement(driver,static_devices_list,devices.get(i).getText());
+					clickElement(driver, static_dhcp_btn,"normal");
+				}else {
+					System.out.println("continue");
+					continue;
+				}
 			}
 			
 			System.out.println(static_devices);
