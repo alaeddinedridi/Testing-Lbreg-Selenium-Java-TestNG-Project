@@ -157,9 +157,9 @@ public class WifiBandPage extends BasePage{
 	public void setChannel(String option,String band) {
 		WebElement selectElement=null;
 		WebDriverWait wait = new WebDriverWait(driver,Duration.ofSeconds(30));
-		if (band.equals("5")) {
+		if (band.equals("5G")) {
 			selectElement = wait.until(ExpectedConditions.presenceOfElementLocated(radio5GChannel));
-		}else if (band.equals("2")) {
+		}else if (band.equals("2G")) {
 			selectElement = wait.until(ExpectedConditions.presenceOfElementLocated(radioChannel));
 		}
 		
@@ -180,9 +180,9 @@ public class WifiBandPage extends BasePage{
 	public void setStandardMode(String option,String band) {
 		WebDriverWait wait = new WebDriverWait(driver,Duration.ofSeconds(30));
 		WebElement selectElement=null;
-		if (band.equals("5")) {
+		if (band.equals("5G")) {
 			selectElement = wait.until(ExpectedConditions.presenceOfElementLocated(standard5GMode));
-		}else if (band.equals("2")) {
+		}else if (band.equals("2G")) {
 			selectElement = wait.until(ExpectedConditions.presenceOfElementLocated(standardMode));
 		}
 		
