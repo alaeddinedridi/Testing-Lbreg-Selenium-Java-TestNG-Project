@@ -14,18 +14,6 @@ public class NetworkTests extends BaseTests {
 
 
 	
-//	@Test
-//	public void testDHCPConfig() {
-//        LocalNetworkPage localNetworkPage= favoritesPage.doubleNextPage();
-//        NetworkPage networkPage= localNetworkPage.clickNetworkTile();
-//        networkPage.toFrame();
-//        networkPage.setBoardIP("192.168.3.1");
-//        networkPage.setFirstIP("192.168.3.10");
-//        networkPage.setLastIP("192.168.3.180");
-//        networkPage.save();
-//        networkPage.addDHCPStatic();
-//	}
-	
 	@Test(priority = 1)
 	public void testNATPATConfig() {
         LocalNetworkPage localNetworkPage= favoritesPage.doubleNextPage();

@@ -3,16 +3,14 @@
 <suite name="Failed suite [Default suite]" guice-stage="DEVELOPMENT">
   <test thread-count="5" name="Default test(failed)">
     <classes>
-      <class name="network.NetworkTests">
+      <class name="network.DHCPTests">
         <methods>
           <include name="goHome"/>
           <include name="takeScreenshot"/>
-          <include name="testNATPATConfig"/>
-          <include name="testNTP"/>
-          <include name="testUpnp"/>
+          <include name="testDHCPConfig"/>
           <include name="setUp"/>
         </methods>
-      </class> <!-- network.NetworkTests -->
+      </class> <!-- network.DHCPTests -->
     </classes>
   </test> <!-- Default test(failed) -->
 </suite> <!-- Failed suite [Default suite] -->

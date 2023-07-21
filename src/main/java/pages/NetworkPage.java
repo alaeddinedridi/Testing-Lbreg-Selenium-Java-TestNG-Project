@@ -3,22 +3,14 @@ package pages;
 import java.time.Duration;
 import java.util.ArrayList;
 import java.util.Arrays;
-import java.util.HashMap;
 import java.util.List;
-import java.util.Map;
-import java.util.Map.Entry;
-import java.util.NoSuchElementException;
 
 import org.openqa.selenium.By;
 import org.openqa.selenium.JavascriptExecutor;
 import org.openqa.selenium.WebDriver;
 import org.openqa.selenium.WebElement;
-import org.openqa.selenium.interactions.Actions;
-import org.openqa.selenium.support.ui.ExpectedCondition;
 import org.openqa.selenium.support.ui.ExpectedConditions;
-import org.openqa.selenium.support.ui.FluentWait;
 import org.openqa.selenium.support.ui.Select;
-import org.openqa.selenium.support.ui.Wait;
 import org.openqa.selenium.support.ui.WebDriverWait;
 
 import base.BasePage;
@@ -63,7 +55,7 @@ public class NetworkPage extends BasePage{
 	private By dnsTable = By.id("dchp_ip_list_table");
 	private By dynDNSTable = By.id("dydns_services_list_table");
 	private By dmzDeviceMsg = By.id("currentDevice");
-	
+	private By dhcp_tab = By.id("tab_information_dhcp");
 	
 	public NetworkPage(WebDriver driver) {
 		this.driver=driver;
@@ -109,18 +101,36 @@ public class NetworkPage extends BasePage{
 		clickElement(driver, submit,"normal");
 	}
 
-	public void setBoardIP(String IP_Addr) {
-		availableElement(driver,board_IP,IP_Addr);
-		System.out.println("setboardip");
+	public void setBoardIPRange(String boardIP,String firstIP, String lastIP) {
+		try {
+			Thread.sleep(4000);
+			availableElement(driver,board_IP,boardIP);
+			availableElement(driver,first_IP,firstIP);
+			availableElement(driver,last_IP,lastIP);
+		}catch(Exception e) {
+			System.out.println(e);
+		}
+		
 	}
 	
-	public void setFirstIP(String IP_Addr) {
-		availableElement(driver,first_IP,IP_Addr);
+	public boolean getBoardIPRange(String boardIP,String firstIP, String lastIP) {
+		try {
+			Thread.sleep(4000);
+			if (availableElement(driver,board_IP,"none").getAttribute("value").equals(boardIP) &&
+			   (availableElement(driver,first_IP,"none").getAttribute("value").equals(firstIP)	&&
+			   (availableElement(driver,last_IP,"none").getAttribute("value").equals(lastIP))))
+			{
+				return true; 
+			}
+			
+		}catch(Exception e) {
+			System.out.println(e);
+		}
+		
+		return false;
+		
 	}
 	
-	public void setLastIP(String IP_Addr) {
-		availableElement(driver,last_IP,IP_Addr);
-	}
 	
 	public void save(String tab) {
 		WebDriverWait wait = new WebDriverWait(driver,Duration.ofSeconds(60));
@@ -178,6 +188,8 @@ public class NetworkPage extends BasePage{
 				clickElement(driver, ntp_tab,"normal");
 			}else if (tab_name == "dmz") {
 				clickElement(driver, dmz_tab,"normal");
+			}else if (tab_name == "dhcp") {
+				clickElement(driver, dhcp_tab, "normal");
 			}
 			
 			

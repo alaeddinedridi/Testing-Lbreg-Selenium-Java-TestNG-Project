@@ -23,8 +23,8 @@ public class WifiTests extends BaseTests{
         wifiPage=favoritesPage.clickOnWifiTile();
         wifiPage.toFrame();
         // here we set values both or 2
-        wifiBandPage = wifiPage.configWifi2G("both");
-        wifiBandPage.setWifiSSID("REG-ALA-2.4G","2G");
+        wifiBandPage = wifiPage.configWifi2G("2");
+        wifiBandPage.setWifiSSID("Safran-ALA-2.4G","2G");
         wifiBandPage.setWifiPassword("dridi@1234","2G");
         wifiBandPage.setSeperateBands("0");
         wifiBandPage.advancedParams();
@@ -37,7 +37,7 @@ public class WifiTests extends BaseTests{
         wifiPage.configWifi2G("2");
         wifiBandPage.advancedParams();
         SoftAssert softAssert = new SoftAssert();
-        softAssert.assertEquals(wifiBandPage.getWifiSSID("2G"), "REG-ALA-2.4G", "WiFi  2.4GHz SSID is not the same as configured");
+        softAssert.assertEquals(wifiBandPage.getWifiSSID("2G"), "Safran-ALA-2.4G", "WiFi  2.4GHz SSID is not the same as configured");
         softAssert.assertEquals(wifiBandPage.getWifiPassword("2G"), "dridi@1234", "WiFi  2.4GHz password is not the same as configured");
         softAssert.assertEquals(wifiBandPage.getSecurityType("2G"), "wpa2p", "WiFi  2.4GHz Security type is not the same as configured");
         softAssert.assertEquals(wifiBandPage.getWifiChannel("2G"), "6", "WiFi 2.4GHz channel is not the same as configured");
@@ -50,7 +50,7 @@ public class WifiTests extends BaseTests{
     public void testWifi5G(){
 		wifiBandPage.goBack();
 		wifiBandPage = wifiPage.configWifi5G();
-        wifiBandPage.setWifiSSID("REG-ALA-5G","5G");
+        wifiBandPage.setWifiSSID("Safran-ALA-5G","5G");
         wifiBandPage.setWifiPassword("dridi@12345","5G");
         wifiBandPage.setSeperateBands("0");
         wifiBandPage.advancedParams();
@@ -62,7 +62,7 @@ public class WifiTests extends BaseTests{
         wifiPage.configWifi5G();
         wifiBandPage.advancedParams();
         SoftAssert softAssert = new SoftAssert();
-        softAssert.assertEquals(wifiBandPage.getWifiSSID("5G"), "REG-ALA-5G", "WiFi  5GHz SSID is not the same as configured");
+        softAssert.assertEquals(wifiBandPage.getWifiSSID("5G"), "Safran-ALA-5G", "WiFi  5GHz SSID is not the same as configured");
         softAssert.assertEquals(wifiBandPage.getWifiPassword("5G"), "dridi@12345", "WiFi  5GHz password is not the same as configured");
         softAssert.assertEquals(wifiBandPage.getSecurityType("5G"), "wpa2p", "WiFi  5GHz Security type is not the same as configured");
         softAssert.assertEquals(wifiBandPage.getWifiChannel("5G"), "36", "WiFi 5GHz channel is not the same as configured");
@@ -76,13 +76,13 @@ public class WifiTests extends BaseTests{
 		wifiBandPage.goBack();
 		wifiBandPage = wifiPage.configWifiGuest();
 		wifiBandPage.enableGuestWifi();
-		wifiBandPage.setWifiSSID("REG-ALA-Guest","guest");
+		wifiBandPage.setWifiSSID("Safran-ALA-Guest","guest");
 		wifiBandPage.setSecurityType("wpa2p","guest");
 		wifiBandPage.setWifiPassword("dridi@guest", "guest");
 		wifiBandPage.setGuestWifiDuration("0");
 		wifiBandPage.saveWithPopup();
 		SoftAssert softAssert = new SoftAssert();
-		softAssert.assertEquals(wifiBandPage.getWifiSSID("guest"), "REG-ALA-Guest", "WiFi  5GHz SSID is not the same as configured");
+		softAssert.assertEquals(wifiBandPage.getWifiSSID("guest"), "Safran-ALA-Guest", "WiFi  5GHz SSID is not the same as configured");
 		softAssert.assertEquals(wifiBandPage.getWifiPassword("guest"), "dridi@guest", "WiFi  guest password is not the same as configured");
 		softAssert.assertEquals(wifiBandPage.getSecurityType("guest"), "wpa2p", "WiFi  guest Security type is not the same as configured");
 		softAssert.assertEquals(wifiBandPage.getWifiGuestDuration(), "0", "WiFi guest duration is not the same as configured");
