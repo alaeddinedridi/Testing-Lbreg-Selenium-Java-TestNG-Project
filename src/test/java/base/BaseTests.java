@@ -34,6 +34,8 @@ public class BaseTests {
     protected VPNPage vpnPage;
     protected RemoteAccessPage remoteAccessPage;
     
+    
+    // Wifi 2.4G test variables
     protected final String WIFI_BAND_24G="2G";
     protected final String WIFI_24G_SSID="Safran-ALA-2.4G";
     protected final String WIFI_24G_PASSWORD="dridi@1234";
@@ -43,6 +45,8 @@ public class BaseTests {
     protected final String WIFI_24G_SEPERATE_BANDS="0";
     protected final String WIFI_24G_WPS="pushbutton";
     
+    
+    // Wifi 5G test variables
     protected final String WIFI_BAND_5G="5G";
     protected final String WIFI_5G_SSID="Safran-ALA-5G";
     protected final String WIFI_5G_PASSWORD="dridi@12345";
@@ -52,12 +56,16 @@ public class BaseTests {
     protected final String WIFI_5G_SEPERATE_BANDS="0";
     protected final String WIFI_5G_WPS="pushbutton";
     
+    
+    // Wifi guest test variables
     protected final String WIFI_GUEST="guest";
     protected final String WIFI_GUEST_SSID="Safran-ALA-Guest";
     protected final String WIFI_GUEST_PASSWORD="dridi@guest";
     protected final String WIFI_GUEST_CHANNEL="36";
     protected final String WIFI_GUEST_SECURITY_TYPE="wpa2p";
     protected final String WIFI_GUEST_DURATION="0";
+    
+    
     
     
     @BeforeTest
