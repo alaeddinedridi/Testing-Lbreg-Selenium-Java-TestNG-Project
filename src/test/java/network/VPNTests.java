@@ -13,9 +13,9 @@ public class VPNTests extends BaseTests {
 		LocalNetworkPage localNetworkPage= favoritesPage.doubleNextPage();
 		vpnPage= localNetworkPage.clickVPNTile();
 		vpnPage.addUser();
-		vpnPage.enterUsername("ALAVPN");
-		vpnPage.enterPassword("Test@1234");
-		vpnPage.enterConfirmPassword("Test@1234");
+		vpnPage.enterUsername(VPN_USERNAME);
+		vpnPage.enterPassword(VPN_PASSWORD);
+		vpnPage.enterConfirmPassword(VPN_PASSWORD);
 		vpnPage.createNomade();
 		vpnPage.EnableNomadeStatus();
 		vpnPage.switchTab("site");
@@ -23,7 +23,7 @@ public class VPNTests extends BaseTests {
 		
 		
 		SoftAssert softAssert = new SoftAssert();
-        softAssert.assertTrue(vpnPage.findUser("ALAVPN"), "Nomade VPN user not found");
+        softAssert.assertTrue(vpnPage.findUser(VPN_USERNAME), "Nomade VPN user not found");
         softAssert.assertAll();
 	}
 	
@@ -32,18 +32,18 @@ public class VPNTests extends BaseTests {
 		
 		vpnPage.switchTab("site");
 		vpnPage.addUser();
-		vpnPage.enterSiteName("ALAVPN");
-		vpnPage.enterRemoteAddress("172.16.33.151");
-		vpnPage.enterRemoteNetworkIP("192.168.3.0/24");
+		vpnPage.enterSiteName(VPN_SITE_NAME);
+		vpnPage.enterRemoteAddress(VPN_REMOTE_SITE_PUBLIC_ADDR);
+		vpnPage.enterRemoteNetworkIP(VPN_REMOTE_SITE_NETWORK_ADDR);
 		vpnPage.generateSharedKey();
-		vpnPage.selectRemoteEquipment("s2s-dfault");
+		vpnPage.selectRemoteEquipment(VPN_SITE_REMOTE_EQUIPMENT);
 		vpnPage.addSite();
 		
 		vpnPage.switchTab("nomade");
 		vpnPage.switchTab("site");
 		
 		SoftAssert softAssert = new SoftAssert();
-		softAssert.assertTrue(vpnPage.findUser("ALAVPN"), "VPN user not found");
+		softAssert.assertTrue(vpnPage.findUser(VPN_SITE_NAME), "VPN user not found");
 		softAssert.assertAll();
       
 	}

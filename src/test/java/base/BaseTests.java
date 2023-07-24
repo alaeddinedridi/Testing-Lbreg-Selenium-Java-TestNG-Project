@@ -35,6 +35,10 @@ public class BaseTests {
     protected RemoteAccessPage remoteAccessPage;
     
     
+    /* 
+     * ************************************   WIFI   ************************************
+     * */
+    
     // Wifi 2.4G test variables
     protected final String WIFI_BAND_24G="2G";
     protected final String WIFI_24G_SSID="Safran-ALA-2.4G";
@@ -65,6 +69,23 @@ public class BaseTests {
     protected final String WIFI_GUEST_SECURITY_TYPE="wpa2p";
     protected final String WIFI_GUEST_DURATION="0";
     
+    
+    /* 
+     * ************************************   VPN   ************************************
+     * */
+    
+    
+    
+    // Nomade VPN
+    protected final String VPN_USERNAME="ALAVPN";
+    protected final String VPN_PASSWORD="Test@1234";
+    
+    // Site to site VPN
+    
+    protected final String VPN_SITE_NAME="ALAVPN";
+    protected final String VPN_REMOTE_SITE_PUBLIC_ADDR="172.16.33.151";
+    protected final String VPN_REMOTE_SITE_NETWORK_ADDR="192.168.3.0/24";
+    protected final String VPN_SITE_REMOTE_EQUIPMENT="s2s-dfault";
     
     
     
