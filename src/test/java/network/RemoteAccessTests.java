@@ -14,17 +14,17 @@ public class RemoteAccessTests extends BaseTests{
         remoteAccessPage= localNetworkPage.clickRemoteAccessTile();
         remoteAccessPage.toFrame();
         remoteAccessPage.EnableRemoteAccess();
-        remoteAccessPage.enterUser("ALA");
-        remoteAccessPage.enterPassword("Test@1234");
-        remoteAccessPage.enterPort("10544");
+        remoteAccessPage.enterUser(RA_USER);
+        remoteAccessPage.enterPassword(RA_PASSWORD);
+        remoteAccessPage.enterPort(RA_PORT);
         remoteAccessPage.create();
         
         
         SoftAssert softAssert = new SoftAssert();
         softAssert.assertTrue(remoteAccessPage.isRemoteAccessEnabled(), "Remote access is disabled"); 
-        softAssert.assertEquals(remoteAccessPage.getUsername(), "ALA", "Remote access username is different");
-        softAssert.assertEquals(remoteAccessPage.getPassword(), "Test@1234", "Remote access password is different");
-        softAssert.assertEquals(remoteAccessPage.getPort(), "10544", "Remote access port is different");
+        softAssert.assertEquals(remoteAccessPage.getUsername(), RA_USER, "Remote access username is different");
+        softAssert.assertEquals(remoteAccessPage.getPassword(), RA_PASSWORD, "Remote access password is different");
+        softAssert.assertEquals(remoteAccessPage.getPort(), RA_PORT, "Remote access port is different");
         softAssert.assertAll();
         
 	}

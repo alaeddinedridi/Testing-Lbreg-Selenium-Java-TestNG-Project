@@ -24,7 +24,7 @@ import pages.NetworkPage;
 import pages.RemoteAccessPage;
 import pages.VPNPage;
 
-public class BaseTests {
+public class BaseTests extends TestConfig{
 
     private WebDriver driver;
     protected LoginPage loginPage;
@@ -34,58 +34,6 @@ public class BaseTests {
     protected VPNPage vpnPage;
     protected RemoteAccessPage remoteAccessPage;
     
-    
-    /* 
-     * ************************************   WIFI   ************************************
-     * */
-    
-    // Wifi 2.4G test variables
-    protected final String WIFI_BAND_24G="2G";
-    protected final String WIFI_24G_SSID="Safran-ALA-2.4G";
-    protected final String WIFI_24G_PASSWORD="dridi@1234";
-    protected final String WIFI_24G_CHANNEL="6";
-    protected final String WIFI_24G_SECURITY_TYPE="wpa2p";
-    protected final String WIFI_24G_STANDARD_MODE="bgn";
-    protected final String WIFI_24G_SEPERATE_BANDS="0";
-    protected final String WIFI_24G_WPS="pushbutton";
-    
-    
-    // Wifi 5G test variables
-    protected final String WIFI_BAND_5G="5G";
-    protected final String WIFI_5G_SSID="Safran-ALA-5G";
-    protected final String WIFI_5G_PASSWORD="dridi@12345";
-    protected final String WIFI_5G_CHANNEL="36";
-    protected final String WIFI_5G_SECURITY_TYPE="wpa2p";
-    protected final String WIFI_5G_STANDARD_MODE="ac";
-    protected final String WIFI_5G_SEPERATE_BANDS="0";
-    protected final String WIFI_5G_WPS="pushbutton";
-    
-    
-    // Wifi guest test variables
-    protected final String WIFI_GUEST="guest";
-    protected final String WIFI_GUEST_SSID="Safran-ALA-Guest";
-    protected final String WIFI_GUEST_PASSWORD="dridi@guest";
-    protected final String WIFI_GUEST_CHANNEL="36";
-    protected final String WIFI_GUEST_SECURITY_TYPE="wpa2p";
-    protected final String WIFI_GUEST_DURATION="0";
-    
-    
-    /* 
-     * ************************************   VPN   ************************************
-     * */
-    
-    
-    
-    // Nomade VPN
-    protected final String VPN_USERNAME="ALAVPN";
-    protected final String VPN_PASSWORD="Test@1234";
-    
-    // Site to site VPN
-    
-    protected final String VPN_SITE_NAME="ALAVPN";
-    protected final String VPN_REMOTE_SITE_PUBLIC_ADDR="172.16.33.151";
-    protected final String VPN_REMOTE_SITE_NETWORK_ADDR="192.168.3.0/24";
-    protected final String VPN_SITE_REMOTE_EQUIPMENT="s2s-dfault";
     
     
     

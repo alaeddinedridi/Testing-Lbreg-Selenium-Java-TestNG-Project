@@ -17,7 +17,7 @@ public class FirewallTests extends BaseTests {
 		LocalNetworkPage localNetworkPage= favoritesPage.doubleNextPage();
 		firewallPage= localNetworkPage.clickFirewallTile();
 		firewallPage.toFrame();
-		firewallPage.chooseSecurityLevel("custom");
+		firewallPage.chooseSecurityLevel(FW_SECURITY_LEVEL);
 		firewallPage.saveSecLevel();
 		firewallPage.goBack();
 		localNetworkPage.clickFirewallTile();
@@ -35,8 +35,8 @@ public class FirewallTests extends BaseTests {
 		
 		firewallPage.accessRulesPage();
 		
-		firewallPage.addIPv4Rule("test1","TCP","192.168.1.15","255.255.255.0","1-65500","172.16.33.10","255.255.255.0","6709","Accept");
-		firewallPage.addIPv4Rule("test2","TCP","172.16.33.10","255.255.255.0","1-65500","192.168.1.15","255.255.255.0","6710","Drop");
+		firewallPage.addIPv4Rule(FW_RULE_NAME,FW_PROTOCOL,FW_SRC_ADDR,FW_SRC_MASK,FW_SRC_PORT,FW_REMOTE_ADDR,FW_REMOTE_MASK,FW_REMOTE_PORT,FW_ACTION);
+		firewallPage.addIPv4Rule(FW_RULE_NAME_2,FW_PROTOCOL_2,FW_SRC_ADDR_2,FW_SRC_MASK_2,FW_SRC_PORT_2,FW_REMOTE_ADDR_2,FW_REMOTE_MASK_2,FW_REMOTE_PORT_2,FW_ACTION_2);
 		
 		firewallPage.goBack();
 		//firewallPage.accessRulesPage();
