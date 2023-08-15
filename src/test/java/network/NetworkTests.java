@@ -33,29 +33,29 @@ public class NetworkTests extends BaseTests {
 //        networkPage= localNetworkPage.clickNetworkTile();
 //        networkPage.toFrame();
 //        networkPage.switchTab("npat");
-//        networkPage.createRule("^new^", "test1", "6701", "6701","tcp","192.168.1.100");
-//        networkPage.createRule("^new^", "test2", "6702", "6702","udp","192.168.1.100");
-//        networkPage.createRule("^new^", "test3", "6703", "6703","tcp,udp","192.168.1.100");
+//        networkPage.createRule("^new^", NPAT_RULE_NAME, NPAT_RULE_SOURCE_PORT, NPAT_RULE_DESTINATION_PORT,NPAT_RULE_PROTOCOL,NPAT_RULE_DEVICE);
+//        networkPage.createRule("^new^", NPAT_RULE_NAME_2, NPAT_RULE_SOURCE_PORT_2, NPAT_RULE_DESTINATION_PORT_2,NPAT_RULE_PROTOCOL_2,NPAT_RULE_DEVICE);
+//        networkPage.createRule("^new^", NPAT_RULE_NAME_3, NPAT_RULE_SOURCE_PORT_3, NPAT_RULE_DESTINATION_PORT_3,NPAT_RULE_PROTOCOL_3,NPAT_RULE_DEVICE);
 //        networkPage.switchTab("dns");
 //        networkPage.switchTab("npat");
 //        
 //        SoftAssert softAssert = new SoftAssert();
-//        softAssert.assertTrue(networkPage.findRule("NPAT","test1"), "NAT/PAT rule 1 not found");
-//        softAssert.assertTrue(networkPage.findRule("NPAT","test2"), "NAT/PAT rule 2 not found");
-//        softAssert.assertTrue(networkPage.findRule("NPAT","test3"), "NAT/PAT rule 3 not found");
+//        softAssert.assertTrue(networkPage.findRule("NPAT",NPAT_RULE_NAME), "NAT/PAT rule 1 not found");
+//        softAssert.assertTrue(networkPage.findRule("NPAT",NPAT_RULE_NAME_2), "NAT/PAT rule 2 not found");
+//        softAssert.assertTrue(networkPage.findRule("NPAT",NPAT_RULE_NAME_3), "NAT/PAT rule 3 not found");
 //        softAssert.assertAll();
 //	}
 //	
 //	@Test(priority = 6)
 //	public void testDMZ() {
 //		networkPage.switchTab("dmz");
-//		networkPage.setDMZ("Device-20");
+//		networkPage.setDMZ(DMZ_DEVICE);
 //		networkPage.saveWithoutPopup();
 //		
 //		networkPage.switchTab("dyndns");
 //		networkPage.switchTab("dmz");
 //		SoftAssert softAssert = new SoftAssert();
-//        softAssert.assertTrue(networkPage.isSetDMZ("Device-20"), "DMZ device not found");
+//        softAssert.assertTrue(networkPage.isSetDMZ(DMZ_DEVICE), "DMZ device not found");
 //        softAssert.assertAll();
 //	}
 //	
@@ -63,11 +63,11 @@ public class NetworkTests extends BaseTests {
 //	@Test(priority = 5)
 //	public void testDynDNSConfig() {
 //        networkPage.switchTab("dyndns");
-//        networkPage.createDyndns("test.dyndns.org","test","test");
+//        networkPage.createDyndns(DYN_DOMAIN,DYN_USERNAME,DYN_PASSWORD);
 //        networkPage.switchTab("dns");
 //        networkPage.switchTab("dyndns");
 //        SoftAssert softAssert = new SoftAssert();
-//        softAssert.assertTrue(networkPage.findRule("dynDNS","test.dyndns.org"), "DynDNS not found");
+//        softAssert.assertTrue(networkPage.findRule("dynDNS",DYN_DOMAIN), "DynDNS not found");
 //        softAssert.assertAll();
 //	}
 //	
@@ -82,13 +82,13 @@ public class NetworkTests extends BaseTests {
 //	@Test(priority = 3)
 //	public void testNTP() {
 //		networkPage.switchTab("ntp");
-//		networkPage.setTime("31");
+//		networkPage.setTime(NTP_COUNTRY);
 //		networkPage.saveWithoutPopup();
 //		
 //		networkPage.switchTab("upnp");
 //		
 //		SoftAssert softAssert = new SoftAssert();
-//        softAssert.assertEquals(networkPage.getTime(),"31", "Selected time is different");
+//        softAssert.assertEquals(networkPage.getTime(),NTP_COUNTRY, "Selected time is different");
 //        softAssert.assertAll();
 //		
 //	}

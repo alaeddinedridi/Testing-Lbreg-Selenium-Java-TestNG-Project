@@ -13,12 +13,12 @@ public class DHCPTests extends BaseTests{
         LocalNetworkPage localNetworkPage= favoritesPage.doubleNextPage();
         NetworkPage networkPage= localNetworkPage.clickNetworkTile();
         networkPage.toFrame();
-        networkPage.setBoardIPRange("192.168.1.1","192.168.1.45", "192.168.1.190");
+        networkPage.setBoardIPRange(DHCP_BOARD_IP,DHCP_START_IP, DHCP_END_IP);
         networkPage.save("dhcp");
         networkPage.switchTab("dyndns");
         networkPage.switchTab("dhcp");
         SoftAssert softAssert = new SoftAssert();
-        softAssert.assertTrue(networkPage.getBoardIPRange("192.168.1.1","192.168.1.45", "192.168.1.190"), "Board IP range is different, check it!");
+        softAssert.assertTrue(networkPage.getBoardIPRange(DHCP_BOARD_IP,DHCP_START_IP, DHCP_END_IP), "Board IP range is different, check it!");
         softAssert.assertAll();
 	}
 }
