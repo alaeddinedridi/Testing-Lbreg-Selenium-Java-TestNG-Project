@@ -57,6 +57,12 @@ public class NetworkPage extends BasePage{
 	private By dmzDeviceMsg = By.id("currentDevice");
 	private By dhcp_tab = By.id("tab_information_dhcp");
 	private By StaticDHCPIPField = By.id("ip");
+	private By StaticDHCPTable = By.id("dchp_ip_list_static_table");
+	private By DHCPstaticMAC = By.id("mac"); 
+	
+	
+	List<String> static_devices_MAC;
+	
 	
 	public NetworkPage(WebDriver driver) {
 		this.driver=driver;
@@ -157,6 +163,7 @@ public class NetworkPage extends BasePage{
 		try {
 			Thread.sleep(5000);
 			List<String> static_devices= new ArrayList<String>();
+			static_devices_MAC= new ArrayList<String>();
 			WebDriverWait wait = new WebDriverWait(driver,Duration.ofSeconds(60));
 			
 			List<WebElement> devices = new Select(wait.until(ExpectedConditions.presenceOfElementLocated(static_devices_list))).getOptions();
@@ -166,6 +173,8 @@ public class NetworkPage extends BasePage{
 				if (availableElement(driver, StaticDHCPIPField, "none").getAttribute("value").contains("192.168.1.")) {
 					System.out.println("add static");
 					selectElement(driver,static_devices_list,devices.get(i).getText());
+					static_devices_MAC.add(availableElement(driver, DHCPstaticMAC, "none").getAttribute("value"));
+					System.out.println("this is the mac list :"+static_devices_MAC);
 					clickElement(driver, static_dhcp_btn,"normal");
 				}else {
 					System.out.println("continue");
@@ -366,6 +375,19 @@ public class NetworkPage extends BasePage{
 			elm= availableElement(driver, dynDNSTable, "none").findElement(By.xpath("//tr//td[2]"));
 			if (elm.getText().equals(rule)) {
 				return true;
+			}
+		}else if (service == "dhcp_static") {
+			List<WebElement> elms= availableElement(driver, StaticDHCPTable, "none").findElements(By.xpath("//tr//td[3]"));
+			System.out.println("macs size:"+static_devices_MAC.size());
+			System.out.println("macs:"+static_devices_MAC);
+			System.out.println("ELMS size: "+elms.size());
+			System.out.println("ELMS: "+elms.get(0).getText());
+			for (int i=0;i<elms.size();i++) {
+				if (elms.get(i).getText().equals(static_devices_MAC.get(i))) {
+					System.out.println("CORRECT MAC : "+elms.get(i).getText());
+					return true;
+				}
+				return false;
 			}
 		}
 		
