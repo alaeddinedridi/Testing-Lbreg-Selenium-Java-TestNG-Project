@@ -167,14 +167,14 @@ public class NetworkPage extends BasePage{
 			WebDriverWait wait = new WebDriverWait(driver,Duration.ofSeconds(60));
 			
 			List<WebElement> devices = new Select(wait.until(ExpectedConditions.presenceOfElementLocated(static_devices_list))).getOptions();
-			System.out.println("devices are : "+devices);
+//			System.out.println("devices are : "+devices);
 			for (int i=0;i<devices.size()-1;i++) {
 //				static_devices.add(devices.get(i).getText());
 				if (availableElement(driver, StaticDHCPIPField, "none").getAttribute("value").contains("192.168.1.")) {
 					System.out.println("add static");
 					selectElement(driver,static_devices_list,devices.get(i).getText());
 					static_devices_MAC.add(availableElement(driver, DHCPstaticMAC, "none").getAttribute("value"));
-					System.out.println("this is the mac list :"+static_devices_MAC);
+//					System.out.println("this is the mac list :"+static_devices_MAC);
 					clickElement(driver, static_dhcp_btn,"normal");
 				}else {
 					System.out.println("continue");
@@ -378,15 +378,27 @@ public class NetworkPage extends BasePage{
 			}
 		}else if (service == "dhcp_static") {
 			List<WebElement> elms= availableElement(driver, StaticDHCPTable, "none").findElements(By.xpath("//tr//td[3]"));
+			int validated=0;
 			System.out.println("macs size:"+static_devices_MAC.size());
 			System.out.println("macs:"+static_devices_MAC);
 			System.out.println("ELMS size: "+elms.size());
 			System.out.println("ELMS: "+elms.get(0).getText());
 			for (int i=0;i<elms.size();i++) {
+				System.out.println("MAC From REAL : "+elms.get(elms.size()-1).getText());
+				System.out.println("MAC from Saved : "+static_devices_MAC.get(i));
 				if (elms.get(i).getText().equals(static_devices_MAC.get(i))) {
 					System.out.println("CORRECT MAC : "+elms.get(i).getText());
-					return true;
+					validated+=1;
+					
+				}else {
+					return false;
 				}
+				
+			}
+			
+			if (validated==static_devices_MAC.size()) {
+				return true;
+			}else {
 				return false;
 			}
 		}
