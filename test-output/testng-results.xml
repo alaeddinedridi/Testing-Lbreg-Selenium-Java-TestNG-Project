@@ -2,24 +2,24 @@
 <testng-results ignored="0" total="1" passed="1" failed="0" skipped="0">
   <reporter-output>
   </reporter-output>
-  <suite started-at="2023-08-17T13:34:02 WAT" name="Default suite" finished-at="2023-08-17T13:34:28 WAT" duration-ms="25505">
+  <suite started-at="2023-08-17T13:50:19 WAT" name="Default suite" finished-at="2023-08-17T13:50:56 WAT" duration-ms="37045">
     <groups>
     </groups>
-    <test started-at="2023-08-17T13:34:02 WAT" name="Default test" finished-at="2023-08-17T13:34:28 WAT" duration-ms="25505">
+    <test started-at="2023-08-17T13:50:19 WAT" name="Default test" finished-at="2023-08-17T13:50:56 WAT" duration-ms="37045">
       <class name="network.NetworkTests">
-        <test-method is-config="true" signature="setUp()[pri:0, instance:network.NetworkTests@1a942c18]" started-at="2023-08-17T13:34:02 WAT" name="setUp" finished-at="2023-08-17T13:34:06 WAT" duration-ms="4208" status="PASS">
+        <test-method is-config="true" signature="setUp()[pri:0, instance:network.NetworkTests@1a942c18]" started-at="2023-08-17T13:50:19 WAT" name="setUp" finished-at="2023-08-17T13:50:23 WAT" duration-ms="3816" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- setUp -->
-        <test-method is-config="true" signature="goHome()[pri:0, instance:network.NetworkTests@1a942c18]" started-at="2023-08-17T13:34:06 WAT" name="goHome" finished-at="2023-08-17T13:34:13 WAT" duration-ms="6624" status="PASS">
+        <test-method is-config="true" signature="goHome()[pri:0, instance:network.NetworkTests@1a942c18]" started-at="2023-08-17T13:50:23 WAT" name="goHome" finished-at="2023-08-17T13:50:29 WAT" duration-ms="6380" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- goHome -->
-        <test-method signature="testStaticDHCP()[pri:1, instance:network.NetworkTests@1a942c18]" started-at="2023-08-17T13:34:13 WAT" name="testStaticDHCP" finished-at="2023-08-17T13:34:25 WAT" duration-ms="11520" status="PASS">
+        <test-method signature="testStaticDHCP()[pri:1, instance:network.NetworkTests@1a942c18]" started-at="2023-08-17T13:50:29 WAT" name="testStaticDHCP" finished-at="2023-08-17T13:50:53 WAT" duration-ms="23663" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- testStaticDHCP -->
-        <test-method is-config="true" signature="takeScreenshot(org.testng.ITestResult)[pri:0, instance:network.NetworkTests@1a942c18]" started-at="2023-08-17T13:34:25 WAT" name="takeScreenshot" finished-at="2023-08-17T13:34:28 WAT" duration-ms="3108" status="PASS">
+        <test-method is-config="true" signature="takeScreenshot(org.testng.ITestResult)[pri:0, instance:network.NetworkTests@1a942c18]" started-at="2023-08-17T13:50:53 WAT" name="takeScreenshot" finished-at="2023-08-17T13:50:56 WAT" duration-ms="3134" status="PASS">
           <params>
             <param index="0">
               <value>

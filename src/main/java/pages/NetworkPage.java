@@ -200,11 +200,12 @@ public class NetworkPage extends BasePage{
 				System.out.println("current four: "+CurrentDeviceIPFour);
 				if ((CurrentDeviceIPThird == firstIPThird) && 
 					 ((CurrentDeviceIPFour >= firstIPFour) && (CurrentDeviceIPFour <= lastIPFour))) {
-					System.out.println("add static");
+					System.out.println("added static");
 					selectElement(driver,static_devices_list,devices.get(i).getText());
-					static_devices_MAC.add(availableElement(driver, DHCPstaticMAC, "none").getAttribute("value"));
-//					System.out.println("this is the mac list :"+static_devices_MAC);
 					clickElement(driver, static_dhcp_btn,"normal");
+					static_devices_MAC.add(availableElement(driver, DHCPstaticMAC, "none").getAttribute("value"));
+					System.out.println("this is the mac list :"+static_devices_MAC);
+					System.out.println("this is the length of static_devices_MAC: "+static_devices_MAC.size());
 				}else {
 					System.out.println("continue");
 					continue;

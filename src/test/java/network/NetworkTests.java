@@ -19,12 +19,12 @@ public class NetworkTests extends BaseTests {
         networkPage.toFrame();
         networkPage.addDHCPStatic();
         
-//        networkPage.switchTab("dns");
-//        networkPage.switchTab("dhcp");
-//        
-//        SoftAssert softAssert = new SoftAssert();
-//        softAssert.assertTrue(networkPage.findRule("dhcp_static","none"), "Static device not found");
-//        softAssert.assertAll();
+        networkPage.switchTab("dns");
+        networkPage.switchTab("dhcp");
+        
+        SoftAssert softAssert = new SoftAssert();
+        softAssert.assertTrue(networkPage.findRule("dhcp_static","none"), "Static device not found");
+        softAssert.assertAll();
 	}
 	
 //	@Test(priority = 1)
