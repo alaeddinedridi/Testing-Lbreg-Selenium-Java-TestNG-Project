@@ -168,9 +168,38 @@ public class NetworkPage extends BasePage{
 			
 			List<WebElement> devices = new Select(wait.until(ExpectedConditions.presenceOfElementLocated(static_devices_list))).getOptions();
 //			System.out.println("devices are : "+devices);
+			
+			
+			String firstIP=availableElement(driver,first_IP,"none").getAttribute("value");
+			String[] firstIPtoArr= null;
+			firstIPtoArr=firstIP.toString().split("\\.");
+			int firstIPThird = Integer.parseInt(firstIPtoArr[2]);
+			int firstIPFour = Integer.parseInt(firstIPtoArr[3]);
+			
+			String lastIP=availableElement(driver,last_IP,"none").getAttribute("value");
+			String[] lastIPtoArr= lastIP.toString().split("\\.");
+			int lastIPThird = Integer.parseInt(lastIPtoArr[2]);
+			int lastIPFour = Integer.parseInt(lastIPtoArr[3]);
+			
+			System.out.println("first third: "+firstIPThird);
+			System.out.println("last third: "+lastIPThird);
+			
+			System.out.println("first four: "+firstIPFour);
+			System.out.println("last four: "+lastIPFour);
+			
+			
 			for (int i=0;i<devices.size()-1;i++) {
 //				static_devices.add(devices.get(i).getText());
-				if (availableElement(driver, StaticDHCPIPField, "none").getAttribute("value").contains("192.168.1.")) {
+				
+				String CurrentDeviceIP = availableElement(driver, StaticDHCPIPField, "none").getAttribute("value");
+				String[] CurrentDeviceIPtoArr= CurrentDeviceIP.split("\\.");
+				int CurrentDeviceIPThird = Integer.parseInt(CurrentDeviceIPtoArr[2]);
+				int CurrentDeviceIPFour = Integer.parseInt(CurrentDeviceIPtoArr[3]);
+				
+				System.out.println("current third: "+CurrentDeviceIPThird);
+				System.out.println("current four: "+CurrentDeviceIPFour);
+				if ((CurrentDeviceIPThird == firstIPThird) && 
+					 ((CurrentDeviceIPFour >= firstIPFour) && (CurrentDeviceIPFour <= lastIPFour))) {
 					System.out.println("add static");
 					selectElement(driver,static_devices_list,devices.get(i).getText());
 					static_devices_MAC.add(availableElement(driver, DHCPstaticMAC, "none").getAttribute("value"));
