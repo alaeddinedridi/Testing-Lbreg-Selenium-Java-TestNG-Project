@@ -61,8 +61,8 @@ public class NetworkPage extends BasePage{
 	private By DHCPstaticMAC = By.id("mac"); 
 	
 	
-	List<String> static_devices_MAC;
-	
+	private List<String> static_devices_MAC;
+	private List<String> NPAT_rules_names;
 	
 	public NetworkPage(WebDriver driver) {
 		this.driver=driver;
@@ -350,6 +350,7 @@ public class NetworkPage extends BasePage{
 		
 	}
 	
+	
 	public void createRule(String name_option,String name, String int_port, String ext_port, String Protocol_option,String devices_option) {
 		try {
 			Thread.sleep(4000);
@@ -360,6 +361,8 @@ public class NetworkPage extends BasePage{
 			selectElement(driver,npat_protocol,Protocol_option);
 			selectElement(driver,devices,devices_option);
 			clickElement(driver,npat_create_btn,"normal");
+			NPAT_rules_names= new ArrayList<String>();
+			NPAT_rules_names.add(name);
 		} catch (InterruptedException e) {
 			
 			e.printStackTrace();
@@ -392,10 +395,16 @@ public class NetworkPage extends BasePage{
 		}
 		
 		if (service == "NPAT") {
-			elm= availableElement(driver, npatTable, "none").findElement(By.xpath("//tr//td[2]"));
-			if (elm.getText().equals(rule)) {
-				return true;
+			List<WebElement> elms= availableElement(driver, npatTable, "none").findElements(By.xpath("//tr//td[2]"));
+			System.out.println("number of npat rules found : "+elms.size());
+			for (int i =0;i<elms.size();i++) {
+				if (elms.get(i).getText().equals(NPAT_rules_names.get(i))) {
+					return true;
+				}else {
+					return false;
+				}
 			}
+			
 		}else if (service =="DNS") {
 			elm= availableElement(driver, dnsTable, "none").findElement(By.xpath("//tr//td[2]//input"));
 			if (elm.getAttribute("value").equals(rule)) {

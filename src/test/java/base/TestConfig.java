@@ -125,7 +125,7 @@ public class TestConfig {
     protected final String NPAT_RULE_DESTINATION_PORT_3="6703";
     protected final String NPAT_RULE_PROTOCOL_3="tcp,udp";
   
-    protected final String NPAT_RULE_DEVICE="192.168.1.100";
+    protected final String NPAT_RULE_DEVICE="192.168.1.10";
 
     
     //DMZ

@@ -12,39 +12,40 @@ import pages.NetworkPage;
 
 public class NetworkTests extends BaseTests {
 
-	@Test(priority = 1)
-	public void testStaticDHCP() {
-		LocalNetworkPage localNetworkPage= favoritesPage.doubleNextPage();
-        networkPage= localNetworkPage.clickNetworkTile();
-        networkPage.toFrame();
-        networkPage.addDHCPStatic();
-        
-        networkPage.switchTab("dns");
-        networkPage.switchTab("dhcp");
-        
-        SoftAssert softAssert = new SoftAssert();
-        softAssert.assertTrue(networkPage.findRule("dhcp_static","none"), "Static device not found");
-        softAssert.assertAll();
-	}
-	
+	//works
 //	@Test(priority = 1)
-//	public void testNATPATConfig() {
-//        LocalNetworkPage localNetworkPage= favoritesPage.doubleNextPage();
+//	public void testStaticDHCP() {
+//		LocalNetworkPage localNetworkPage= favoritesPage.doubleNextPage();
 //        networkPage= localNetworkPage.clickNetworkTile();
 //        networkPage.toFrame();
-//        networkPage.switchTab("npat");
-//        networkPage.createRule("^new^", NPAT_RULE_NAME, NPAT_RULE_SOURCE_PORT, NPAT_RULE_DESTINATION_PORT,NPAT_RULE_PROTOCOL,NPAT_RULE_DEVICE);
-//        networkPage.createRule("^new^", NPAT_RULE_NAME_2, NPAT_RULE_SOURCE_PORT_2, NPAT_RULE_DESTINATION_PORT_2,NPAT_RULE_PROTOCOL_2,NPAT_RULE_DEVICE);
-//        networkPage.createRule("^new^", NPAT_RULE_NAME_3, NPAT_RULE_SOURCE_PORT_3, NPAT_RULE_DESTINATION_PORT_3,NPAT_RULE_PROTOCOL_3,NPAT_RULE_DEVICE);
+//        networkPage.addDHCPStatic();
+//        
 //        networkPage.switchTab("dns");
-//        networkPage.switchTab("npat");
+//        networkPage.switchTab("dhcp");
 //        
 //        SoftAssert softAssert = new SoftAssert();
-//        softAssert.assertTrue(networkPage.findRule("NPAT",NPAT_RULE_NAME), "NAT/PAT rule 1 not found");
-//        softAssert.assertTrue(networkPage.findRule("NPAT",NPAT_RULE_NAME_2), "NAT/PAT rule 2 not found");
-//        softAssert.assertTrue(networkPage.findRule("NPAT",NPAT_RULE_NAME_3), "NAT/PAT rule 3 not found");
+//        softAssert.assertTrue(networkPage.findRule("dhcp_static","none"), "Static device not found");
 //        softAssert.assertAll();
 //	}
+	
+	@Test(priority = 1)
+	public void testNATPATConfig() {
+        LocalNetworkPage localNetworkPage= favoritesPage.doubleNextPage();
+        networkPage= localNetworkPage.clickNetworkTile();
+        networkPage.toFrame();
+        networkPage.switchTab("npat");
+        networkPage.createRule("^new^", NPAT_RULE_NAME, NPAT_RULE_SOURCE_PORT, NPAT_RULE_DESTINATION_PORT,NPAT_RULE_PROTOCOL,NPAT_RULE_DEVICE);
+        networkPage.createRule("^new^", NPAT_RULE_NAME_2, NPAT_RULE_SOURCE_PORT_2, NPAT_RULE_DESTINATION_PORT_2,NPAT_RULE_PROTOCOL_2,NPAT_RULE_DEVICE);
+        networkPage.createRule("^new^", NPAT_RULE_NAME_3, NPAT_RULE_SOURCE_PORT_3, NPAT_RULE_DESTINATION_PORT_3,NPAT_RULE_PROTOCOL_3,NPAT_RULE_DEVICE);
+        networkPage.switchTab("dns");
+        networkPage.switchTab("npat");
+        
+        SoftAssert softAssert = new SoftAssert();
+        softAssert.assertTrue(networkPage.findRule("NPAT",NPAT_RULE_NAME), "NAT/PAT rule 1 not found");
+        softAssert.assertTrue(networkPage.findRule("NPAT",NPAT_RULE_NAME_2), "NAT/PAT rule 2 not found");
+        softAssert.assertTrue(networkPage.findRule("NPAT",NPAT_RULE_NAME_3), "NAT/PAT rule 3 not found");
+        softAssert.assertAll();
+	}
 //	
 //	@Test(priority = 6)
 //	public void testDMZ() {
