@@ -100,6 +100,7 @@ public class NetworkPage extends BasePage{
 		clickElement(driver, upnp,"normal");
 	}
 	
+	
 	public boolean getUpnp() {
 		return true;
 	}

@@ -28,25 +28,25 @@ public class NetworkTests extends BaseTests {
 //        softAssert.assertAll();
 //	}
 	
-	@Test(priority = 1)
-	public void testNATPATConfig() {
-        LocalNetworkPage localNetworkPage= favoritesPage.doubleNextPage();
-        networkPage= localNetworkPage.clickNetworkTile();
-        networkPage.toFrame();
-        networkPage.switchTab("npat");
-        networkPage.createRule("^new^", NPAT_RULE_NAME, NPAT_RULE_SOURCE_PORT, NPAT_RULE_DESTINATION_PORT,NPAT_RULE_PROTOCOL,NPAT_RULE_DEVICE);
-        networkPage.createRule("^new^", NPAT_RULE_NAME_2, NPAT_RULE_SOURCE_PORT_2, NPAT_RULE_DESTINATION_PORT_2,NPAT_RULE_PROTOCOL_2,NPAT_RULE_DEVICE);
-        networkPage.createRule("^new^", NPAT_RULE_NAME_3, NPAT_RULE_SOURCE_PORT_3, NPAT_RULE_DESTINATION_PORT_3,NPAT_RULE_PROTOCOL_3,NPAT_RULE_DEVICE);
-        networkPage.switchTab("dns");
-        networkPage.switchTab("npat");
-        
-        SoftAssert softAssert = new SoftAssert();
-        softAssert.assertTrue(networkPage.findRule("NPAT",NPAT_RULE_NAME), "NAT/PAT rule 1 not found");
-        softAssert.assertTrue(networkPage.findRule("NPAT",NPAT_RULE_NAME_2), "NAT/PAT rule 2 not found");
-        softAssert.assertTrue(networkPage.findRule("NPAT",NPAT_RULE_NAME_3), "NAT/PAT rule 3 not found");
-        softAssert.assertAll();
-	}
-//	
+	//works
+//	@Test(priority = 1)
+//	public void testNATPATConfig() {
+
+//        networkPage.switchTab("npat");
+//        networkPage.createRule("^new^", NPAT_RULE_NAME, NPAT_RULE_SOURCE_PORT, NPAT_RULE_DESTINATION_PORT,NPAT_RULE_PROTOCOL,NPAT_RULE_DEVICE);
+//        networkPage.createRule("^new^", NPAT_RULE_NAME_2, NPAT_RULE_SOURCE_PORT_2, NPAT_RULE_DESTINATION_PORT_2,NPAT_RULE_PROTOCOL_2,NPAT_RULE_DEVICE);
+//        networkPage.createRule("^new^", NPAT_RULE_NAME_3, NPAT_RULE_SOURCE_PORT_3, NPAT_RULE_DESTINATION_PORT_3,NPAT_RULE_PROTOCOL_3,NPAT_RULE_DEVICE);
+//        networkPage.switchTab("dns");
+//        networkPage.switchTab("npat");
+//        
+//        SoftAssert softAssert = new SoftAssert();
+//        softAssert.assertTrue(networkPage.findRule("NPAT",NPAT_RULE_NAME), "NAT/PAT rule 1 not found");
+//        softAssert.assertTrue(networkPage.findRule("NPAT",NPAT_RULE_NAME_2), "NAT/PAT rule 2 not found");
+//        softAssert.assertTrue(networkPage.findRule("NPAT",NPAT_RULE_NAME_3), "NAT/PAT rule 3 not found");
+//        softAssert.assertAll();
+//	}
+	
+	//works
 //	@Test(priority = 6)
 //	public void testDMZ() {
 //		networkPage.switchTab("dmz");
@@ -60,9 +60,12 @@ public class NetworkTests extends BaseTests {
 //        softAssert.assertAll();
 //	}
 //	
-//
+//  works
 //	@Test(priority = 5)
 //	public void testDynDNSConfig() {
+//		LocalNetworkPage localNetworkPage= favoritesPage.doubleNextPage();
+//	    networkPage= localNetworkPage.clickNetworkTile();
+//	    networkPage.toFrame();
 //        networkPage.switchTab("dyndns");
 //        networkPage.createDyndns(DYN_DOMAIN,DYN_USERNAME,DYN_PASSWORD);
 //        networkPage.switchTab("dns");
@@ -72,27 +75,37 @@ public class NetworkTests extends BaseTests {
 //        softAssert.assertAll();
 //	}
 //	
-//	
+//	works
 //	@Test(priority = 4)
 //	public void testUpnp() {
+//		
 //		networkPage.switchTab("upnp");
 //		networkPage.setUpnp();
 //		networkPage.save("upnp");
-//	}
-//	
-//	@Test(priority = 3)
-//	public void testNTP() {
-//		networkPage.switchTab("ntp");
-//		networkPage.setTime(NTP_COUNTRY);
-//		networkPage.saveWithoutPopup();
-//		
-//		networkPage.switchTab("upnp");
 //		
 //		SoftAssert softAssert = new SoftAssert();
-//        softAssert.assertEquals(networkPage.getTime(),NTP_COUNTRY, "Selected time is different");
-//        softAssert.assertAll();
+//		softAssert.assertEquals(networkPage.getUpnp(),true, "Verify that upnp was unchecked");
+//		softAssert.assertAll();
 //		
 //	}
+//	priority=3
+	@Test(priority = 1)
+	public void testNTP() {
+		LocalNetworkPage localNetworkPage= favoritesPage.doubleNextPage();
+	    networkPage= localNetworkPage.clickNetworkTile();
+	    networkPage.toFrame();
+		networkPage.switchTab("ntp");
+		networkPage.setTime(NTP_COUNTRY);
+		networkPage.saveWithoutPopup();
+		
+		networkPage.switchTab("upnp");
+		networkPage.switchTab("ntp");
+		
+		SoftAssert softAssert = new SoftAssert();
+        softAssert.assertEquals(networkPage.getTime(),NTP_COUNTRY, "Selected time is different");
+        softAssert.assertAll();
+		
+	}
 //	
 //	@Test(priority = 2)
 //	public void testDNSConfig() {

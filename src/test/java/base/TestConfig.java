@@ -129,7 +129,7 @@ public class TestConfig {
 
     
     //DMZ
-    protected final String DMZ_DEVICE="Device-20";
+    protected final String DMZ_DEVICE="21081111RG";
     
     
     //DynDNS
