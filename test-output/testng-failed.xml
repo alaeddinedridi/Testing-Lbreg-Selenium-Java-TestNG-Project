@@ -6,8 +6,8 @@
       <class name="network.NetworkTests">
         <methods>
           <include name="goHome"/>
-          <include name="takeScreenshot"/>
           <include name="testNATPATConfig"/>
+          <include name="takeScreenshot"/>
           <include name="setUp"/>
         </methods>
       </class> <!-- network.NetworkTests -->

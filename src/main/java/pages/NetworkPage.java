@@ -62,7 +62,7 @@ public class NetworkPage extends BasePage{
 	
 	
 	private List<String> static_devices_MAC;
-	private List<String> NPAT_rules_names;
+	private List<String> NPAT_rules_names=new ArrayList<String>();;
 	
 	public NetworkPage(WebDriver driver) {
 		this.driver=driver;
@@ -361,7 +361,6 @@ public class NetworkPage extends BasePage{
 			selectElement(driver,npat_protocol,Protocol_option);
 			selectElement(driver,devices,devices_option);
 			clickElement(driver,npat_create_btn,"normal");
-			NPAT_rules_names= new ArrayList<String>();
 			NPAT_rules_names.add(name);
 		} catch (InterruptedException e) {
 			
@@ -397,8 +396,12 @@ public class NetworkPage extends BasePage{
 		if (service == "NPAT") {
 			List<WebElement> elms= availableElement(driver, npatTable, "none").findElements(By.xpath("//tr//td[2]"));
 			System.out.println("number of npat rules found : "+elms.size());
+			System.out.println("this is the saved rules:" + NPAT_rules_names);
 			for (int i =0;i<elms.size();i++) {
+				System.out.println("current rule found: "+ elms.get(i).getText());
+				System.out.println("Current rule saved:" + NPAT_rules_names.get(i));
 				if (elms.get(i).getText().equals(NPAT_rules_names.get(i))) {
+					
 					return true;
 				}else {
 					return false;
