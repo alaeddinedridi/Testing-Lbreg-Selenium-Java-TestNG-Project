@@ -63,9 +63,6 @@ public class NetworkTests extends BaseTests {
 //  works
 //	@Test(priority = 5)
 //	public void testDynDNSConfig() {
-//		LocalNetworkPage localNetworkPage= favoritesPage.doubleNextPage();
-//	    networkPage= localNetworkPage.clickNetworkTile();
-//	    networkPage.toFrame();
 //        networkPage.switchTab("dyndns");
 //        networkPage.createDyndns(DYN_DOMAIN,DYN_USERNAME,DYN_PASSWORD);
 //        networkPage.switchTab("dns");
@@ -88,34 +85,32 @@ public class NetworkTests extends BaseTests {
 //		softAssert.assertAll();
 //		
 //	}
-//	priority=3
-	@Test(priority = 1)
-	public void testNTP() {
-		LocalNetworkPage localNetworkPage= favoritesPage.doubleNextPage();
-	    networkPage= localNetworkPage.clickNetworkTile();
-	    networkPage.toFrame();
-		networkPage.switchTab("ntp");
-		networkPage.setTime(NTP_COUNTRY);
-		networkPage.saveWithoutPopup();
-		
-		networkPage.switchTab("upnp");
-		networkPage.switchTab("ntp");
-		
-		SoftAssert softAssert = new SoftAssert();
-        softAssert.assertEquals(networkPage.getTime(),NTP_COUNTRY, "Selected time is different");
-        softAssert.assertAll();
-		
-	}
-//	
-//	@Test(priority = 2)
-//	public void testDNSConfig() {
-//        networkPage.switchTab("dns");
-//        networkPage.addDNS("aladns");  
-//        networkPage.switchTab("npat");
-//        networkPage.switchTab("dns");
-//        SoftAssert softAssert = new SoftAssert();
-//        softAssert.assertTrue(networkPage.findRule("DNS","aladns"), "DNS name was not set");
+//	works
+//	@Test(priority = 3)
+//	public void testNTP() {
+//		
+//		networkPage.switchTab("ntp");
+//		networkPage.setTime(NTP_COUNTRY);
+//		networkPage.saveWithoutPopup();
+//		
+//		networkPage.switchTab("upnp");
+//		networkPage.switchTab("ntp");
+//		
+//		SoftAssert softAssert = new SoftAssert();
+//        softAssert.assertEquals(networkPage.getTime(),NTP_COUNTRY, "Selected time is different");
 //        softAssert.assertAll();
+//		
 //	}
+//	prio=2
+	@Test(priority = 1)
+	public void testDNSConfig() {
+        networkPage.switchTab("dns");
+        networkPage.addDNS("aladns");  
+        networkPage.switchTab("npat");
+        networkPage.switchTab("dns");
+        SoftAssert softAssert = new SoftAssert();
+        softAssert.assertTrue(networkPage.findRule("DNS","aladns"), "DNS name was not set");
+        softAssert.assertAll();
+	}
 	
 }

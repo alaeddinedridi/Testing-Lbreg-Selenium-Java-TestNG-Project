@@ -70,11 +70,25 @@ public class NetworkPage extends BasePage{
 	}
 	
 	public void setTime(String option){
-		selectElement(driver, time_list, option);
+		try {
+			Thread.sleep(3000);
+			selectElement(driver, time_list, option);
+		} catch (InterruptedException e) {
+			e.printStackTrace();
+		}
+		
 	}
 	
 	public String getTime() {
+		try {
+			Thread.sleep(3000);
+			return getSelectedElement(driver,time_list);
+		} catch (InterruptedException e) {
+			// TODO Auto-generated catch block
+			e.printStackTrace();
+		}
 		return getSelectedElement(driver,time_list);
+		
 	}
 	
 	public void setDMZ(String option){
