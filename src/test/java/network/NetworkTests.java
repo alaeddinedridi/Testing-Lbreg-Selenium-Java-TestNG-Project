@@ -104,6 +104,9 @@ public class NetworkTests extends BaseTests {
 //	prio=2
 	@Test(priority = 1)
 	public void testDNSConfig() {
+		LocalNetworkPage localNetworkPage= favoritesPage.doubleNextPage();
+      networkPage= localNetworkPage.clickNetworkTile();
+      networkPage.toFrame();
         networkPage.switchTab("dns");
         networkPage.addDNS("aladns");  
         networkPage.switchTab("npat");

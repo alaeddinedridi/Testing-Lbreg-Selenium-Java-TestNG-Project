@@ -273,7 +273,7 @@ public class NetworkPage extends BasePage{
 			List<WebElement> dns_list= wait.until(ExpectedConditions.presenceOfAllElementsLocatedBy(dns_row));
 			List<WebElement> dns_btns=new ArrayList<WebElement>();
 			List<String> ids = new ArrayList<String>();
-			
+			List<By> dnsEntriesToRemote= new ArrayList<By>();
 			
 			
 			
@@ -311,8 +311,12 @@ public class NetworkPage extends BasePage{
 //				WebElement save_dns = availableElement(driver, dns_entry, "none").findElement(By.xpath("//td[last()]//a//span[@role='button']"));
 				
 				if (availableElement(driver,dns_name_field,"none").getAttribute("value").length()<=0) {
+					//commented the first 2 lines
+					
 					availableElement(driver, dns_name_field, name);
+					dnsEntriesToRemote.add(dns_entry);
 					WebElement save_dns = availableElement(driver, dns_entry, "none").findElement(By.xpath("//td[last()]//a//span[@role='button']"));
+					
 //					Thread.sleep(1000);
 //					System.out.println("The button: "+save_dns);
 //					((JavascriptExecutor)driver).executeScript("arguments[0].innerText='this one';", save_dns);
@@ -325,9 +329,12 @@ public class NetworkPage extends BasePage{
 //					clickElement(driver, availableElement(driver, dns_entry, "none").findElement(By.xpath("//td[last()-1]")));
 //					
 //					((JavascriptExecutor)driver).executeScript("arguments[0].click();", save_dns);
+					//commented this
 					clickElement(driver, save_dns,"js");
 					
 //					System.out.println("Save button: "+save_dns);
+				}else {
+					((JavascriptExecutor)driver).executeScript("arguments[0].parentNode.removeChild(arguments[0])", availableElement(driver, dns_entry, "none"));
 				}
 				
 				
