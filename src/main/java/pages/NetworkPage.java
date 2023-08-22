@@ -63,6 +63,7 @@ public class NetworkPage extends BasePage{
 	
 	private List<String> static_devices_MAC;
 	private List<String> NPAT_rules_names=new ArrayList<String>();;
+	private List<String> devices_names= new ArrayList<String>();
 	
 	public NetworkPage(WebDriver driver) {
 		this.driver=driver;
@@ -266,34 +267,35 @@ public class NetworkPage extends BasePage{
 	
 	
 	
-	public void addDNS(String name) {
+	public void addDNS() {
 		try {
 			Thread.sleep(2000);
 			WebDriverWait wait = new WebDriverWait(driver,Duration.ofSeconds(20));
 			List<WebElement> dns_list= wait.until(ExpectedConditions.presenceOfAllElementsLocatedBy(dns_row));
 			List<WebElement> dns_btns=new ArrayList<WebElement>();
 			List<String> ids = new ArrayList<String>();
-			List<By> dnsEntriesToRemote= new ArrayList<By>();
 			
+//			String name;
 			
 			
 			
 			for (int i=1;i<dns_list.size();i++) {
 				ids.add(dns_list.get(i).getAttribute("id"));
-				
+//				devices_names.add(dns_list.get(i).findElement(By.xpath("//td[1]")).getText());
 			}
 			
 			
 			//remove empty elements
 			ids.removeAll(Arrays.asList(""));
-			
+//			devices_names.removeAll(Arrays.asList(""));
 //			System.out.println("these are the ids : "+ids);
 //			System.out.println("DNS BUTTONS:" + dns_btns);
-			
+			int i=0;
 			for (String id: ids) {
-				
+				i+=1;
 				By dns_name_field = By.id(id+"_dns_value");
 				By dns_entry = By.id(id);
+//				name=devices_names.get(i);
 //				System.out.println("MR DNS");
 //				System.out.println("DNS Name field : "+ dns_name_field);
 //				System.out.println("DNS entry" + dns_entry);
@@ -312,9 +314,9 @@ public class NetworkPage extends BasePage{
 				
 				if (availableElement(driver,dns_name_field,"none").getAttribute("value").length()<=0) {
 					//commented the first 2 lines
-					
+					String name="test"+i;
 					availableElement(driver, dns_name_field, name);
-					dnsEntriesToRemote.add(dns_entry);
+					devices_names.add(name);
 					WebElement save_dns = availableElement(driver, dns_entry, "none").findElement(By.xpath("//td[last()]//a//span[@role='button']"));
 					
 //					Thread.sleep(1000);
@@ -331,6 +333,7 @@ public class NetworkPage extends BasePage{
 //					((JavascriptExecutor)driver).executeScript("arguments[0].click();", save_dns);
 					//commented this
 					clickElement(driver, save_dns,"js");
+					((JavascriptExecutor)driver).executeScript("arguments[0].parentNode.removeChild(arguments[0])", availableElement(driver, dns_entry, "none"));
 					
 //					System.out.println("Save button: "+save_dns);
 				}else {
@@ -423,7 +426,6 @@ public class NetworkPage extends BasePage{
 				System.out.println("current rule found: "+ elms.get(i).getText());
 				System.out.println("Current rule saved:" + NPAT_rules_names.get(i));
 				if (elms.get(i).getText().equals(NPAT_rules_names.get(i))) {
-					
 					return true;
 				}else {
 					return false;
@@ -431,10 +433,15 @@ public class NetworkPage extends BasePage{
 			}
 			
 		}else if (service =="DNS") {
-			elm= availableElement(driver, dnsTable, "none").findElement(By.xpath("//tr//td[2]//input"));
-			if (elm.getAttribute("value").equals(rule)) {
-				return true;
+			List<WebElement> elms= availableElement(driver, dnsTable, "none").findElements(By.xpath("//tr//td[2]//input"));
+			for (int i=0;i<elms.size();i++) {
+				if (elms.get(i).getAttribute("value").equals(devices_names.get(i))) {
+					return true;
+				}else {
+					return false;
+				}
 			}
+			
 		}else if (service == "dynDNS") {
 			elm= availableElement(driver, dynDNSTable, "none").findElement(By.xpath("//tr//td[2]"));
 			if (elm.getText().equals(rule)) {

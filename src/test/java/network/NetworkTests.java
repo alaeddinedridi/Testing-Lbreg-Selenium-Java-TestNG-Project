@@ -108,7 +108,7 @@ public class NetworkTests extends BaseTests {
       networkPage= localNetworkPage.clickNetworkTile();
       networkPage.toFrame();
         networkPage.switchTab("dns");
-        networkPage.addDNS("aladns");  
+        networkPage.addDNS();  
         networkPage.switchTab("npat");
         networkPage.switchTab("dns");
         SoftAssert softAssert = new SoftAssert();
