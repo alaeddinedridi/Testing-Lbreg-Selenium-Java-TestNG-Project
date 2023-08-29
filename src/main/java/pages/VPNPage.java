@@ -36,7 +36,7 @@ public class VPNPage extends BasePage{
 	}
 	
 	public void addSite() {
-		clickElement(driver, siteSave,"normal");
+		clickElement(driver, siteSave,"js");
 	}
 	
 	public void enterSiteName(String name) {
@@ -56,7 +56,7 @@ public class VPNPage extends BasePage{
 	}
 	
 	public void generateSharedKey() {
-		clickElement(driver, generateSharedKeyBtn,"normal");
+		clickElement(driver, generateSharedKeyBtn,"js");
 	}
 	
 	public void EnableNomadeStatus() {
@@ -72,7 +72,7 @@ public class VPNPage extends BasePage{
 	public void addUser() {
 		try {
 			Thread.sleep(3000);
-			clickElement(driver, add,"normal");
+			clickElement(driver, add,"js");
 		}catch(Exception e) {
 			System.out.println(e);
 		}
@@ -82,7 +82,7 @@ public class VPNPage extends BasePage{
 	public void createNomade() {
 		try {
 			Thread.sleep(1000);
-			clickElement(driver, save,"normal");
+			clickElement(driver, save,"js");
 		}catch(Exception e) {
 			
 		}

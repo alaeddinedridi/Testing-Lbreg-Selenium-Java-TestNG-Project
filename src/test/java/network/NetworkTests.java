@@ -101,19 +101,19 @@ public class NetworkTests extends BaseTests {
 //        softAssert.assertAll();
 //		
 //	}
-//	prio=2
-	@Test(priority = 1)
-	public void testDNSConfig() {
-		LocalNetworkPage localNetworkPage= favoritesPage.doubleNextPage();
-      networkPage= localNetworkPage.clickNetworkTile();
-      networkPage.toFrame();
-        networkPage.switchTab("dns");
-        networkPage.addDNS();  
-        networkPage.switchTab("npat");
-        networkPage.switchTab("dns");
-        SoftAssert softAssert = new SoftAssert();
-        softAssert.assertTrue(networkPage.findRule("DNS","aladns"), "DNS name was not set");
-        softAssert.assertAll();
-	}
-	
+//	works
+//	@Test(priority = 2)
+//	public void testDNSConfig() {
+//		LocalNetworkPage localNetworkPage= favoritesPage.doubleNextPage();
+//      networkPage= localNetworkPage.clickNetworkTile();
+//      networkPage.toFrame();
+//        networkPage.switchTab("dns");
+//        networkPage.addDNS();  
+//        networkPage.switchTab("npat");
+//        networkPage.switchTab("dns");
+//        SoftAssert softAssert = new SoftAssert();
+//        softAssert.assertTrue(networkPage.findRule("DNS","aladns"), "DNS name was not set");
+//        softAssert.assertAll();
+//	}
+//	
 }

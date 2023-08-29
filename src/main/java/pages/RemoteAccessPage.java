@@ -21,7 +21,7 @@ public class RemoteAccessPage extends BasePage{
 	}
 	
 	public void EnableRemoteAccess(){
-		clickElement(driver, enableCheckbox,"normal");
+		clickElement(driver, enableCheckbox,"js");
 	}
 	
 	public boolean isRemoteAccessEnabled() {
@@ -61,7 +61,7 @@ public class RemoteAccessPage extends BasePage{
 	}
 	
 	public void create() {
-		clickElement(driver, submit,"normal");
+		clickElement(driver, submit,"js");
 	}
 	
 	public void toFrame(){

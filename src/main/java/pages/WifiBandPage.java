@@ -46,7 +46,7 @@ public class WifiBandPage extends BasePage{
 	}
 	
 	public void enableGuestWifi() {
-		clickElement(driver, wifiGuestEnable,"normal");
+		clickElement(driver, wifiGuestEnable,"js");
 	}
 	
 	public boolean isGuestWifiEnabled() {
@@ -109,7 +109,7 @@ public class WifiBandPage extends BasePage{
     }
 	
 	public void advancedParams() {
-		clickElement(driver,advancedParamsLink,"normal");
+		clickElement(driver,advancedParamsLink,"js");
 	}
 	
 	public void setSecurityType(String option,String wifi) {
@@ -214,7 +214,7 @@ public class WifiBandPage extends BasePage{
 	}
 	
 	public void goBack() {
-		clickElement(driver, returnBtn,"normal");
+		clickElement(driver, returnBtn,"js");
 	}
 
 	

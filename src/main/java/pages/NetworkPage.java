@@ -104,7 +104,7 @@ public class NetworkPage extends BasePage{
 	}
 	
 	public void goBack() {
-		clickElement(driver, returnBtn,"normal");
+		clickElement(driver, returnBtn,"js");
 	}
 	
 	public void toFrame(){
@@ -112,7 +112,7 @@ public class NetworkPage extends BasePage{
 	}
 	
 	public void setUpnp() {
-		clickElement(driver, upnp,"normal");
+		clickElement(driver, upnp,"js");
 	}
 	
 	
@@ -121,7 +121,7 @@ public class NetworkPage extends BasePage{
 	}
 	
 	public void saveWithoutPopup() {
-		clickElement(driver, submit,"normal");
+		clickElement(driver, submit,"js");
 	}
 
 	public void setBoardIPRange(String boardIP,String firstIP, String lastIP) {
@@ -218,7 +218,7 @@ public class NetworkPage extends BasePage{
 					 ((CurrentDeviceIPFour >= firstIPFour) && (CurrentDeviceIPFour <= lastIPFour))) {
 					System.out.println("added static");
 					selectElement(driver,static_devices_list,devices.get(i).getText());
-					clickElement(driver, static_dhcp_btn,"normal");
+					clickElement(driver, static_dhcp_btn,"js");
 					static_devices_MAC.add(availableElement(driver, DHCPstaticMAC, "none").getAttribute("value"));
 					System.out.println("this is the mac list :"+static_devices_MAC);
 					System.out.println("this is the length of static_devices_MAC: "+static_devices_MAC.size());
@@ -239,19 +239,19 @@ public class NetworkPage extends BasePage{
 		try {
 			Thread.sleep(5000);
 			if (tab_name == "npat") {
-				clickElement(driver,npat_tab,"normal");
+				clickElement(driver,npat_tab,"js");
 			}else if (tab_name == "dns") {
-				clickElement(driver,dns_tab,"normal");
+				clickElement(driver,dns_tab,"js");
 			}else if (tab_name == "dyndns") {
-				clickElement(driver,dyndns_tab,"normal");
+				clickElement(driver,dyndns_tab,"js");
 			}else if (tab_name == "upnp") {
-				clickElement(driver, upnp_tab,"normal");
+				clickElement(driver, upnp_tab,"js");
 			}else if (tab_name == "ntp") {
-				clickElement(driver, ntp_tab,"normal");
+				clickElement(driver, ntp_tab,"js");
 			}else if (tab_name == "dmz") {
-				clickElement(driver, dmz_tab,"normal");
+				clickElement(driver, dmz_tab,"js");
 			}else if (tab_name == "dhcp") {
-				clickElement(driver, dhcp_tab, "normal");
+				clickElement(driver, dhcp_tab, "js");
 			}
 			
 			
@@ -385,7 +385,7 @@ public class NetworkPage extends BasePage{
 			availableElement(driver,npat_int_port,int_port);
 			selectElement(driver,npat_protocol,Protocol_option);
 			selectElement(driver,devices,devices_option);
-			clickElement(driver,npat_create_btn,"normal");
+			clickElement(driver,npat_create_btn,"js");
 			NPAT_rules_names.add(name);
 		} catch (InterruptedException e) {
 			
@@ -405,7 +405,7 @@ public class NetworkPage extends BasePage{
 		availableElement(driver,dyndns_hostname,domain_name);
 		availableElement(driver,dyndns_user,user);
 		availableElement(driver,dyndns_psw,password);
-		clickElement(driver,dyndns_create,"normal");
+		clickElement(driver,dyndns_create,"js");
 	}
 	
 	
