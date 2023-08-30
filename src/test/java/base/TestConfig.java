@@ -45,15 +45,15 @@ public class TestConfig {
     
     // Nomade VPN
     
-    protected final String VPN_USERNAME="ALAVPN";
-    protected final String VPN_PASSWORD="Test@1234";
+//    protected final String VPN_USERNAME="ALAVPN";
+//    protected final String VPN_PASSWORD="Test@1234";
     
     // Site to site VPN
     
-    protected final String VPN_SITE_NAME="ALAVPN";
-    protected final String VPN_REMOTE_SITE_PUBLIC_ADDR="172.16.33.151";
-    protected final String VPN_REMOTE_SITE_NETWORK_ADDR="192.168.3.0/24";
-    protected final String VPN_SITE_REMOTE_EQUIPMENT="s2s-dfault";
+//    protected final String VPN_SITE_NAME="ALAVPN";
+//    protected final String VPN_REMOTE_SITE_PUBLIC_ADDR="172.16.33.151";
+//    protected final String VPN_REMOTE_SITE_NETWORK_ADDR="192.168.3.0/24";
+//    protected final String VPN_SITE_REMOTE_EQUIPMENT="s2s-dfault";
     
     
     /* 
@@ -61,9 +61,9 @@ public class TestConfig {
      * */
     
     
-    protected final String RA_USER="ALA";
-    protected final String RA_PASSWORD="Test@1234";
-    protected final String RA_PORT="10544";
+//    protected final String RA_USER="ALA";
+//    protected final String RA_PASSWORD="Test@1234";
+//    protected final String RA_PORT="10544";
     
     
     /* 
@@ -74,26 +74,26 @@ public class TestConfig {
     protected final String FW_SECURITY_LEVEL="custom";
     
     
-    protected final String FW_RULE_NAME="test1";
-    protected final String FW_PROTOCOL="TCP";
-    protected final String FW_SRC_ADDR="192.168.1.15";
-    protected final String FW_SRC_MASK="255.255.255.0";
-    protected final String FW_SRC_PORT="1-65500";
-    protected final String FW_REMOTE_ADDR="172.16.33.10";
-    protected final String FW_REMOTE_MASK="255.255.255.0";
-    protected final String FW_REMOTE_PORT="6709";
-    protected final String FW_ACTION="Accept";
-
-    
-    protected final String FW_RULE_NAME_2="test2";
-    protected final String FW_PROTOCOL_2="TCP";
-    protected final String FW_SRC_ADDR_2="192.168.1.15";
-    protected final String FW_SRC_MASK_2="255.255.255.0";
-    protected final String FW_SRC_PORT_2="1-65500";
-    protected final String FW_REMOTE_ADDR_2="172.16.33.10";
-    protected final String FW_REMOTE_MASK_2="255.255.255.0";
-    protected final String FW_REMOTE_PORT_2="6710";
-    protected final String FW_ACTION_2="Drop";
+//    protected final String FW_RULE_NAME="test1";
+//    protected final String FW_PROTOCOL="TCP";
+//    protected final String FW_SRC_ADDR="192.168.1.15";
+//    protected final String FW_SRC_MASK="255.255.255.0";
+//    protected final String FW_SRC_PORT="1-65500";
+//    protected final String FW_REMOTE_ADDR="172.16.33.10";
+//    protected final String FW_REMOTE_MASK="255.255.255.0";
+//    protected final String FW_REMOTE_PORT="6709";
+//    protected final String FW_ACTION="Accept";
+//
+//    
+//    protected final String FW_RULE_NAME_2="test2";
+//    protected final String FW_PROTOCOL_2="TCP";
+//    protected final String FW_SRC_ADDR_2="192.168.1.15";
+//    protected final String FW_SRC_MASK_2="255.255.255.0";
+//    protected final String FW_SRC_PORT_2="1-65500";
+//    protected final String FW_REMOTE_ADDR_2="172.16.33.10";
+//    protected final String FW_REMOTE_MASK_2="255.255.255.0";
+//    protected final String FW_REMOTE_PORT_2="6710";
+//    protected final String FW_ACTION_2="Drop";
     
     
     

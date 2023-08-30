@@ -1,9 +1,13 @@
 package network;
 
+import java.util.HashMap;
+
 import org.testng.annotations.Test;
 import org.testng.asserts.SoftAssert;
 
 import base.BaseTests;
+import dataproviders.FirewallDataProvider;
+import dataproviders.RemoteAccessDataProvider;
 import pages.FirewallPage;
 import pages.LocalNetworkPage;
 import pages.NetworkPage;
@@ -17,7 +21,7 @@ public class FirewallTests extends BaseTests {
 		LocalNetworkPage localNetworkPage= favoritesPage.doubleNextPage();
 		firewallPage= localNetworkPage.clickFirewallTile();
 		firewallPage.toFrame();
-		firewallPage.chooseSecurityLevel(FW_SECURITY_LEVEL);
+		firewallPage.chooseSecurityLevel("custom");
 		firewallPage.saveSecLevel();
 		firewallPage.goBack();
 		localNetworkPage.clickFirewallTile();
@@ -29,14 +33,16 @@ public class FirewallTests extends BaseTests {
 	}
 	
 	
-	@Test(priority = 2,dependsOnMethods = { "testSecurityLevel" })
+	@Test(priority = 2,dataProvider = "firewall",dataProviderClass = FirewallDataProvider.class)
 
-	public void testAddRules() {
+	public void testAddRules(HashMap<String, String> firewallData) {
+		
+		System.out.println("from excel : "+firewallData.get("RuleName"));
+		
 		
 		firewallPage.accessRulesPage();
 		
-		firewallPage.addIPv4Rule(FW_RULE_NAME,FW_PROTOCOL,FW_SRC_ADDR,FW_SRC_MASK,FW_SRC_PORT,FW_REMOTE_ADDR,FW_REMOTE_MASK,FW_REMOTE_PORT,FW_ACTION);
-		firewallPage.addIPv4Rule(FW_RULE_NAME_2,FW_PROTOCOL_2,FW_SRC_ADDR_2,FW_SRC_MASK_2,FW_SRC_PORT_2,FW_REMOTE_ADDR_2,FW_REMOTE_MASK_2,FW_REMOTE_PORT_2,FW_ACTION_2);
+		firewallPage.addIPv4Rule(firewallData.get("RuleName"),firewallData.get("Protocol"),firewallData.get("srcAddr"),firewallData.get("srcMask"),firewallData.get("srcPort"),firewallData.get("remoteAddr"),firewallData.get("remoteMask"),firewallData.get("remotePort"),firewallData.get("Action"));
 		
 		firewallPage.goBack();
 		//firewallPage.accessRulesPage();

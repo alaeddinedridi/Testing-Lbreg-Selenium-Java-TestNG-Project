@@ -25,7 +25,7 @@ public class WifiTests extends BaseTests{
 //		System.out.println("this is from excel file : "+wifiData.get("Band"));
 //		System.out.println("this is from excel file : "+wifiData.get("Password"));
 //		System.out.println("this is from excel file : "+ wifiData.get("SeperateBands").substring(0, wifiData.get("SeperateBands").indexOf('.')));
-//		System.out.println("this is from excel file : "+wifiData.get("SecurityType"));
+		System.out.println("this is from excel file 2.4G: "+wifiData.get("SecurityType"));
 //		System.out.println("this is from excel file : "+wifiData.get("Channel").substring(0, wifiData.get("Channel").indexOf('.')));
 //		System.out.println("this is from excel file : "+wifiData.get("StandardMode"));
 //		System.out.println("this is from excel file : "+wifiData.get("WPS"));
@@ -68,7 +68,7 @@ public class WifiTests extends BaseTests{
 //		System.out.println("this is from excel file : "+wifiData.get("StandardMode"));
 //		System.out.println("this is from excel file : "+wifiData.get("WPS"));
 		
-		
+		System.out.println("this is from excel file 5G: "+wifiData.get("SecurityType"));
 		wifiBandPage.goBack();
 		wifiBandPage = wifiPage.configWifi5G();
         wifiBandPage.setWifiSSID(wifiData.get("SSID"),wifiData.get("Band"));
@@ -98,7 +98,7 @@ public class WifiTests extends BaseTests{
 //		System.out.println("this is from excel file : "+wifiData.get("SSID"));
 //		System.out.println("this is from excel file : "+wifiData.get("Band"));
 //		System.out.println("this is from excel file : "+wifiData.get("Password"));
-//		System.out.println("this is from excel file : "+wifiData.get("SecurityType"));
+		System.out.println("this is from excel file guest: "+wifiData.get("SecurityType"));
 //		System.out.println("this is from excel file : "+wifiData.get("WPS"));
 		
 		

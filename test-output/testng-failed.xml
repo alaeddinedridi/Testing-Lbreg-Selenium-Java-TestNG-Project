@@ -3,16 +3,15 @@
 <suite name="Failed suite [Default suite]" guice-stage="DEVELOPMENT">
   <test thread-count="5" name="Default test(failed)">
     <classes>
-      <class name="wifi.WifiTests">
+      <class name="network.FirewallTests">
         <methods>
           <include name="goHome"/>
           <include name="takeScreenshot"/>
-          <include name="testWifi5G" invocation-numbers="0"/>
-          <include name="testWifi24G" invocation-numbers="0"/>
+          <include name="testSecurityLevel"/>
           <include name="setUp"/>
-          <include name="testWifiGuest" invocation-numbers="0"/>
+          <include name="testAddRules" invocation-numbers="0 1"/>
         </methods>
-      </class> <!-- wifi.WifiTests -->
+      </class> <!-- network.FirewallTests -->
     </classes>
   </test> <!-- Default test(failed) -->
 </suite> <!-- Failed suite [Default suite] -->
