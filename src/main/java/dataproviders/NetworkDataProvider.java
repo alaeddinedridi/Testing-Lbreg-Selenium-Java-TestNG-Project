@@ -12,13 +12,13 @@ public class NetworkDataProvider {
 
 
 		
-	@DataProvider(name = "wifi24G")
-	public Object[][] wifi24GData() {
+	@DataProvider(name = "DHCPProvider")
+	public Object[][] DHCPData() {
 
 		// Totals rows count
-		int rows = obj.getRowCount("Wifi24G");
+		int rows = obj.getRowCount("DHCP");
 		// Total Columns
-		int column = obj.getColumnCount("Wifi24G");
+		int column = obj.getColumnCount("DHCP");
 		int actRows = rows - 1;
 		//Created an object of array to store data
 		Object[][] data = new Object[actRows][1];
@@ -26,21 +26,21 @@ public class NetworkDataProvider {
 		for (int i = 0; i < actRows; i++) {
 			Map<String, String> hashMap = new HashMap<String, String>();
 			for (int j = 0; j < column; j++) {
-				hashMap.put(obj.getCellData("Wifi24G", j, 1),
-						obj.getCellData("Wifi24G", j, i + 2));
+				hashMap.put(obj.getCellData("DHCP", j, 1),
+						obj.getCellData("DHCP", j, i + 2));
 			}
 			data[i][0]=hashMap;
 		}
 		return data;
 	}
 	
-	@DataProvider(name = "wifi5G")
-	public Object[][] wifi5GData() {
+	@DataProvider(name = "dynDNS")
+	public Object[][] dynDNSData() {
 
 		// Totals rows count
-		int rows = obj.getRowCount("Wifi5G");
+		int rows = obj.getRowCount("DynDNS");
 		// Total Columns
-		int column = obj.getColumnCount("Wifi5G");
+		int column = obj.getColumnCount("DynDNS");
 		int actRows = rows - 1;
 		//Created an object of array to store data
 		Object[][] data = new Object[actRows][1];
@@ -48,21 +48,22 @@ public class NetworkDataProvider {
 		for (int i = 0; i < actRows; i++) {
 			Map<String, String> hashMap = new HashMap<String, String>();
 			for (int j = 0; j < column; j++) {
-				hashMap.put(obj.getCellData("Wifi5G", j, 1),
-						obj.getCellData("Wifi5G", j, i + 2));
+				hashMap.put(obj.getCellData("DynDNS", j, 1),
+						obj.getCellData("DynDNS", j, i + 2));
 			}
 			data[i][0]=hashMap;
 		}
 		return data;
 	}
 	
-	@DataProvider(name = "wifiGuest")
-	public Object[][] wifiGuestData() {
+	
+	@DataProvider(name = "NPATProvider")
+	public Object[][] NPATData() {
 
 		// Totals rows count
-		int rows = obj.getRowCount("WifiGuest");
+		int rows = obj.getRowCount("NPAT");
 		// Total Columns
-		int column = obj.getColumnCount("WifiGuest");
+		int column = obj.getColumnCount("NPAT");
 		int actRows = rows - 1;
 		//Created an object of array to store data
 		Object[][] data = new Object[actRows][1];
@@ -70,12 +71,50 @@ public class NetworkDataProvider {
 		for (int i = 0; i < actRows; i++) {
 			Map<String, String> hashMap = new HashMap<String, String>();
 			for (int j = 0; j < column; j++) {
-				hashMap.put(obj.getCellData("WifiGuest", j, 1),
-						obj.getCellData("WifiGuest", j, i + 2));
+				hashMap.put(obj.getCellData("NPAT", j, 1),
+						obj.getCellData("NPAT", j, i + 2));
 			}
 			data[i][0]=hashMap;
 		}
 		return data;
 	}
+	
 
+	@DataProvider(name = "NTPProvider")
+	public Object[][] NTPData() {
+		// Totals rows count
+		int rows = obj.getRowCount("NTP");
+		// Total Columns
+		int column = obj.getColumnCount("NTP");
+		int actRows = rows - 1;
+
+		Object[][] data = new Object[actRows][column];
+
+		for (int i = 0; i < actRows; i++) {
+			for (int j = 0; j < column; j++) {
+				data[i][j] = obj.getCellData("NTP", j, i + 2);
+			}
+		}
+		return data;
+	}
+	
+	
+	@DataProvider(name = "DMZProvider")
+	public Object[][] getCredentials() {
+		// Totals rows count
+		int rows = obj.getRowCount("DMZ");
+		// Total Columns
+		int column = obj.getColumnCount("DMZ");
+		int actRows = rows - 1;
+
+		Object[][] data = new Object[actRows][column];
+
+		for (int i = 0; i < actRows; i++) {
+			for (int j = 0; j < column; j++) {
+				data[i][j] = obj.getCellData("DMZ", j, i + 2);
+			}
+		}
+		return data;
+	}
+	
 }

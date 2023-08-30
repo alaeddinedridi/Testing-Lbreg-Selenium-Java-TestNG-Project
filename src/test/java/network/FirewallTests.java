@@ -16,12 +16,12 @@ public class FirewallTests extends BaseTests {
 
 	FirewallPage firewallPage;
 		
-	@Test(priority = 1)
-	public void testSecurityLevel() {
+	@Test(priority = 1,dataProvider = "firewall",dataProviderClass = FirewallDataProvider.class)
+	public void testSecurityLevel(HashMap<String, String> firewallData) {
 		LocalNetworkPage localNetworkPage= favoritesPage.doubleNextPage();
 		firewallPage= localNetworkPage.clickFirewallTile();
 		firewallPage.toFrame();
-		firewallPage.chooseSecurityLevel("custom");
+		firewallPage.chooseSecurityLevel(firewallData.get("Level"));
 		firewallPage.saveSecLevel();
 		firewallPage.goBack();
 		localNetworkPage.clickFirewallTile();
@@ -33,7 +33,7 @@ public class FirewallTests extends BaseTests {
 	}
 	
 	
-	@Test(priority = 2,dataProvider = "firewall",dataProviderClass = FirewallDataProvider.class)
+	@Test(priority = 2,dataProvider = "firewall",dataProviderClass = FirewallDataProvider.class,dependsOnMethods = { "testSecurityLevel" })
 
 	public void testAddRules(HashMap<String, String> firewallData) {
 		

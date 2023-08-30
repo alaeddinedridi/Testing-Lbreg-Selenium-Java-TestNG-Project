@@ -6,6 +6,7 @@ import org.testng.annotations.Test;
 import org.testng.asserts.SoftAssert;
 
 import base.BaseTests;
+import dataproviders.NetworkDataProvider;
 import pages.FavoritesPage;
 import pages.LocalNetworkPage;
 import pages.NetworkPage;
@@ -29,7 +30,7 @@ public class NetworkTests extends BaseTests {
 //	}
 	
 	//works
-//	@Test(priority = 1)
+//	@Test(priority = 1,dataProvider = "NPATProvider",dataProviderClass = NetworkDataProvider.class)
 //	public void testNATPATConfig() {
 
 //        networkPage.switchTab("npat");
@@ -47,7 +48,7 @@ public class NetworkTests extends BaseTests {
 //	}
 	
 	//works
-//	@Test(priority = 6)
+//	@Test(priority = 6,dataProvider = "DMZProvider",dataProviderClass = NetworkDataProvider.class)
 //	public void testDMZ() {
 //		networkPage.switchTab("dmz");
 //		networkPage.setDMZ(DMZ_DEVICE);
@@ -61,7 +62,7 @@ public class NetworkTests extends BaseTests {
 //	}
 //	
 //  works
-//	@Test(priority = 5)
+//	@Test(priority = 5,dataProvider = "dynDNS",dataProviderClass = NetworkDataProvider.class)
 //	public void testDynDNSConfig() {
 //        networkPage.switchTab("dyndns");
 //        networkPage.createDyndns(DYN_DOMAIN,DYN_USERNAME,DYN_PASSWORD);
@@ -86,7 +87,7 @@ public class NetworkTests extends BaseTests {
 //		
 //	}
 //	works
-//	@Test(priority = 3)
+//	@Test(priority = 3,dataProvider = "NTPProvider",dataProviderClass = NetworkDataProvider.class)
 //	public void testNTP() {
 //		
 //		networkPage.switchTab("ntp");

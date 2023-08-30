@@ -71,7 +71,7 @@ public class TestConfig {
      * */
 
     
-    protected final String FW_SECURITY_LEVEL="custom";
+//    protected final String FW_SECURITY_LEVEL="custom";
     
     
 //    protected final String FW_RULE_NAME="test1";
@@ -102,43 +102,43 @@ public class TestConfig {
      * */
     
     //DHCP
-    protected final String DHCP_BOARD_IP="192.168.1.1";
-    protected final String DHCP_START_IP="192.168.1.1";
-    protected final String DHCP_END_IP="192.168.1.1";
+//    protected final String DHCP_BOARD_IP="192.168.1.1";
+//    protected final String DHCP_START_IP="192.168.1.1";
+//    protected final String DHCP_END_IP="192.168.1.1";
     
     
     // NPAT
-    protected final String NPAT_RULE_NAME="test1";
-    protected final String NPAT_RULE_SOURCE_PORT="6701";
-    protected final String NPAT_RULE_DESTINATION_PORT="6701";
-    protected final String NPAT_RULE_PROTOCOL="tcp";
-    
-    
-    protected final String NPAT_RULE_NAME_2="test2";
-    protected final String NPAT_RULE_SOURCE_PORT_2="6702";
-    protected final String NPAT_RULE_DESTINATION_PORT_2="6702";
-    protected final String NPAT_RULE_PROTOCOL_2="udp";
-   
-    
-    protected final String NPAT_RULE_NAME_3="test3";
-    protected final String NPAT_RULE_SOURCE_PORT_3="6703";
-    protected final String NPAT_RULE_DESTINATION_PORT_3="6703";
-    protected final String NPAT_RULE_PROTOCOL_3="tcp,udp";
-  
-    protected final String NPAT_RULE_DEVICE="192.168.1.10";
+//    protected final String NPAT_RULE_NAME="test1";
+//    protected final String NPAT_RULE_SOURCE_PORT="6701";
+//    protected final String NPAT_RULE_DESTINATION_PORT="6701";
+//    protected final String NPAT_RULE_PROTOCOL="tcp";
+//    
+//    
+//    protected final String NPAT_RULE_NAME_2="test2";
+//    protected final String NPAT_RULE_SOURCE_PORT_2="6702";
+//    protected final String NPAT_RULE_DESTINATION_PORT_2="6702";
+//    protected final String NPAT_RULE_PROTOCOL_2="udp";
+//   
+//    
+//    protected final String NPAT_RULE_NAME_3="test3";
+//    protected final String NPAT_RULE_SOURCE_PORT_3="6703";
+//    protected final String NPAT_RULE_DESTINATION_PORT_3="6703";
+//    protected final String NPAT_RULE_PROTOCOL_3="tcp,udp";
+//  
+//    protected final String NPAT_RULE_DEVICE="192.168.1.10";
 
     
     //DMZ
-    protected final String DMZ_DEVICE="21081111RG";
+//    protected final String DMZ_DEVICE="21081111RG";
     
     
     //DynDNS
-    protected final String DYN_DOMAIN="test.dyndns.org";
-    protected final String DYN_USERNAME="test";
-    protected final String DYN_PASSWORD="test";
+//    protected final String DYN_DOMAIN="test.dyndns.org";
+//    protected final String DYN_USERNAME="test";
+//    protected final String DYN_PASSWORD="test";
     
     
     //NTP
-    protected final String NTP_COUNTRY="31";
+//    protected final String NTP_COUNTRY="31";
     
 }
