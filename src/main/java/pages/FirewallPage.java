@@ -55,7 +55,7 @@ public class FirewallPage extends BasePage{
 	public void accessRulesPage() {
 		try {
 			Thread.sleep(3000);
-			clickElement(driver, customRulesLink,"js");
+			clickElement(driver, customRulesLink,"normal");
 		} catch (InterruptedException e) {
 			e.printStackTrace();
 		}

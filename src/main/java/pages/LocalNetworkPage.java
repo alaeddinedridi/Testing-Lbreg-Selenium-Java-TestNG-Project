@@ -24,7 +24,7 @@ public class LocalNetworkPage extends BasePage{
     }
 	
 	public FirewallPage clickFirewallTile(){
-		clickElement(driver,firewallTile,"js");
+		clickElement(driver,firewallTile,"normal");
         return new FirewallPage(driver);
     }
 	

@@ -55,11 +55,11 @@ function toggleAllBoxes() {
 <body>
 <h2 align='center'>Default test</h2><table border='1' align="center">
 <tr>
-<td>Tests passed/Failed/Skipped:</td><td>2/0/0</td>
+<td>Tests passed/Failed/Skipped:</td><td>4/0/0</td>
 </tr><tr>
-<td>Started on:</td><td>Fri Sep 01 17:31:33 WAT 2023</td>
+<td>Started on:</td><td>Fri Sep 01 17:39:29 WAT 2023</td>
 </tr>
-<tr><td>Total time:</td><td>55 seconds (55884 ms)</td>
+<tr><td>Total time:</td><td>59 seconds (59775 ms)</td>
 </tr><tr>
 <td>Included groups:</td><td></td>
 </tr><tr>
@@ -76,15 +76,25 @@ function toggleAllBoxes() {
 <td><b>Instance</b></td>
 </tr>
 <tr>
-<td title='network.VPNTests.testNomadeVPN()'><b>testNomadeVPN</b><br>Test class: network.VPNTests<br>Parameters: ALAVPN, Test@1234</td>
+<td title='network.FirewallTests.testSecurityLevel()'><b>testSecurityLevel</b><br>Test class: network.FirewallTests<br>Parameters: {srcAddr=192.168.1.15, Action=Accept, remotePort=6709.0, Level=custom, srcPort=1-65500, Protocol=TCP, srcMask=255.255.255.0, RuleName=test1, remoteAddr=172.16.33.10, remoteMask=255.255.255.0}</td>
 <td></td>
-<td>21</td>
-<td>network.VPNTests@11392934</td></tr>
+<td>7</td>
+<td>network.FirewallTests@6e6f2380</td></tr>
 <tr>
-<td title='network.VPNTests.testSite2SiteVPN()'><b>testSite2SiteVPN</b><br>Test class: network.VPNTests<br>Parameters: {SiteName=ALAVPN, RemoteEquipment=s2s-dfault, RemoteSiteNetworkAddr=192.168.3.0/24, RemoteSiteAddr=172.16.33.151}</td>
+<td title='network.FirewallTests.testAddRules()'><b>testAddRules</b><br>Test class: network.FirewallTests<br>Parameters: {srcAddr=192.168.1.15, Action=Drop, remotePort=6710.0, Level=custom, srcPort=1-65500, Protocol=TCP, srcMask=255.255.255.0, RuleName=test2, remoteAddr=172.16.33.10, remoteMask=255.255.255.0}</td>
+<td></td>
+<td>7</td>
+<td>network.FirewallTests@6e6f2380</td></tr>
+<tr>
+<td title='network.FirewallTests.testSecurityLevel()'><b>testSecurityLevel</b><br>Test class: network.FirewallTests<br>Parameters: {srcAddr=192.168.1.15, Action=Drop, remotePort=6710.0, Level=custom, srcPort=1-65500, Protocol=TCP, srcMask=255.255.255.0, RuleName=test2, remoteAddr=172.16.33.10, remoteMask=255.255.255.0}</td>
 <td></td>
 <td>15</td>
-<td>network.VPNTests@11392934</td></tr>
+<td>network.FirewallTests@6e6f2380</td></tr>
+<tr>
+<td title='network.FirewallTests.testAddRules()'><b>testAddRules</b><br>Test class: network.FirewallTests<br>Parameters: {srcAddr=192.168.1.15, Action=Accept, remotePort=6709.0, Level=custom, srcPort=1-65500, Protocol=TCP, srcMask=255.255.255.0, RuleName=test1, remoteAddr=172.16.33.10, remoteMask=255.255.255.0}</td>
+<td></td>
+<td>7</td>
+<td>network.FirewallTests@6e6f2380</td></tr>
 </table><p>
 </body>
 </html>
