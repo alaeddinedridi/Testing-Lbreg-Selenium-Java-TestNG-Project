@@ -38,25 +38,30 @@ public class VPNTests extends BaseTests {
 	@Test(priority = 2,dataProvider = "siteVPN",dataProviderClass = VPNDataProvider.class)
 	public void testSite2SiteVPN(HashMap<String, String> VPNData) {
 		
-		System.out.println("from excel: "+VPNData.get("SiteName"));
-		System.out.println("from excel: "+VPNData.get("RemoteSiteAddr"));
-		System.out.println("from excel: "+VPNData.get("RemoteSiteNetworkAddr"));
-		System.out.println("from excel: "+VPNData.get("RemoteEquipment"));
+//		System.out.println("from excel: "+VPNData.get("SiteName"));
+//		System.out.println("from excel: "+VPNData.get("RemoteSiteAddr"));
+//		System.out.println("from excel: "+VPNData.get("RemoteSiteNetworkAddr"));
+//		System.out.println("from excel: "+VPNData.get("RemoteEquipment"));
+		
+		String siteName=VPNData.get("SiteName");
+		String RemoteSiteAddr=VPNData.get("RemoteSiteAddr");
+		String RemoteSiteNetworkAddr=VPNData.get("RemoteSiteNetworkAddr");
+		String RemoteEquipment=VPNData.get("RemoteEquipment");
 		
 		vpnPage.switchTab("site");
 		vpnPage.addUser();
-		vpnPage.enterSiteName(VPNData.get("SiteName"));
-		vpnPage.enterRemoteAddress(VPNData.get("RemoteSiteAddr"));
-		vpnPage.enterRemoteNetworkIP(VPNData.get("RemoteSiteNetworkAddr"));
+		vpnPage.enterSiteName(siteName);
+		vpnPage.enterRemoteAddress(RemoteSiteAddr);
+		vpnPage.enterRemoteNetworkIP(RemoteSiteNetworkAddr);
 		vpnPage.generateSharedKey();
-		vpnPage.selectRemoteEquipment(VPNData.get("RemoteEquipment"));
+		vpnPage.selectRemoteEquipment(RemoteEquipment);
 		vpnPage.addSite();
 		
 		vpnPage.switchTab("nomade");
 		vpnPage.switchTab("site");
 		
 		SoftAssert softAssert = new SoftAssert();
-		softAssert.assertTrue(vpnPage.findUser(VPNData.get("SiteName")), "VPN user not found");
+		softAssert.assertTrue(vpnPage.findUser(siteName), "VPN user not found");
 		softAssert.assertAll();
       
 	}
