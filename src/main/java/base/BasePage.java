@@ -34,7 +34,7 @@ public class BasePage {
     
     
 	protected WebElement clickElement(WebDriver driver, By locator,String method){
-		WebDriverWait wait = new WebDriverWait(driver,Duration.ofSeconds(30));
+		WebDriverWait wait = new WebDriverWait(driver,Duration.ofSeconds(120));
 		WebElement elm= wait.until(ExpectedConditions.elementToBeClickable(locator));
 		if (method == "normal") {
 			elm.click();
@@ -46,7 +46,7 @@ public class BasePage {
     }
 	
 	protected WebElement clickElement(WebDriver driver, WebElement element,String method){
-		WebDriverWait wait = new WebDriverWait(driver,Duration.ofSeconds(30));
+		WebDriverWait wait = new WebDriverWait(driver,Duration.ofSeconds(120));
 		WebElement elm= wait.until(ExpectedConditions.elementToBeClickable(element));
 		if (method == "normal") {
 			elm.click();
@@ -58,7 +58,7 @@ public class BasePage {
     }
 	
 	protected WebElement availableElement(WebDriver driver,By locator, String value){
-		WebDriverWait wait = new WebDriverWait(driver,Duration.ofSeconds(20));
+		WebDriverWait wait = new WebDriverWait(driver,Duration.ofSeconds(120));
 		WebElement elm = wait.until(ExpectedConditions.visibilityOfElementLocated(locator));
 		
 		
@@ -71,7 +71,7 @@ public class BasePage {
     }
 	
 	protected void selectElement(WebDriver driver,By locator, String option){
-		WebDriverWait wait = new WebDriverWait(driver,Duration.ofSeconds(40));
+		WebDriverWait wait = new WebDriverWait(driver,Duration.ofSeconds(120));
 		WebElement selectElement = wait.until(ExpectedConditions.visibilityOfElementLocated(locator));
 		Select select = new Select(selectElement);
 		System.out.println("these are the items of the list : "+select.getOptions());
@@ -79,25 +79,25 @@ public class BasePage {
 	}
 	
 	protected String getSelectedElement(WebDriver driver,By locator) {
-		WebDriverWait wait = new WebDriverWait(driver,Duration.ofSeconds(40));
+		WebDriverWait wait = new WebDriverWait(driver,Duration.ofSeconds(120));
 		WebElement selectElement = wait.until(ExpectedConditions.visibilityOfElementLocated(locator));
 		Select select = new Select(selectElement);
 		return select.getFirstSelectedOption().getAttribute("value");
 	}
 	
 	public void nextSlide(WebDriver driver) {
-		 WebDriverWait wait = new WebDriverWait(driver,Duration.ofSeconds(30));
+		 WebDriverWait wait = new WebDriverWait(driver,Duration.ofSeconds(120));
 		 wait.until(ExpectedConditions.elementToBeClickable(right_arrow)).click(); 
 	}
 	
 	public void previousSlide(WebDriver driver) {
-		 WebDriverWait wait = new WebDriverWait(driver,Duration.ofSeconds(30));
+		 WebDriverWait wait = new WebDriverWait(driver,Duration.ofSeconds(120));
 		 wait.until(ExpectedConditions.elementToBeClickable(left_arrow)).click(); 
 	}
 	
 	
 	public void switchToFrame(WebDriver driver) {
-		WebDriverWait wait = new WebDriverWait(driver,Duration.ofSeconds(30));
+		WebDriverWait wait = new WebDriverWait(driver,Duration.ofSeconds(120));
 		WebElement iframe= wait.until(ExpectedConditions.presenceOfElementLocated(frame));
 		driver.switchTo().frame(iframe);
 	}

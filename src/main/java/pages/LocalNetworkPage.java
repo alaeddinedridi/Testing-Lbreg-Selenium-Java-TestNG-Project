@@ -34,7 +34,7 @@ public class LocalNetworkPage extends BasePage{
     }
 	
 	public RemoteAccessPage clickRemoteAccessTile(){
-		clickElement(driver,RemoteAccessTile,"js");
+		clickElement(driver,RemoteAccessTile,"normal");
         return new RemoteAccessPage(driver);
     }
 }

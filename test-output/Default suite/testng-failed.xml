@@ -3,15 +3,13 @@
 <suite name="Failed suite [Default suite]" guice-stage="DEVELOPMENT">
   <test thread-count="5" name="Default test(failed)">
     <classes>
-      <class name="network.FirewallTests">
+      <class name="network.RemoteAccessTests">
         <methods>
           <include name="goHome"/>
           <include name="takeScreenshot"/>
-          <include name="testSecurityLevel"/>
-          <include name="setUp"/>
-          <include name="testAddRules" invocation-numbers="0 1"/>
+          <include name="testRemoteAccess" invocation-numbers="0"/>
         </methods>
-      </class> <!-- network.FirewallTests -->
+      </class> <!-- network.RemoteAccessTests -->
     </classes>
   </test> <!-- Default test(failed) -->
 </suite> <!-- Failed suite [Default suite] -->

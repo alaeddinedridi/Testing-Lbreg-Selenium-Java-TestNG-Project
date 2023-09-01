@@ -31,8 +31,7 @@ public class FavoritesPage extends BasePage{
 	
 	
 	public WifiPage clickOnWifiTile() {
-		WebDriverWait wait = new WebDriverWait(driver,Duration.ofSeconds(30));
-		wait.until(ExpectedConditions.elementToBeClickable(wifiTile)).click();
+		clickElement(driver, wifiTile, "normal");
 		return new WifiPage(driver);
 	}
 	

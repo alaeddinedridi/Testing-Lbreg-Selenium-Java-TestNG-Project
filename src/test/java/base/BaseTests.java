@@ -4,9 +4,11 @@ import static org.testng.Assert.assertTrue;
 
 import java.io.File;
 import java.io.IOException;
+import java.time.Duration;
 
 import org.apache.commons.io.FileUtils;
 import org.openqa.selenium.OutputType;
+import org.openqa.selenium.PageLoadStrategy;
 import org.openqa.selenium.TakesScreenshot;
 import org.openqa.selenium.WebDriver;
 import org.openqa.selenium.chrome.ChromeDriver;
@@ -36,19 +38,27 @@ public class BaseTests extends TestConfig{
     
     
     
-    
-    @BeforeTest
-    public void setUp(){
-        WebDriverManager.chromedriver().setup();		
-        ChromeOptions options = new ChromeOptions();
-        options.addArguments("--remote-allow-origins=*");
-		driver = new ChromeDriver(options);
-		
+//    
+//    @BeforeTest
+//    public void setUp(){
+//        WebDriverManager.chromedriver().setup();		
+//        ChromeOptions options = new ChromeOptions();
+//        options.addArguments("--remote-allow-origins=*");
+//		driver = new ChromeDriver(options);
+//		driver.manage().deleteAllCookies();
 //		driver.manage().timeouts().implicitlyWait(Duration.ofSeconds(10));
-    }
+//    }
 
     @BeforeClass
     public void goHome(){
+    	WebDriverManager.chromedriver().setup();		
+        ChromeOptions options = new ChromeOptions();
+        options.addArguments("--remote-allow-origins=*");
+        options.setPageLoadStrategy(PageLoadStrategy.NORMAL);
+		driver = new ChromeDriver(options);
+		driver.manage().deleteAllCookies();
+		driver.manage().timeouts().implicitlyWait(Duration.ofSeconds(10));
+		
         driver.get("http://192.168.1.1/");
         loginPage = new LoginPage(driver);
         loginPage.setPassword("test1234");
