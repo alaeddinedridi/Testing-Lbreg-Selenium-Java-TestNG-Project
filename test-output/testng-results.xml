@@ -1,105 +1,39 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<testng-results ignored="0" total="4" passed="4" failed="0" skipped="0">
+<testng-results ignored="0" total="1" passed="1" failed="0" skipped="0">
   <reporter-output>
   </reporter-output>
-  <suite started-at="2023-09-01T17:39:29 WAT" name="Default suite" finished-at="2023-09-01T17:40:29 WAT" duration-ms="59775">
+  <suite started-at="2023-09-01T17:51:18 WAT" name="Default suite" finished-at="2023-09-01T17:51:56 WAT" duration-ms="37240">
     <groups>
     </groups>
-    <test started-at="2023-09-01T17:39:29 WAT" name="Default test" finished-at="2023-09-01T17:40:29 WAT" duration-ms="59775">
-      <class name="network.FirewallTests">
-        <test-method is-config="true" signature="goHome()[pri:0, instance:network.FirewallTests@6e6f2380]" started-at="2023-09-01T17:39:29 WAT" name="goHome" finished-at="2023-09-01T17:39:38 WAT" duration-ms="8734" status="PASS">
+    <test started-at="2023-09-01T17:51:18 WAT" name="Default test" finished-at="2023-09-01T17:51:56 WAT" duration-ms="37240">
+      <class name="network.DHCPTests">
+        <test-method is-config="true" signature="goHome()[pri:0, instance:network.DHCPTests@2a265ea9]" started-at="2023-09-01T17:51:18 WAT" name="goHome" finished-at="2023-09-01T17:51:29 WAT" duration-ms="10043" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- goHome -->
-        <test-method signature="testSecurityLevel(java.util.HashMap)[pri:1, instance:network.FirewallTests@6e6f2380]" started-at="2023-09-01T17:39:39 WAT" name="testSecurityLevel" data-provider="firewall" finished-at="2023-09-01T17:39:46 WAT" duration-ms="7306" status="PASS">
+        <test-method signature="testDHCPConfig(java.util.HashMap)[pri:0, instance:network.DHCPTests@2a265ea9]" started-at="2023-09-01T17:51:29 WAT" name="testDHCPConfig" data-provider="DHCPProvider" finished-at="2023-09-01T17:51:53 WAT" duration-ms="23349" status="PASS">
           <params>
             <param index="0">
               <value>
-                <![CDATA[{srcAddr=192.168.1.15, Action=Accept, remotePort=6709.0, Level=custom, srcPort=1-65500, Protocol=TCP, srcMask=255.255.255.0, RuleName=test1, remoteAddr=172.16.33.10, remoteMask=255.255.255.0}]]>
+                <![CDATA[{StartIP=192.168.1.10, BoardIP=192.168.1.1, EndIP=192.168.1.190}]]>
               </value>
             </param>
           </params>
           <reporter-output>
           </reporter-output>
-        </test-method> <!-- testSecurityLevel -->
-        <test-method is-config="true" signature="takeScreenshot(org.testng.ITestResult)[pri:0, instance:network.FirewallTests@6e6f2380]" started-at="2023-09-01T17:39:46 WAT" name="takeScreenshot" finished-at="2023-09-01T17:39:49 WAT" duration-ms="3134" status="PASS">
+        </test-method> <!-- testDHCPConfig -->
+        <test-method is-config="true" signature="takeScreenshot(org.testng.ITestResult)[pri:0, instance:network.DHCPTests@2a265ea9]" started-at="2023-09-01T17:51:53 WAT" name="takeScreenshot" finished-at="2023-09-01T17:51:56 WAT" duration-ms="3102" status="PASS">
           <params>
             <param index="0">
               <value>
-                <![CDATA[[TestResult name=testSecurityLevel status=SUCCESS method=FirewallTests.testSecurityLevel(java.util.HashMap)[pri:1, instance:network.FirewallTests@6e6f2380] output={null}]]]>
-              </value>
-            </param>
-          </params>
-          <reporter-output>
-          </reporter-output>
-        </test-method> <!-- takeScreenshot -->
-        <test-method signature="testSecurityLevel(java.util.HashMap)[pri:1, instance:network.FirewallTests@6e6f2380]" started-at="2023-09-01T17:39:49 WAT" name="testSecurityLevel" data-provider="firewall" finished-at="2023-09-01T17:40:05 WAT" duration-ms="15815" status="PASS">
-          <params>
-            <param index="0">
-              <value>
-                <![CDATA[{srcAddr=192.168.1.15, Action=Drop, remotePort=6710.0, Level=custom, srcPort=1-65500, Protocol=TCP, srcMask=255.255.255.0, RuleName=test2, remoteAddr=172.16.33.10, remoteMask=255.255.255.0}]]>
-              </value>
-            </param>
-          </params>
-          <reporter-output>
-          </reporter-output>
-        </test-method> <!-- testSecurityLevel -->
-        <test-method is-config="true" signature="takeScreenshot(org.testng.ITestResult)[pri:0, instance:network.FirewallTests@6e6f2380]" started-at="2023-09-01T17:40:05 WAT" name="takeScreenshot" finished-at="2023-09-01T17:40:08 WAT" duration-ms="3141" status="PASS">
-          <params>
-            <param index="0">
-              <value>
-                <![CDATA[[TestResult name=testSecurityLevel status=SUCCESS method=FirewallTests.testSecurityLevel(java.util.HashMap)[pri:1, instance:network.FirewallTests@6e6f2380] output={null}]]]>
+                <![CDATA[[TestResult name=testDHCPConfig status=SUCCESS method=DHCPTests.testDHCPConfig(java.util.HashMap)[pri:0, instance:network.DHCPTests@2a265ea9] output={null}]]]>
               </value>
             </param>
           </params>
           <reporter-output>
           </reporter-output>
         </test-method> <!-- takeScreenshot -->
-        <test-method signature="testAddRules(java.util.HashMap)[pri:2, instance:network.FirewallTests@6e6f2380]" started-at="2023-09-01T17:40:08 WAT" name="testAddRules" data-provider="firewall" finished-at="2023-09-01T17:40:16 WAT" depends-on-methods="network.FirewallTests.testSecurityLevel" duration-ms="7221" status="PASS">
-          <params>
-            <param index="0">
-              <value>
-                <![CDATA[{srcAddr=192.168.1.15, Action=Accept, remotePort=6709.0, Level=custom, srcPort=1-65500, Protocol=TCP, srcMask=255.255.255.0, RuleName=test1, remoteAddr=172.16.33.10, remoteMask=255.255.255.0}]]>
-              </value>
-            </param>
-          </params>
-          <reporter-output>
-          </reporter-output>
-        </test-method> <!-- testAddRules -->
-        <test-method is-config="true" signature="takeScreenshot(org.testng.ITestResult)[pri:0, instance:network.FirewallTests@6e6f2380]" started-at="2023-09-01T17:40:16 WAT" name="takeScreenshot" finished-at="2023-09-01T17:40:19 WAT" duration-ms="3155" status="PASS">
-          <params>
-            <param index="0">
-              <value>
-                <![CDATA[[TestResult name=testAddRules status=SUCCESS method=FirewallTests.testAddRules(java.util.HashMap)[pri:2, instance:network.FirewallTests@6e6f2380] output={null}]]]>
-              </value>
-            </param>
-          </params>
-          <reporter-output>
-          </reporter-output>
-        </test-method> <!-- takeScreenshot -->
-        <test-method signature="testAddRules(java.util.HashMap)[pri:2, instance:network.FirewallTests@6e6f2380]" started-at="2023-09-01T17:40:19 WAT" name="testAddRules" data-provider="firewall" finished-at="2023-09-01T17:40:26 WAT" depends-on-methods="network.FirewallTests.testSecurityLevel" duration-ms="7190" status="PASS">
-          <params>
-            <param index="0">
-              <value>
-                <![CDATA[{srcAddr=192.168.1.15, Action=Drop, remotePort=6710.0, Level=custom, srcPort=1-65500, Protocol=TCP, srcMask=255.255.255.0, RuleName=test2, remoteAddr=172.16.33.10, remoteMask=255.255.255.0}]]>
-              </value>
-            </param>
-          </params>
-          <reporter-output>
-          </reporter-output>
-        </test-method> <!-- testAddRules -->
-        <test-method is-config="true" signature="takeScreenshot(org.testng.ITestResult)[pri:0, instance:network.FirewallTests@6e6f2380]" started-at="2023-09-01T17:40:26 WAT" name="takeScreenshot" finished-at="2023-09-01T17:40:29 WAT" duration-ms="3129" status="PASS">
-          <params>
-            <param index="0">
-              <value>
-                <![CDATA[[TestResult name=testAddRules status=SUCCESS method=FirewallTests.testAddRules(java.util.HashMap)[pri:2, instance:network.FirewallTests@6e6f2380] output={null}]]]>
-              </value>
-            </param>
-          </params>
-          <reporter-output>
-          </reporter-output>
-        </test-method> <!-- takeScreenshot -->
-      </class> <!-- network.FirewallTests -->
+      </class> <!-- network.DHCPTests -->
     </test> <!-- Default test -->
   </suite> <!-- Default suite -->
 </testng-results>

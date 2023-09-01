@@ -19,7 +19,7 @@ public class LocalNetworkPage extends BasePage{
 	
 	
 	public NetworkPage clickNetworkTile(){
-		clickElement(driver,networkTile,"js");
+		clickElement(driver,networkTile,"normal");
         return new NetworkPage(driver);
     }
 	
