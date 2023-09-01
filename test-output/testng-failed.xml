@@ -3,13 +3,14 @@
 <suite name="Failed suite [Default suite]" guice-stage="DEVELOPMENT">
   <test thread-count="5" name="Default test(failed)">
     <classes>
-      <class name="network.RemoteAccessTests">
+      <class name="network.VPNTests">
         <methods>
           <include name="goHome"/>
+          <include name="testNomadeVPN" invocation-numbers="0"/>
           <include name="takeScreenshot"/>
-          <include name="testRemoteAccess" invocation-numbers="0"/>
+          <include name="testSite2SiteVPN"/>
         </methods>
-      </class> <!-- network.RemoteAccessTests -->
+      </class> <!-- network.VPNTests -->
     </classes>
   </test> <!-- Default test(failed) -->
 </suite> <!-- Failed suite [Default suite] -->

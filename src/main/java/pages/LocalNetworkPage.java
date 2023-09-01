@@ -29,7 +29,7 @@ public class LocalNetworkPage extends BasePage{
     }
 	
 	public VPNPage clickVPNTile(){
-		clickElement(driver,vpnTile,"js");
+		clickElement(driver,vpnTile,"normal");
         return new VPNPage(driver);
     }
 	

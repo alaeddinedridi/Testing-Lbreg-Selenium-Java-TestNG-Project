@@ -1,39 +1,66 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<testng-results ignored="0" total="1" passed="1" failed="0" skipped="0">
+<testng-results ignored="0" total="2" passed="2" failed="0" skipped="0">
   <reporter-output>
   </reporter-output>
-  <suite started-at="2023-09-01T17:27:08 WAT" name="Default suite" finished-at="2023-09-01T17:27:26 WAT" duration-ms="18680">
+  <suite started-at="2023-09-01T17:31:33 WAT" name="Default suite" finished-at="2023-09-01T17:32:29 WAT" duration-ms="55884">
     <groups>
     </groups>
-    <test started-at="2023-09-01T17:27:08 WAT" name="Default test" finished-at="2023-09-01T17:27:26 WAT" duration-ms="18680">
-      <class name="network.RemoteAccessTests">
-        <test-method is-config="true" signature="goHome()[pri:0, instance:network.RemoteAccessTests@2a265ea9]" started-at="2023-09-01T17:27:08 WAT" name="goHome" finished-at="2023-09-01T17:27:16 WAT" duration-ms="8058" status="PASS">
+    <test started-at="2023-09-01T17:31:33 WAT" name="Default test" finished-at="2023-09-01T17:32:29 WAT" duration-ms="55884">
+      <class name="network.VPNTests">
+        <test-method is-config="true" signature="goHome()[pri:0, instance:network.VPNTests@11392934]" started-at="2023-09-01T17:31:33 WAT" name="goHome" finished-at="2023-09-01T17:31:45 WAT" duration-ms="11615" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- goHome -->
-        <test-method signature="testRemoteAccess(java.util.HashMap)[pri:1, instance:network.RemoteAccessTests@2a265ea9]" started-at="2023-09-01T17:27:17 WAT" name="testRemoteAccess" data-provider="remoteAccess" finished-at="2023-09-01T17:27:23 WAT" duration-ms="6585" status="PASS">
+        <test-method signature="testNomadeVPN(java.lang.String,java.lang.String)[pri:1, instance:network.VPNTests@11392934]" started-at="2023-09-01T17:31:46 WAT" name="testNomadeVPN" data-provider="nomadeVPN" finished-at="2023-09-01T17:32:07 WAT" duration-ms="21429" status="PASS">
           <params>
             <param index="0">
               <value>
-                <![CDATA[{User=ALA, Port=10544.0, Password=Test@1234}]]>
+                <![CDATA[ALAVPN]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[Test@1234]]>
               </value>
             </param>
           </params>
           <reporter-output>
           </reporter-output>
-        </test-method> <!-- testRemoteAccess -->
-        <test-method is-config="true" signature="takeScreenshot(org.testng.ITestResult)[pri:0, instance:network.RemoteAccessTests@2a265ea9]" started-at="2023-09-01T17:27:23 WAT" name="takeScreenshot" finished-at="2023-09-01T17:27:26 WAT" duration-ms="3154" status="PASS">
+        </test-method> <!-- testNomadeVPN -->
+        <test-method is-config="true" signature="takeScreenshot(org.testng.ITestResult)[pri:0, instance:network.VPNTests@11392934]" started-at="2023-09-01T17:32:07 WAT" name="takeScreenshot" finished-at="2023-09-01T17:32:10 WAT" duration-ms="3163" status="PASS">
           <params>
             <param index="0">
               <value>
-                <![CDATA[[TestResult name=testRemoteAccess status=SUCCESS method=RemoteAccessTests.testRemoteAccess(java.util.HashMap)[pri:1, instance:network.RemoteAccessTests@2a265ea9] output={null}]]]>
+                <![CDATA[[TestResult name=testNomadeVPN status=SUCCESS method=VPNTests.testNomadeVPN(java.lang.String,java.lang.String)[pri:1, instance:network.VPNTests@11392934] output={null}]]]>
               </value>
             </param>
           </params>
           <reporter-output>
           </reporter-output>
         </test-method> <!-- takeScreenshot -->
-      </class> <!-- network.RemoteAccessTests -->
+        <test-method signature="testSite2SiteVPN(java.util.HashMap)[pri:2, instance:network.VPNTests@11392934]" started-at="2023-09-01T17:32:10 WAT" name="testSite2SiteVPN" data-provider="siteVPN" finished-at="2023-09-01T17:32:26 WAT" duration-ms="15597" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[{SiteName=ALAVPN, RemoteEquipment=s2s-dfault, RemoteSiteNetworkAddr=192.168.3.0/24, RemoteSiteAddr=172.16.33.151}]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testSite2SiteVPN -->
+        <test-method is-config="true" signature="takeScreenshot(org.testng.ITestResult)[pri:0, instance:network.VPNTests@11392934]" started-at="2023-09-01T17:32:26 WAT" name="takeScreenshot" finished-at="2023-09-01T17:32:29 WAT" duration-ms="3164" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=testSite2SiteVPN status=SUCCESS method=VPNTests.testSite2SiteVPN(java.util.HashMap)[pri:2, instance:network.VPNTests@11392934] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- takeScreenshot -->
+      </class> <!-- network.VPNTests -->
     </test> <!-- Default test -->
   </suite> <!-- Default suite -->
 </testng-results>
