@@ -10,6 +10,10 @@ import dataproviders.RemoteAccessDataProvider;
 import dataproviders.VPNDataProvider;
 import pages.LocalNetworkPage;
 
+
+// works fine 
+
+
 public class RemoteAccessTests extends BaseTests{
 	
 	@Test(priority=1,dataProvider = "remoteAccess",dataProviderClass = RemoteAccessDataProvider.class)

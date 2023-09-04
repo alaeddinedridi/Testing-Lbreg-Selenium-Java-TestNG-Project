@@ -12,6 +12,10 @@ import pages.FirewallPage;
 import pages.LocalNetworkPage;
 import pages.NetworkPage;
 
+
+// I have to review these tests
+
+
 public class FirewallTests extends BaseTests {
 
 	FirewallPage firewallPage;

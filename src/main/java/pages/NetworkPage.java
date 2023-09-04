@@ -112,7 +112,7 @@ public class NetworkPage extends BasePage{
 	}
 	
 	public void setUpnp() {
-		clickElement(driver, upnp,"js");
+		clickElement(driver, upnp,"normal");
 	}
 	
 	
@@ -385,7 +385,7 @@ public class NetworkPage extends BasePage{
 			availableElement(driver,npat_int_port,int_port);
 			selectElement(driver,npat_protocol,Protocol_option);
 			selectElement(driver,devices,devices_option);
-			clickElement(driver,npat_create_btn,"js");
+			clickElement(driver,npat_create_btn,"normal");
 			NPAT_rules_names.add(name);
 		} catch (InterruptedException e) {
 			
