@@ -14,8 +14,11 @@ import org.openqa.selenium.WebDriver;
 import org.openqa.selenium.chrome.ChromeDriver;
 import org.openqa.selenium.chrome.ChromeOptions;
 import org.testng.ITestResult;
+import org.testng.annotations.AfterClass;
 import org.testng.annotations.AfterMethod;
+import org.testng.annotations.AfterSuite;
 import org.testng.annotations.BeforeClass;
+import org.testng.annotations.BeforeSuite;
 import org.testng.annotations.BeforeTest;
 
 import io.github.bonigarcia.wdm.WebDriverManager;
@@ -25,6 +28,7 @@ import pages.LoginPage;
 import pages.NetworkPage;
 import pages.RemoteAccessPage;
 import pages.VPNPage;
+import utils.ExtentManager;
 
 public class BaseTests extends TestConfig{
 
@@ -49,6 +53,17 @@ public class BaseTests extends TestConfig{
 //		driver.manage().timeouts().implicitlyWait(Duration.ofSeconds(10));
 //    }
 
+    @BeforeSuite
+	public void loadConfig() {
+    	System.out.println("inside before suite");
+    	try {
+			ExtentManager.setExtent();
+		} catch (IOException e) {
+			// TODO Auto-generated catch block
+			e.printStackTrace();
+		}
+	}
+    
     @BeforeClass
     public void goHome(){
     	WebDriverManager.chromedriver().setup();		
@@ -66,26 +81,36 @@ public class BaseTests extends TestConfig{
         assertTrue(favoritesPage.isLoggedin(), "Sorry you are not logged in");
     }
 
-    @AfterMethod
-    public void takeScreenshot(ITestResult result) {
-    	try {
-    		Thread.sleep(3000);
-			File scrFile = ((TakesScreenshot)driver).getScreenshotAs(OutputType.FILE);
-			FileUtils.copyFile(scrFile, new File("C:\\Users\\aladdine.dridi\\eclipse-workspace\\Reglisse\\src\\main\\resources\\screenshots\\"+result.getName()+".png"));
-		} catch (IOException e) {
-			e.printStackTrace();
-		} catch (InterruptedException e) {
-			// TODO Auto-generated catch block
-			e.printStackTrace();
-		}
-    }
+//    @AfterMethod
+//    public void takeScreenshot(ITestResult result) {
+//    	try {
+//    		Thread.sleep(3000);
+//			File scrFile = ((TakesScreenshot)driver).getScreenshotAs(OutputType.FILE);
+//			FileUtils.copyFile(scrFile, new File("C:\\Users\\aladdine.dridi\\eclipse-workspace\\Reglisse\\src\\main\\resources\\screenshots\\"+result.getName()+".png"));
+//		} catch (IOException e) {
+//			e.printStackTrace();
+//		} catch (InterruptedException e) {
+//			// TODO Auto-generated catch block
+//			e.printStackTrace();
+//		}
+//    }
+    
+    @AfterClass
+	public void tearDown() {
+		System.out.println("inside after method");
+		driver.quit();
+	}
     
 //    @AfterClass
 //    public void tearDown(){
 //        driver.quit();
 //    }
 
-   
+    @AfterSuite
+	public void afterSuite() {
+		System.out.println("inside after suite");
+		ExtentManager.endReport();
+	}
 
   
 }

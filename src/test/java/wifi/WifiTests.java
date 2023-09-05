@@ -47,7 +47,7 @@ public class WifiTests extends BaseTests{
         
         
         // here we set values both or 2
-        wifiBandPage = wifiPage.configWifi2G("both");
+        wifiBandPage = wifiPage.configWifi2G("2");
         wifiBandPage.setWifiSSID(SSID,band);
         wifiBandPage.setWifiPassword(password,band);
         wifiBandPage.setSeperateBands(seperateBands);
