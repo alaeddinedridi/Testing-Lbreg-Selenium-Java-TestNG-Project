@@ -3,16 +3,15 @@
 <suite name="Failed suite [Default suite]" guice-stage="DEVELOPMENT">
   <test thread-count="5" name="Default test(failed)">
     <classes>
-      <class name="network.FirewallTests">
+      <class name="network.NetworkTests">
         <methods>
           <include name="goHome"/>
+          <include name="testStaticDHCP"/>
           <include name="loadConfig"/>
-          <include name="testSecurityLevel"/>
           <include name="afterSuite"/>
           <include name="tearDown"/>
-          <include name="testAddRules" invocation-numbers="1"/>
         </methods>
-      </class> <!-- network.FirewallTests -->
+      </class> <!-- network.NetworkTests -->
     </classes>
   </test> <!-- Default test(failed) -->
 </suite> <!-- Failed suite [Default suite] -->

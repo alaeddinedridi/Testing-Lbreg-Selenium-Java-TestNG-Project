@@ -21,7 +21,7 @@ public class RemoteAccessTests extends BaseTests{
 		
 		String user=RAData.get("User");
 		String password=RAData.get("Password");
-		String port=RAData.get("Port");
+		String port=RAData.get("Port").substring(0,RAData.get("Port").indexOf('.'));
 		
 		LocalNetworkPage localNetworkPage= favoritesPage.doubleNextPage();
         remoteAccessPage= localNetworkPage.clickRemoteAccessTile();
@@ -33,6 +33,7 @@ public class RemoteAccessTests extends BaseTests{
         remoteAccessPage.create();
         
         
+        // we have to change the test here for example test that there's an ip address that appears
         SoftAssert softAssert = new SoftAssert();
         softAssert.assertTrue(remoteAccessPage.isRemoteAccessEnabled(), "Remote access is disabled"); 
         softAssert.assertEquals(remoteAccessPage.getUsername(), user, "Remote access username is different");

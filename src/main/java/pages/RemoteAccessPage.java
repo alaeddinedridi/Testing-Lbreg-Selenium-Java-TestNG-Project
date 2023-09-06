@@ -67,7 +67,15 @@ public class RemoteAccessPage extends BasePage{
 	}
 	
 	public void create() {
-		clickElement(driver, submit,"normal");
+		try {
+			
+			clickElement(driver, submit,"normal");
+			Thread.sleep(1500);
+		} catch (InterruptedException e) {
+			// TODO Auto-generated catch block
+			e.printStackTrace();
+		}
+		
 	}
 	
 	public void toFrame(){

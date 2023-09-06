@@ -421,7 +421,7 @@ public class NetworkPage extends BasePage{
 		if (service == "NPAT") {
 			List<WebElement> elms= availableElement(driver, npatTable, "none").findElements(By.xpath("//tr//td[2]"));
 			System.out.println("number of npat rules found : "+elms.size());
-			System.out.println("this is the saved rules:" + NPAT_rules_names);
+			System.out.println("these are the saved rules:" + NPAT_rules_names);
 			for (int i =0;i<elms.size();i++) {
 				System.out.println("current rule found: "+ elms.get(i).getText());
 				System.out.println("Current rule saved:" + NPAT_rules_names.get(i));
