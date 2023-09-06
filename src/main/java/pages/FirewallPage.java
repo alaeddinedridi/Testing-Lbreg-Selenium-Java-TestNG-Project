@@ -129,6 +129,7 @@ public class FirewallPage extends BasePage{
 	}
 	
 	public void goBack() {
+		System.out.println("clicked on goBack");
 		clickElement(driver, returnBtn,"js");
 	}
 }

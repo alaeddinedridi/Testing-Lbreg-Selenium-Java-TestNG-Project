@@ -6,11 +6,11 @@
 	</listeners>
   <test thread-count="5" name="Test_all">
     <classes>
-      <class name="wifi.WifiTests"/> 
+      <!-- <class name="wifi.WifiTests"/> -->
       
       <!-- <class name="login.LoginTests"/> -->
       
-      
+      <class name="network.FirewallTests"/>
       
       <!-- this works eventhough there's an error -->
       <!-- <class name="network.RemoteAccessTests"/> -->

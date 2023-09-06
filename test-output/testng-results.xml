@@ -1,85 +1,62 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<testng-results ignored="0" total="1" passed="0" failed="1" skipped="0">
+<testng-results ignored="0" total="3" passed="3" failed="0" skipped="0">
   <reporter-output>
   </reporter-output>
-  <suite started-at="2023-09-06T08:52:21 WAT" name="Default suite" finished-at="2023-09-06T08:53:03 WAT" duration-ms="41717">
+  <suite started-at="2023-09-06T17:22:48 WAT" name="Default suite" finished-at="2023-09-06T17:23:17 WAT" duration-ms="28272">
     <groups>
     </groups>
-    <test started-at="2023-09-06T08:52:21 WAT" name="Default test" finished-at="2023-09-06T08:53:03 WAT" duration-ms="41717">
-      <class name="login.LoginTests">
-        <test-method is-config="true" signature="loadConfig()[pri:0, instance:login.LoginTests@76a4ebf2]" started-at="2023-09-06T08:52:21 WAT" name="loadConfig" finished-at="2023-09-06T08:52:21 WAT" duration-ms="263" status="PASS">
+    <test started-at="2023-09-06T17:22:48 WAT" name="Default test" finished-at="2023-09-06T17:23:17 WAT" duration-ms="28272">
+      <class name="network.FirewallTests">
+        <test-method is-config="true" signature="loadConfig()[pri:0, instance:network.FirewallTests@1530c739]" started-at="2023-09-06T17:22:48 WAT" name="loadConfig" finished-at="2023-09-06T17:22:48 WAT" duration-ms="346" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- loadConfig -->
-        <test-method is-config="true" signature="goHome()[pri:0, instance:login.LoginTests@76a4ebf2]" started-at="2023-09-06T08:52:21 WAT" name="goHome" finished-at="2023-09-06T08:52:31 WAT" duration-ms="10073" status="PASS">
+        <test-method is-config="true" signature="goHome()[pri:0, instance:network.FirewallTests@1530c739]" started-at="2023-09-06T17:22:48 WAT" name="goHome" finished-at="2023-09-06T17:22:57 WAT" duration-ms="9055" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- goHome -->
-        <test-method signature="testSuccessfulLogin()[pri:0, instance:login.LoginTests@76a4ebf2]" started-at="2023-09-06T08:52:31 WAT" name="testSuccessfulLogin" finished-at="2023-09-06T08:53:02 WAT" duration-ms="31154" status="FAIL">
-          <exception class="org.openqa.selenium.TimeoutException">
-            <message>
-              <![CDATA[Expected condition failed: waiting for visibility of element located by By.id: login_password (tried for 30 second(s) with 500 milliseconds interval)
-Build info: version: '4.11.0', revision: '040bc5406b'
-System info: os.name: 'Windows 10', os.arch: 'amd64', os.version: '10.0', java.version: '17.0.2'
-Driver info: org.openqa.selenium.chrome.ChromeDriver
-Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 115.0.5790.171, chrome: {chromedriverVersion: 115.0.5790.170 (cc0d30c2ca5..., userDataDir: C:\Users\ALADDI~1.DRI\AppDa...}, goog:chromeOptions: {debuggerAddress: localhost:56093}, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:56093/devtoo..., se:cdpVersion: 115.0.5790.171, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
-Session ID: 56fce7eb5f64b2194198730563d9b858]]>
-            </message>
-            <full-stacktrace>
-              <![CDATA[org.openqa.selenium.TimeoutException: Expected condition failed: waiting for visibility of element located by By.id: login_password (tried for 30 second(s) with 500 milliseconds interval)
-Build info: version: '4.11.0', revision: '040bc5406b'
-System info: os.name: 'Windows 10', os.arch: 'amd64', os.version: '10.0', java.version: '17.0.2'
-Driver info: org.openqa.selenium.chrome.ChromeDriver
-Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 115.0.5790.171, chrome: {chromedriverVersion: 115.0.5790.170 (cc0d30c2ca5..., userDataDir: C:\Users\ALADDI~1.DRI\AppDa...}, goog:chromeOptions: {debuggerAddress: localhost:56093}, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:56093/devtoo..., se:cdpVersion: 115.0.5790.171, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
-Session ID: 56fce7eb5f64b2194198730563d9b858
-at org.openqa.selenium.support.ui.WebDriverWait.timeoutException(WebDriverWait.java:84)
-at org.openqa.selenium.support.ui.FluentWait.until(FluentWait.java:230)
-at base.BasePage.availableElement(BasePage.java:62)
-at pages.LoginPage.setPassword(LoginPage.java:29)
-at login.LoginTests.testSuccessfulLogin(LoginTests.java:16)
-at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
-at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77)
-at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
-at java.base/java.lang.reflect.Method.invoke(Method.java:568)
-at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:139)
-at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:677)
-at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:221)
-at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:50)
-at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:969)
-at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:194)
-at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:148)
-at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:128)
-at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
-at org.testng.TestRunner.privateRun(TestRunner.java:829)
-at org.testng.TestRunner.run(TestRunner.java:602)
-at org.testng.SuiteRunner.runTest(SuiteRunner.java:437)
-at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:431)
-at org.testng.SuiteRunner.privateRun(SuiteRunner.java:391)
-at org.testng.SuiteRunner.run(SuiteRunner.java:330)
-at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
-at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
-at org.testng.TestNG.runSuitesSequentially(TestNG.java:1256)
-at org.testng.TestNG.runSuitesLocally(TestNG.java:1176)
-at org.testng.TestNG.runSuites(TestNG.java:1099)
-at org.testng.TestNG.run(TestNG.java:1067)
-at org.testng.remote.AbstractRemoteTestNG.run(AbstractRemoteTestNG.java:115)
-at org.testng.remote.RemoteTestNG.initAndRun(RemoteTestNG.java:251)
-at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:77)
-]]>
-            </full-stacktrace>
-          </exception> <!-- org.openqa.selenium.TimeoutException -->
+        <test-method signature="testSecurityLevel(java.lang.String)[pri:1, instance:network.FirewallTests@1530c739]" started-at="2023-09-06T17:22:59 WAT" name="testSecurityLevel" data-provider="firewallLevel" finished-at="2023-09-06T17:23:08 WAT" duration-ms="8461" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[Custom]]>
+              </value>
+            </param>
+          </params>
           <reporter-output>
           </reporter-output>
-        </test-method> <!-- testSuccessfulLogin -->
-        <test-method is-config="true" signature="tearDown()[pri:0, instance:login.LoginTests@76a4ebf2]" started-at="2023-09-06T08:53:02 WAT" name="tearDown" finished-at="2023-09-06T08:53:03 WAT" duration-ms="455" status="PASS">
+        </test-method> <!-- testSecurityLevel -->
+        <test-method signature="testAddRules(java.util.HashMap)[pri:2, instance:network.FirewallTests@1530c739]" started-at="2023-09-06T17:23:08 WAT" name="testAddRules" data-provider="firewallRules" finished-at="2023-09-06T17:23:12 WAT" depends-on-methods="network.FirewallTests.testSecurityLevel" duration-ms="4039" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[{srcAddr=192.168.1.15, Action=Accept, remotePort=6709.0, Level=custom, srcPort=1-65500, Protocol=TCP, srcMask=255.255.255.0, RuleName=test1, remoteAddr=172.16.33.10, remoteMask=255.255.255.0}]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testAddRules -->
+        <test-method signature="testAddRules(java.util.HashMap)[pri:2, instance:network.FirewallTests@1530c739]" started-at="2023-09-06T17:23:12 WAT" name="testAddRules" data-provider="firewallRules" finished-at="2023-09-06T17:23:16 WAT" depends-on-methods="network.FirewallTests.testSecurityLevel" duration-ms="3898" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[{srcAddr=192.168.1.15, Action=Drop, remotePort=6710.0, Level=custom, srcPort=1-65500, Protocol=TCP, srcMask=255.255.255.0, RuleName=test2, remoteAddr=172.16.33.10, remoteMask=255.255.255.0}]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testAddRules -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:network.FirewallTests@1530c739]" started-at="2023-09-06T17:23:16 WAT" name="tearDown" finished-at="2023-09-06T17:23:17 WAT" duration-ms="483" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- tearDown -->
-        <test-method is-config="true" signature="afterSuite()[pri:0, instance:login.LoginTests@76a4ebf2]" started-at="2023-09-06T08:53:03 WAT" name="afterSuite" finished-at="2023-09-06T08:53:03 WAT" duration-ms="265" status="PASS">
+        <test-method is-config="true" signature="afterSuite()[pri:0, instance:network.FirewallTests@1530c739]" started-at="2023-09-06T17:23:17 WAT" name="afterSuite" finished-at="2023-09-06T17:23:17 WAT" duration-ms="332" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- afterSuite -->
-      </class> <!-- login.LoginTests -->
+      </class> <!-- network.FirewallTests -->
     </test> <!-- Default test -->
   </suite> <!-- Default suite -->
 </testng-results>
