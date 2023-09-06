@@ -30,7 +30,7 @@ import pages.RemoteAccessPage;
 import pages.VPNPage;
 import utils.ExtentManager;
 
-public class BaseTests extends TestConfig{
+public class BaseTests{
 
     private WebDriver driver;
     protected LoginPage loginPage;

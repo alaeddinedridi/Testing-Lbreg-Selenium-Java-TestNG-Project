@@ -6,11 +6,17 @@
 	</listeners>
   <test thread-count="5" name="Test_all">
     <classes>
-     <!-- <class name="slides.FavoritesTests"/>
-      <class name="wifi.WifiTests"/>
-      <class name="network.RemoteAccessTests"/>
-      <class name="login.LoginTests"/> -->
-      <class name="network.VPNTests"/>
+      <class name="wifi.WifiTests"/> 
+      
+      <!-- <class name="login.LoginTests"/> -->
+      
+      
+      
+      <!-- this works eventhough there's an error -->
+      <!-- <class name="network.RemoteAccessTests"/> -->
+      
+      <!-- this works -->
+      <!--<class name="network.VPNTests"/> -->
     </classes> 
   </test> <!-- Test -->
 </suite> <!-- Suite -->

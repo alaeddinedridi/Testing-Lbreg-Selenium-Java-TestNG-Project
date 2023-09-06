@@ -10,11 +10,11 @@ import org.openqa.selenium.support.ui.WebDriverWait;
 
 import base.BasePage;
 
-public class LoginPage {
+public class LoginPage extends BasePage{
 
 	private WebDriver driver;
 
-    private By passwordField = By.cssSelector("#login_password");
+    private By passwordField = By.id("login_password");
     private By loginButton = By.id("login_save");
     
     
@@ -26,16 +26,13 @@ public class LoginPage {
 	
 	 public void setPassword(String password){ 
 		 System.out.println("this is the pass : "+password);
-		 
-		 WebDriverWait wait = new WebDriverWait(driver,Duration.ofSeconds(30));
-		 WebElement psw= wait.until(ExpectedConditions.presenceOfElementLocated(passwordField));
-		 psw.sendKeys(password);
+		 availableElement(driver, passwordField, password);
+		
 		 System.out.println("after pass");
 	 }
 	 
 	 public FavoritesPage clickLoginButton(){
-		 WebDriverWait wait = new WebDriverWait(driver,Duration.ofSeconds(30));
-		 wait.until(ExpectedConditions.elementToBeClickable(loginButton)).click(); 
+		 clickElement(driver, loginButton, "normal");
 		 return new FavoritesPage(driver);
 	 }
 }
