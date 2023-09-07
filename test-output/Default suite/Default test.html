@@ -57,9 +57,9 @@ function toggleAllBoxes() {
 <tr>
 <td>Tests passed/Failed/Skipped:</td><td>8/1/0</td>
 </tr><tr>
-<td>Started on:</td><td>Wed Sep 06 17:53:32 WAT 2023</td>
+<td>Started on:</td><td>Thu Sep 07 18:06:57 WAT 2023</td>
 </tr>
-<tr><td>Total time:</td><td>184 seconds (184908 ms)</td>
+<tr><td>Total time:</td><td>196 seconds (196112 ms)</td>
 </tr><tr>
 <td>Included groups:</td><td></td>
 </tr><tr>
@@ -83,7 +83,7 @@ function toggleAllBoxes() {
 	at java.base/jdk.internal.util.Preconditions.checkIndex(Preconditions.java:266)
 	at java.base/java.util.Objects.checkIndex(Objects.java:359)
 	at java.base/java.util.ArrayList.get(ArrayList.java:427)
-	at pages.NetworkPage.findRule(NetworkPage.java:459)
+	at pages.NetworkPage.findRule(NetworkPage.java:471)
 	at network.NetworkTests.testStaticDHCP(NetworkTests.java:30)
 	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
 	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77)
@@ -113,14 +113,14 @@ function toggleAllBoxes() {
 	at org.testng.remote.AbstractRemoteTestNG.run(AbstractRemoteTestNG.java:115)
 	at org.testng.remote.RemoteTestNG.initAndRun(RemoteTestNG.java:251)
 	at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:77)
-</pre></div><a href='#' onClick='toggleBox("stack-trace2005537360", this, "Click to show all stack frames", "Click to hide stack frames")'>Click to show all stack frames</a>
-<div class='stack-trace' id='stack-trace2005537360'><pre>java.lang.IndexOutOfBoundsException: Index 0 out of bounds for length 0
+</pre></div><a href='#' onClick='toggleBox("stack-trace249696914", this, "Click to show all stack frames", "Click to hide stack frames")'>Click to show all stack frames</a>
+<div class='stack-trace' id='stack-trace249696914'><pre>java.lang.IndexOutOfBoundsException: Index 0 out of bounds for length 0
 	at java.base/jdk.internal.util.Preconditions.outOfBounds(Preconditions.java:64)
 	at java.base/jdk.internal.util.Preconditions.outOfBoundsCheckIndex(Preconditions.java:70)
 	at java.base/jdk.internal.util.Preconditions.checkIndex(Preconditions.java:266)
 	at java.base/java.util.Objects.checkIndex(Objects.java:359)
 	at java.base/java.util.ArrayList.get(ArrayList.java:427)
-	at pages.NetworkPage.findRule(NetworkPage.java:459)
+	at pages.NetworkPage.findRule(NetworkPage.java:471)
 	at network.NetworkTests.testStaticDHCP(NetworkTests.java:30)
 	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
 	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77)
@@ -151,7 +151,7 @@ function toggleAllBoxes() {
 	at org.testng.remote.RemoteTestNG.initAndRun(RemoteTestNG.java:251)
 	at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:77)
 </pre></div></td>
-<td>22</td>
+<td>31</td>
 <td>network.NetworkTests@6e9175d8</td></tr>
 </table><p>
 <table width='100%' border='1' class='invocation-passed'>
@@ -163,27 +163,12 @@ function toggleAllBoxes() {
 <td><b>Instance</b></td>
 </tr>
 <tr>
-<td title='network.NetworkTests.testNATPATConfig()'><b>testNATPATConfig</b><br>Test class: network.NetworkTests<br>Parameters: {SrcPort=6701.0, DstPort=6701.0, Protocol=tcp, Device=192,168,1,100, RuleName=test1}</td>
-<td></td>
-<td>22</td>
-<td>network.NetworkTests@6e9175d8</td></tr>
-<tr>
-<td title='network.NetworkTests.testDNSConfig()'><b>testDNSConfig</b><br>Test class: network.NetworkTests</td>
-<td></td>
-<td>20</td>
-<td>network.NetworkTests@6e9175d8</td></tr>
-<tr>
-<td title='network.NetworkTests.testUpnp()'><b>testUpnp</b><br>Test class: network.NetworkTests</td>
-<td></td>
-<td>5</td>
-<td>network.NetworkTests@6e9175d8</td></tr>
-<tr>
-<td title='network.NetworkTests.testDynDNSConfig()'><b>testDynDNSConfig</b><br>Test class: network.NetworkTests<br>Parameters: {Domain=test.dyndns.org, Username=test, Password=test}</td>
-<td></td>
-<td>19</td>
-<td>network.NetworkTests@6e9175d8</td></tr>
-<tr>
 <td title='network.NetworkTests.testNTP()'><b>testNTP</b><br>Test class: network.NetworkTests<br>Parameters: 31.0</td>
+<td></td>
+<td>21</td>
+<td>network.NetworkTests@6e9175d8</td></tr>
+<tr>
+<td title='network.NetworkTests.testNATPATConfig()'><b>testNATPATConfig</b><br>Test class: network.NetworkTests<br>Parameters: {SrcPort=6701.0, DstPort=6701.0, Protocol=tcp, Device=192,168,1,100, RuleName=test1}</td>
 <td></td>
 <td>21</td>
 <td>network.NetworkTests@6e9175d8</td></tr>
@@ -193,14 +178,29 @@ function toggleAllBoxes() {
 <td>19</td>
 <td>network.NetworkTests@6e9175d8</td></tr>
 <tr>
+<td title='network.NetworkTests.testNATPATConfig()'><b>testNATPATConfig</b><br>Test class: network.NetworkTests<br>Parameters: {SrcPort=6702.0, DstPort=6702.0, Protocol=udp, Device=192.168.1.100, RuleName=test2}</td>
+<td></td>
+<td>21</td>
+<td>network.NetworkTests@6e9175d8</td></tr>
+<tr>
+<td title='network.NetworkTests.testUpnp()'><b>testUpnp</b><br>Test class: network.NetworkTests</td>
+<td></td>
+<td>5</td>
+<td>network.NetworkTests@6e9175d8</td></tr>
+<tr>
 <td title='network.NetworkTests.testNATPATConfig()'><b>testNATPATConfig</b><br>Test class: network.NetworkTests<br>Parameters: {SrcPort=6703.0, DstPort=6703.0, Protocol=tcp,udp, Device=192.168.1.100, RuleName=test3}</td>
 <td></td>
 <td>21</td>
 <td>network.NetworkTests@6e9175d8</td></tr>
 <tr>
-<td title='network.NetworkTests.testNATPATConfig()'><b>testNATPATConfig</b><br>Test class: network.NetworkTests<br>Parameters: {SrcPort=6702.0, DstPort=6702.0, Protocol=udp, Device=192.168.1.100, RuleName=test2}</td>
+<td title='network.NetworkTests.testDNSConfig()'><b>testDNSConfig</b><br>Test class: network.NetworkTests</td>
 <td></td>
-<td>21</td>
+<td>19</td>
+<td>network.NetworkTests@6e9175d8</td></tr>
+<tr>
+<td title='network.NetworkTests.testDynDNSConfig()'><b>testDynDNSConfig</b><br>Test class: network.NetworkTests<br>Parameters: {Domain=test.dyndns.org, Username=test, Password=test}</td>
+<td></td>
+<td>19</td>
 <td>network.NetworkTests@6e9175d8</td></tr>
 </table><p>
 </body>

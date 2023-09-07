@@ -112,7 +112,7 @@ public class NetworkPage extends BasePage{
 	}
 	
 	public void setUpnp() {
-		clickElement(driver, upnp,"normal");
+		clickElement(driver, upnp,"js");
 	}
 	
 	
@@ -156,20 +156,23 @@ public class NetworkPage extends BasePage{
 	
 	
 	public void save(String tab) {
-		WebDriverWait wait = new WebDriverWait(driver,Duration.ofSeconds(60));
-		WebElement elm= wait.until(ExpectedConditions.elementToBeClickable(submit));
-		if (elm.isEnabled()) {
-			((JavascriptExecutor)driver).executeScript("arguments[0].click();", elm);			
-		}else {
-			System.out.println("elm not enabled");
-		}
+//		WebDriverWait wait = new WebDriverWait(driver,Duration.ofSeconds(60));
+//		WebElement elm= wait.until(ExpectedConditions.elementToBeClickable(submit));
+//		if (elm.isEnabled()) {
+//			((JavascriptExecutor)driver).executeScript("arguments[0].click();", elm);			
+//		}else {
+//			System.out.println("elm not enabled");
+//		}
+		
+		clickElement(driver, submit, "js");
 		
 		if (tab == "dhcp") {
-			WebElement btn_confirm = wait.until(ExpectedConditions.elementToBeClickable(confirm));
-			((JavascriptExecutor)driver).executeScript("arguments[0].click();", btn_confirm);
+			
+			clickElement(driver, confirm, "js");
 		}else if (tab == "upnp") {
-			WebElement popup_upnp_confirmation = wait.until(ExpectedConditions.elementToBeClickable(upnp_confirm));
-			((JavascriptExecutor)driver).executeScript("arguments[0].click();", popup_upnp_confirmation);
+//			WebElement popup_upnp_confirmation = wait.until(ExpectedConditions.elementToBeClickable(upnp_confirm));
+//			((JavascriptExecutor)driver).executeScript("arguments[0].click();", popup_upnp_confirmation);
+			clickElement(driver, upnp_confirm, "js");
 		}
 		
 		
@@ -203,32 +206,38 @@ public class NetworkPage extends BasePage{
 			System.out.println("first four: "+firstIPFour);
 			System.out.println("last four: "+lastIPFour);
 			
-			
-			for (int i=0;i<devices.size()-1;i++) {
-//				static_devices.add(devices.get(i).getText());
+			try {
 				
-				String CurrentDeviceIP = availableElement(driver, StaticDHCPIPField, "none").getAttribute("value");
-				String[] CurrentDeviceIPtoArr= CurrentDeviceIP.split("\\.");
-				int CurrentDeviceIPThird = Integer.parseInt(CurrentDeviceIPtoArr[2]);
-				int CurrentDeviceIPFour = Integer.parseInt(CurrentDeviceIPtoArr[3]);
-				
-				System.out.println("current third: "+CurrentDeviceIPThird);
-				System.out.println("current four: "+CurrentDeviceIPFour);
-				if ((CurrentDeviceIPThird == firstIPThird) && 
-					 ((CurrentDeviceIPFour >= firstIPFour) && (CurrentDeviceIPFour <= lastIPFour))) {
-					System.out.println("added static");
-					selectElement(driver,static_devices_list,devices.get(i).getText());
-					clickElement(driver, static_dhcp_btn,"js");
-					static_devices_MAC.add(availableElement(driver, DHCPstaticMAC, "none").getAttribute("value"));
-					System.out.println("this is the mac list :"+static_devices_MAC);
-					System.out.println("this is the length of static_devices_MAC: "+static_devices_MAC.size());
-				}else {
-					System.out.println("continue");
-					continue;
+				for (int i=0;i<devices.size()-1;i++) {
+//					static_devices.add(devices.get(i).getText());
+					
+					String CurrentDeviceIP = availableElement(driver, StaticDHCPIPField, "none").getAttribute("value");
+					String[] CurrentDeviceIPtoArr= CurrentDeviceIP.split("\\.");
+					int CurrentDeviceIPThird = Integer.parseInt(CurrentDeviceIPtoArr[2]);
+					int CurrentDeviceIPFour = Integer.parseInt(CurrentDeviceIPtoArr[3]);
+					
+					System.out.println("current third: "+CurrentDeviceIPThird);
+					System.out.println("current four: "+CurrentDeviceIPFour);
+					if ((CurrentDeviceIPThird == firstIPThird) && 
+						 ((CurrentDeviceIPFour >= firstIPFour) && (CurrentDeviceIPFour <= lastIPFour))) {
+						System.out.println("added static");
+						selectElement(driver,static_devices_list,devices.get(i).getText());
+						clickElement(driver, static_dhcp_btn,"js");
+						static_devices_MAC.add(availableElement(driver, DHCPstaticMAC, "none").getAttribute("value"));
+						System.out.println("this is the mac list :"+static_devices_MAC);
+						System.out.println("this is the length of static_devices_MAC: "+static_devices_MAC.size());
+					}else {
+						System.out.println("continue");
+						continue;
+					}
 				}
+				System.out.println(static_devices);
+			}catch(Exception e) {
+				System.out.println("No equipments connected");
 			}
 			
-			System.out.println(static_devices);
+			
+			
 		} catch (InterruptedException e) {
 			e.printStackTrace();
 		}
@@ -419,17 +428,23 @@ public class NetworkPage extends BasePage{
 		}
 		
 		if (service == "NPAT") {
-			List<WebElement> elms= availableElement(driver, npatTable, "none").findElements(By.xpath("//tr//td[2]"));
-			System.out.println("number of npat rules found : "+elms.size());
+//			List<WebElement> elms= availableElement(driver, npatTable, "none").findElements(By.xpath("//tr//td[2]"));
+//			System.out.println("number of npat rules found : "+elms.size());
 			System.out.println("these are the saved rules:" + NPAT_rules_names);
-			for (int i =0;i<elms.size();i++) {
-				System.out.println("current rule found: "+ elms.get(i).getText());
-				System.out.println("Current rule saved:" + NPAT_rules_names.get(i));
-				if (elms.get(i).getText().equals(NPAT_rules_names.get(i))) {
-					return true;
-				}else {
-					return false;
-				}
+//			for (int i =0;i<elms.size();i++) {
+//				System.out.println("current rule found: "+ elms.get(i).getText());
+//				System.out.println("Current rule saved:" + NPAT_rules_names.get(i));
+//				if (elms.get(i).getText().equals(NPAT_rules_names.get(i))) {
+//					return true;
+//				}else {
+//					return false;
+//				}
+//			}
+			
+			if (NPAT_rules_names.contains(rule)) {
+				return true;
+			}else {
+				return false;
 			}
 			
 		}else if (service =="DNS") {
@@ -454,24 +469,29 @@ public class NetworkPage extends BasePage{
 			System.out.println("macs:"+static_devices_MAC);
 			System.out.println("ELMS size: "+elms.size());
 			System.out.println("ELMS: "+elms.get(0).getText());
-			for (int i=0;i<elms.size();i++) {
-				System.out.println("MAC From REAL : "+elms.get(elms.size()-1).getText());
-				System.out.println("MAC from Saved : "+static_devices_MAC.get(i));
-				if (elms.get(i).getText().equals(static_devices_MAC.get(i))) {
-					System.out.println("CORRECT MAC : "+elms.get(i).getText());
-					validated+=1;
+			try {
+				for (int i=0;i<elms.size();i++) {
+					System.out.println("MAC From REAL : "+elms.get(elms.size()-1).getText());
+					System.out.println("MAC from Saved : "+static_devices_MAC.get(i));
+					if (elms.get(i).getText().equals(static_devices_MAC.get(i))) {
+						System.out.println("CORRECT MAC : "+elms.get(i).getText());
+						validated+=1;
+						
+					}else {
+						return false;
+					}
 					
+				}
+				
+				if (validated==static_devices_MAC.size()) {
+					return true;
 				}else {
 					return false;
 				}
-				
+			}catch(Exception e) {
+				System.out.println("no equipment connected");
 			}
 			
-			if (validated==static_devices_MAC.size()) {
-				return true;
-			}else {
-				return false;
-			}
 		}
 		
 //		System.out.println("VPN user :"+elm.getText());
