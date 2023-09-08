@@ -7,6 +7,8 @@ import java.io.IOException;
 import java.time.Duration;
 
 import org.apache.commons.io.FileUtils;
+import org.apache.logging.log4j.LogManager;
+import org.apache.logging.log4j.core.LoggerContext;
 import org.openqa.selenium.OutputType;
 import org.openqa.selenium.PageLoadStrategy;
 import org.openqa.selenium.TakesScreenshot;
@@ -43,20 +45,15 @@ public class BaseTests{
     
     
     
-//    
-//    @BeforeTest
-//    public void setUp(){
-//        WebDriverManager.chromedriver().setup();		
-//        ChromeOptions options = new ChromeOptions();
-//        options.addArguments("--remote-allow-origins=*");
-//		driver = new ChromeDriver(options);
-//		driver.manage().deleteAllCookies();
-//		driver.manage().timeouts().implicitlyWait(Duration.ofSeconds(10));
-//    }
-
     @BeforeSuite
 	public void loadConfig() {
     	System.out.println("inside before suite");
+    	
+    	LoggerContext context = (org.apache.logging.log4j.core.LoggerContext) LogManager.getContext(false);
+		File logfile = new File("src\\test\\resources\\configuration\\log4j2.xml");
+		context.setConfigLocation(logfile.toURI());
+		
+		
     	try {
 			ExtentManager.setExtent();
 		} catch (IOException e) {
@@ -65,15 +62,16 @@ public class BaseTests{
 		}
 	}
     
+    
     @BeforeClass
     public void goHome(){
     	WebDriverManager.chromedriver().setup();		
         ChromeOptions options = new ChromeOptions();
         options.addArguments("--remote-allow-origins=*");
-        options.setPageLoadStrategy(PageLoadStrategy.NORMAL);
+//        options.setPageLoadStrategy(PageLoadStrategy.NORMAL);
 		driver = new ChromeDriver(options);
-		driver.manage().deleteAllCookies();
-		driver.manage().timeouts().implicitlyWait(Duration.ofSeconds(10));
+//		driver.manage().deleteAllCookies();
+//		driver.manage().timeouts().implicitlyWait(Duration.ofSeconds(10));
 		ExtentManager.setDriver(driver);
         driver.get("http://192.168.1.1/");
         loginPage = new LoginPage(driver);
@@ -110,10 +108,7 @@ public class BaseTests{
 		
 	}
     
-//    @AfterClass
-//    public void tearDown(){
-//        driver.quit();
-//    }
+
 
     @AfterSuite
 	public void afterSuite() {

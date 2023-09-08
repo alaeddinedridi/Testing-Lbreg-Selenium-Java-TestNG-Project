@@ -61,6 +61,7 @@ public class WifiBandPage extends BasePage{
 		if (wifi == "guest") {
 			availableElement(driver,wifiGuestSSID,SSID);
 		}else if (wifi == "2G") {
+			System.out.println("going to put ssid for 2G");
 			availableElement(driver,wifiSSID,SSID);
 		}else if (wifi == "5G") {
 			availableElement(driver,wifiSSID,SSID);
@@ -210,7 +211,7 @@ public class WifiBandPage extends BasePage{
 	}
 	
 	public void save() {
-		clickElement(driver,save,"normal");
+		clickElement(driver,save,"js");
 	}
 	
 	public void goBack() {

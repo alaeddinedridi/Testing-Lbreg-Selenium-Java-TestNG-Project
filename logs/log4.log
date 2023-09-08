@@ -1,0 +1,12 @@
+15:29:19.752 [main] INFO  - =====================================testRemoteAccess TEST START=========================================
+15:29:22.893 [main] INFO  - Enable remote access
+15:29:26.031 [main] INFO  - Entering username : ALA
+15:29:26.252 [main] INFO  - Entering password : Test@1234
+15:29:26.388 [main] INFO  - Entering port : 10544
+15:29:26.499 [main] INFO  - Saving remote access config
+15:29:28.046 [main] INFO  - Saved remote access config
+15:29:28.046 [main] INFO  - Start asserting remote access config
+15:29:28.127 [main] INFO  - is remote access enabled ? true
+15:29:28.222 [main] INFO  - is remote access user: ALA equal to: ALA
+15:29:28.290 [main] INFO  - is remote access password: Test@1234 equal to: ********
+15:29:28.363 [main] INFO  - is remote access port: 10544 equal to: 10544

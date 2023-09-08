@@ -63,8 +63,11 @@ public class BasePage {
 		
 		
 		if (value!= "none") {
+			System.out.println("going to clear element");
 			elm.clear();
+			System.out.println("going to set new value");
 			elm.sendKeys(value);
+			System.out.println("new value is set");
 		}
 		
 		return elm;
