@@ -17,6 +17,7 @@ import org.testng.ITestResult;
 import org.testng.annotations.AfterClass;
 import org.testng.annotations.AfterMethod;
 import org.testng.annotations.AfterSuite;
+import org.testng.annotations.AfterTest;
 import org.testng.annotations.BeforeClass;
 import org.testng.annotations.BeforeSuite;
 import org.testng.annotations.BeforeTest;
@@ -73,7 +74,7 @@ public class BaseTests{
 		driver = new ChromeDriver(options);
 		driver.manage().deleteAllCookies();
 		driver.manage().timeouts().implicitlyWait(Duration.ofSeconds(10));
-		
+		ExtentManager.setDriver(driver);
         driver.get("http://192.168.1.1/");
         loginPage = new LoginPage(driver);
         loginPage.setPassword("test1234");
@@ -98,7 +99,15 @@ public class BaseTests{
     @AfterClass
 	public void tearDown() {
 		System.out.println("inside after method");
-		driver.quit();
+		try {
+			Thread.sleep(1000);
+			driver.quit();
+			Thread.sleep(1000);
+		} catch (InterruptedException e) {
+			// TODO Auto-generated catch block
+			e.printStackTrace();
+		}
+		
 	}
     
 //    @AfterClass
