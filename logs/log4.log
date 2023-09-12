@@ -10,3 +10,17 @@
 15:29:28.222 [main] INFO  - is remote access user: ALA equal to: ALA
 15:29:28.290 [main] INFO  - is remote access password: Test@1234 equal to: ********
 15:29:28.363 [main] INFO  - is remote access port: 10544 equal to: 10544
+09:25:56.306 [main] INFO  - =====================================testRemoteAccess TEST START=========================================
+09:25:58.855 [main] INFO  - Enable remote access
+09:26:02.143 [main] INFO  - Entering username : ALA
+09:26:02.362 [main] INFO  - Entering password : Test@1234
+09:26:02.510 [main] INFO  - Entering port : 10544
+09:26:02.626 [main] INFO  - Saving remote access config
+09:26:04.180 [main] INFO  - Saved remote access config
+09:26:04.180 [main] INFO  - Start asserting remote access config
+09:26:04.242 [main] INFO  - is remote access enabled ? true
+09:26:04.311 [main] INFO  - is remote access user: ALA equal to: ALA
+09:26:04.385 [main] INFO  - is remote access password: Test@1234 equal to: ********
+09:26:04.455 [main] INFO  - is remote access port: 10544 equal to: 10544
+09:28:24.356 [main] INFO  - =====================================testNomadeVPN TEST START=========================================
+09:28:58.205 [main] INFO  - =====================================testSite2SiteVPN TEST START=========================================

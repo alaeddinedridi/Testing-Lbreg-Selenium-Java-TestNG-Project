@@ -9,6 +9,7 @@ import base.BaseTests;
 import dataproviders.VPNDataProvider;
 import dataproviders.WifiDataProvider;
 import pages.LocalNetworkPage;
+import utils.Log;
 
 public class VPNTests extends BaseTests {
 	
@@ -18,21 +19,34 @@ public class VPNTests extends BaseTests {
 		System.out.println("from excel: "+username);
 		System.out.println("from excel: "+password);
 		
+		Log.startTestCase("testNomadeVPN");
+		
 		LocalNetworkPage localNetworkPage= favoritesPage.doubleNextPage();
 		vpnPage= localNetworkPage.clickVPNTile();
 		vpnPage.addUser();
+		Log.info("Entering username : "+username);
 		vpnPage.enterUsername(username);
+		Log.info("Entering password : "+password);
 		vpnPage.enterPassword(password);
+		Log.info("Confirming password : "+password);
 		vpnPage.enterConfirmPassword(password);
+		Log.info("Create nomade");
 		vpnPage.createNomade();
+		Log.info("Enable nomade status");
 		vpnPage.EnableNomadeStatus();
 		vpnPage.switchTab("site");
 		vpnPage.switchTab("nomade");
 		
+		Log.info("Start asserting nomade VPN config");
 		
 		SoftAssert softAssert = new SoftAssert();
+		Log.info("Does Nomade VPN user exist ? "+vpnPage.findUser(username));
         softAssert.assertTrue(vpnPage.findUser(username), "Nomade VPN user not found");
         softAssert.assertAll();
+        
+        Log.info("End of asserting Nomade VPN config");
+        
+        Log.endTestCase("testNomadeVPN");
 	}
 	
 	@Test(priority = 2,dataProvider = "siteVPN",dataProviderClass = VPNDataProvider.class)
@@ -42,6 +56,7 @@ public class VPNTests extends BaseTests {
 //		System.out.println("from excel: "+VPNData.get("RemoteSiteAddr"));
 //		System.out.println("from excel: "+VPNData.get("RemoteSiteNetworkAddr"));
 //		System.out.println("from excel: "+VPNData.get("RemoteEquipment"));
+		Log.startTestCase("testSite2SiteVPN");
 		
 		String siteName=VPNData.get("SiteName");
 		String RemoteSiteAddr=VPNData.get("RemoteSiteAddr");
@@ -64,6 +79,7 @@ public class VPNTests extends BaseTests {
 		softAssert.assertTrue(vpnPage.findUser(siteName), "VPN user not found");
 		softAssert.assertAll();
       
+		Log.endTestCase("testSite2SiteVPN");
 	}
 	
 }
