@@ -65,20 +65,30 @@ public class VPNTests extends BaseTests {
 		
 		vpnPage.switchTab("site");
 		vpnPage.addUser();
+		Log.info("Entering site name :"+siteName);
 		vpnPage.enterSiteName(siteName);
+		Log.info("Entering remote site address :"+RemoteSiteAddr);
 		vpnPage.enterRemoteAddress(RemoteSiteAddr);
+		Log.info("Entering remote site network address :"+RemoteSiteNetworkAddr);
 		vpnPage.enterRemoteNetworkIP(RemoteSiteNetworkAddr);
+		Log.info("Generating shared key");
 		vpnPage.generateSharedKey();
+		Log.info("Select remote equipment :"+RemoteEquipment);
 		vpnPage.selectRemoteEquipment(RemoteEquipment);
 		vpnPage.addSite();
+		Log.info("Created site");
 		
 		vpnPage.switchTab("nomade");
 		vpnPage.switchTab("site");
 		
+		Log.info("Start asserting vpn site config");
 		SoftAssert softAssert = new SoftAssert();
+		Log.info("Check if VPN site user was created");
 		softAssert.assertTrue(vpnPage.findUser(siteName), "VPN user not found");
 		softAssert.assertAll();
-      
+		Log.info("End of asserting vpn site config");
+		
+		
 		Log.endTestCase("testSite2SiteVPN");
 	}
 	
