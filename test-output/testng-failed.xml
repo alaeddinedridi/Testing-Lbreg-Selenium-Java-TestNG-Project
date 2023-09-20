@@ -1,49 +1,18 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
-<suite name="Failed suite [Suite]" guice-stage="DEVELOPMENT">
-  <listeners>
-    <listener class-name="utils.ExtentReportTestListener"/>
-  </listeners>
-  <test thread-count="5" name="Test_all(failed)">
+<suite name="Failed suite [Default suite]" guice-stage="DEVELOPMENT">
+  <test thread-count="5" name="Default test(failed)">
     <classes>
-      <class name="network.RemoteAccessTests">
+      <class name="wifi.WifiTests">
         <methods>
           <include name="goHome"/>
+          <include name="testWifi5G" invocation-numbers="0"/>
           <include name="loadConfig"/>
           <include name="afterSuite"/>
           <include name="tearDown"/>
-          <include name="testRemoteAccess" invocation-numbers="0"/>
+          <include name="testWifiGuest" invocation-numbers="0"/>
         </methods>
-      </class> <!-- network.RemoteAccessTests -->
-      <class name="network.VPNTests">
-        <methods>
-          <include name="goHome"/>
-          <include name="testNomadeVPN" invocation-numbers="0"/>
-          <include name="loadConfig"/>
-          <include name="afterSuite"/>
-          <include name="tearDown"/>
-          <include name="testSite2SiteVPN" invocation-numbers="0"/>
-        </methods>
-      </class> <!-- network.VPNTests -->
-      <class name="network.FirewallTests">
-        <methods>
-          <include name="goHome"/>
-          <include name="loadConfig"/>
-          <include name="testSecurityLevel"/>
-          <include name="afterSuite"/>
-          <include name="tearDown"/>
-          <include name="testAddRules" invocation-numbers="0 1"/>
-        </methods>
-      </class> <!-- network.FirewallTests -->
-      <class name="network.NetworkTests">
-        <methods>
-          <include name="goHome"/>
-          <include name="testStaticDHCP"/>
-          <include name="loadConfig"/>
-          <include name="afterSuite"/>
-          <include name="tearDown"/>
-        </methods>
-      </class> <!-- network.NetworkTests -->
+      </class> <!-- wifi.WifiTests -->
     </classes>
-  </test> <!-- Test_all(failed) -->
-</suite> <!-- Failed suite [Suite] -->
+  </test> <!-- Default test(failed) -->
+</suite> <!-- Failed suite [Default suite] -->

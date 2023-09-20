@@ -3,15 +3,16 @@
 <suite name="Failed suite [Default suite]" guice-stage="DEVELOPMENT">
   <test thread-count="5" name="Default test(failed)">
     <classes>
-      <class name="network.RemoteAccessTests">
+      <class name="wifi.WifiTests">
         <methods>
           <include name="goHome"/>
+          <include name="testWifi5G" invocation-numbers="0"/>
           <include name="loadConfig"/>
           <include name="afterSuite"/>
-          <include name="testRemoteAccess" invocation-numbers="0"/>
           <include name="tearDown"/>
+          <include name="testWifiGuest" invocation-numbers="0"/>
         </methods>
-      </class> <!-- network.RemoteAccessTests -->
+      </class> <!-- wifi.WifiTests -->
     </classes>
   </test> <!-- Default test(failed) -->
 </suite> <!-- Failed suite [Default suite] -->

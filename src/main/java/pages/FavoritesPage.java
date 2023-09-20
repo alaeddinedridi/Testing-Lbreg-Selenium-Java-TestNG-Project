@@ -31,7 +31,13 @@ public class FavoritesPage extends BasePage{
 	
 	
 	public WifiPage clickOnWifiTile() {
-		clickElement(driver, wifiTile, "normal");
+		try {
+			Thread.sleep(2000);
+			clickElement(driver, wifiTile, "normal");
+		}catch(Exception e) {
+			System.out.println(e);
+		}
+		
 		return new WifiPage(driver);
 	}
 	

@@ -6,11 +6,13 @@
   
   <dependencies>
 
-        <dependency>
+        <!-- https://mvnrepository.com/artifact/org.seleniumhq.selenium/selenium-java -->
+		<dependency>
 		    <groupId>org.seleniumhq.selenium</groupId>
 		    <artifactId>selenium-java</artifactId>
-		    <version>4.11.0</version>
+		    <version>4.12.1</version>
 		</dependency>
+
 		<!-- https://mvnrepository.com/artifact/org.seleniumhq.selenium/selenium-devtools-v110 -->
 		
 		
@@ -49,21 +51,24 @@
 		</dependency>
 
 		<!-- https://mvnrepository.com/artifact/org.testng/testng -->
+		<!-- https://mvnrepository.com/artifact/org.testng/testng -->
 		<dependency>
 		    <groupId>org.testng</groupId>
 		    <artifactId>testng</artifactId>
 		    <version>7.7.1</version>
-		   
+	
 		</dependency>
 
 
 		
 		<!-- https://mvnrepository.com/artifact/io.github.bonigarcia/webdrivermanager -->
+		
 		<dependency>
 		    <groupId>io.github.bonigarcia</groupId>
 		    <artifactId>webdrivermanager</artifactId>
-		    <version>5.5.2</version>
+		    <version>5.5.3</version>
 		</dependency>
+
 
 
 
@@ -97,6 +102,7 @@
 			
 			<!-- comment this if you are not going to use jenkins -->
 			
+			<!--
 			<plugin>
 				<groupId>org.apache.maven.plugins</groupId>
 				<artifactId>maven-surefire-plugin</artifactId>
@@ -109,7 +115,7 @@
 						<appURL>${url}</appURL>
 					</systemPropertyVariables>
 				</configuration>
-			</plugin> 
+			</plugin> -->
 		</plugins>  
 
 	</build>

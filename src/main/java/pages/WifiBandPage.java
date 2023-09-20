@@ -6,6 +6,7 @@ import org.openqa.selenium.By;
 import org.openqa.selenium.JavascriptExecutor;
 import org.openqa.selenium.WebDriver;
 import org.openqa.selenium.WebElement;
+import org.openqa.selenium.interactions.Actions;
 import org.openqa.selenium.support.ui.ExpectedConditions;
 import org.openqa.selenium.support.ui.Select;
 import org.openqa.selenium.support.ui.WebDriverWait;
@@ -14,6 +15,7 @@ import base.BasePage;
 
 public class WifiBandPage extends BasePage{
 	private WebDriver driver;
+//	private By wifiSSID = By.xpath("//*[@id=\"wifi_private_ssid\"]");
 	private By wifiSSID = By.id("wifi_private_ssid");
 	private By wifiGuestSSID = By.id("wifi_guest_ssid"); 
 	private By wifiGuestDuration = By.id("wifi_guest_duration");
@@ -58,12 +60,12 @@ public class WifiBandPage extends BasePage{
 	}
 	
 	public void setWifiSSID(String SSID,String wifi) {
-		if (wifi == "guest") {
+		if (wifi.equals("guest")) {
 			availableElement(driver,wifiGuestSSID,SSID);
-		}else if (wifi == "2G") {
-			System.out.println("going to put ssid for 2G");
+		}else if (wifi.equals("2G")) {
 			availableElement(driver,wifiSSID,SSID);
-		}else if (wifi == "5G") {
+				
+		}else if (wifi.equals("5G")) {
 			availableElement(driver,wifiSSID,SSID);
 		}
 		
@@ -75,7 +77,7 @@ public class WifiBandPage extends BasePage{
 	}
 	
 	public String getWifiSSID(String wifi) {
-		if (wifi == "guest") {
+		if (wifi.equals("guest")) {
 			WifiSSIDElement = availableElement(driver,wifiGuestSSID,"none");
 		}else {
 			WifiSSIDElement = availableElement(driver,wifiSSID,"none");
@@ -85,18 +87,18 @@ public class WifiBandPage extends BasePage{
 	}
 	
 	public void setWifiPassword(String password,String wifi) {
-		if (wifi == "guest") {
+		if (wifi.equals("guest")) {
 			this.WifiPasswordElement= availableElement(driver,wifiGuestPassword,password);
-		}else if (wifi == "2G") {
+		}else if (wifi.equals("2G")) {
 			this.WifiPasswordElement = availableElement(driver,wifiPassword,password);
-		}else if (wifi == "5G") {
+		}else if (wifi.equals("5G")) {
 			this.WifiPasswordElement = availableElement(driver,wifiPassword,password);
 		}
 		
 	}
 	
 	public String getWifiPassword(String wifi) {
-		if (wifi == "guest") {
+		if (wifi.equals("guest")) {
 			WifiPasswordElement = availableElement(driver,wifiGuestPassword,"none");
 		}else {
 			WifiPasswordElement = availableElement(driver,wifiPassword,"none");
@@ -115,13 +117,13 @@ public class WifiBandPage extends BasePage{
 	
 	public void setSecurityType(String option,String wifi) {
 		
-		if (wifi == "guest") {
+		if (wifi.equals("guest")) {
 			selectElement(driver,guestsecurityType,option);
 			
-		}else if (wifi == "2G") {
+		}else if (wifi.equals("2G")) {
 			selectElement(driver,securityType,option);
 		
-		}else if (wifi == "5G") {
+		}else if (wifi.equals("5G")) {
 			selectElement(driver,securityType,option);
 		
 		}
@@ -143,11 +145,11 @@ public class WifiBandPage extends BasePage{
 	
 	public String getSecurityType(String wifi) {
 		
-		if (wifi == "guest") {
+		if (wifi.equals("guest")) {
 			WifiSecTypeElement = availableElement(driver,guestsecurityType,"none");
-		}else if (wifi == "2G") {
+		}else if (wifi.equals("2G")) {
 			WifiSecTypeElement = availableElement(driver,securityType,"none");
-		}else if (wifi == "5G") {
+		}else if (wifi.equals("5G")) {
 			WifiSecTypeElement = availableElement(driver,securityType,"none");
 		}
 		return WifiSecTypeElement.getAttribute("value");

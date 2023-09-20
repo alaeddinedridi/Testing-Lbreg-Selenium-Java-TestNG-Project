@@ -24,3 +24,314 @@
 09:26:04.455 [main] INFO  - is remote access port: 10544 equal to: 10544
 09:28:24.356 [main] INFO  - =====================================testNomadeVPN TEST START=========================================
 09:28:58.205 [main] INFO  - =====================================testSite2SiteVPN TEST START=========================================
+16:50:03.950 [main] INFO  - =====================================testWifi24G TEST START=========================================
+17:00:14.683 [main] INFO  - =====================================testWifi24G TEST START=========================================
+17:00:33.899 [main] INFO  - =====================================testWifi24G TEST START=========================================
+17:00:37.243 [main] INFO  - Entering SSID : Safran-ALA-2
+17:00:37.243 [main] INFO  - Entering password : dridi@123456789
+17:00:37.243 [main] INFO  - set seperate bands
+17:00:39.552 [main] INFO  - click on advanced params
+17:00:39.599 [main] INFO  - set Security type : wpa2p
+17:00:39.599 [main] INFO  - Set channel : 6
+17:00:39.672 [main] INFO  - Set standard mode : bgn
+17:00:39.732 [main] INFO  - Set WPS : pushbutton
+17:00:39.811 [main] INFO  - Saving 2G wifi config
+17:00:59.777 [main] INFO  - Go back to 2G page
+17:02:35.006 [main] INFO  - =====================================testWifi24G TEST START=========================================
+17:02:43.149 [main] INFO  - Entering SSID : Safran-ALA-2
+17:02:43.149 [main] INFO  - Entering password : dridi@123456789
+17:02:43.149 [main] INFO  - set seperate bands
+17:02:45.913 [main] INFO  - click on advanced params
+17:02:45.960 [main] INFO  - set Security type : wpa2p
+17:02:45.960 [main] INFO  - Set channel : 6
+17:02:46.037 [main] INFO  - Set standard mode : bgn
+17:02:46.111 [main] INFO  - Set WPS : pushbutton
+17:02:46.205 [main] INFO  - Saving 2G wifi config
+17:07:20.150 [main] INFO  - =====================================testWifi24G TEST START=========================================
+17:07:36.421 [main] INFO  - =====================================testWifi24G TEST START=========================================
+17:07:53.765 [main] INFO  - =====================================testWifi24G TEST START=========================================
+17:07:57.444 [main] INFO  - Entering SSID : Safran-ALA-2
+17:07:57.444 [main] INFO  - Entering password : dridi@123456789
+17:07:57.445 [main] INFO  - set seperate bands
+17:07:59.713 [main] INFO  - click on advanced params
+17:07:59.764 [main] INFO  - set Security type : wpa2p
+17:07:59.764 [main] INFO  - Set channel : 6
+17:07:59.841 [main] INFO  - Set standard mode : bgn
+17:07:59.907 [main] INFO  - Set WPS : pushbutton
+17:07:59.993 [main] INFO  - Saving 2G wifi config
+17:08:02.318 [main] INFO  - Go back to 2G page
+17:08:15.458 [main] INFO  - Open advanced params
+17:08:17.579 [main] INFO  - Start asserting
+17:08:17.634 [main] INFO  - Assert Livebox-24F0 equals to Safran-ALA-2
+17:08:17.715 [main] INFO  - Assert 2hJYUC4CR4ntwVxHLyfdf equals to dridi@123456789
+17:09:21.974 [main] INFO  - =====================================testWifi24G TEST START=========================================
+17:09:38.926 [main] INFO  - =====================================testWifi24G TEST START=========================================
+17:09:42.657 [main] INFO  - Entering SSID : Safran-ALA-2
+17:09:42.657 [main] INFO  - Entering password : dridi@123456789
+17:09:42.658 [main] INFO  - set seperate bands
+17:09:44.929 [main] INFO  - click on advanced params
+17:09:44.981 [main] INFO  - set Security type : wpa2p
+17:09:44.981 [main] INFO  - Set channel : 6
+17:09:45.060 [main] INFO  - Set standard mode : bgn
+17:09:45.127 [main] INFO  - Set WPS : pushbutton
+17:09:45.216 [main] INFO  - Saving 2G wifi config
+17:09:48.059 [main] INFO  - Go back to 2G page
+17:10:01.292 [main] INFO  - Open advanced params
+17:10:03.441 [main] INFO  - Start asserting
+17:10:03.494 [main] INFO  - Assert Livebox-24F0f equals to Safran-ALA-2
+17:10:03.574 [main] INFO  - Assert 2hJYUC4CR4ntwVxHLyfdf equals to dridi@123456789
+17:13:46.525 [main] INFO  - =====================================testWifi24G TEST START=========================================
+17:14:44.715 [main] INFO  - =====================================testWifi24G TEST START=========================================
+17:16:29.601 [main] INFO  - =====================================testWifi24G TEST START=========================================
+17:19:27.262 [main] INFO  - =====================================testWifi24G TEST START=========================================
+17:31:30.097 [main] INFO  - =====================================testWifi24G TEST START=========================================
+17:32:02.040 [main] INFO  - =====================================testWifi24G TEST START=========================================
+17:32:05.834 [main] INFO  - Entering SSID : Safran-ALA-2
+17:32:05.834 [main] INFO  - Entering password : dridi@123456789
+17:32:05.834 [main] INFO  - set seperate bands
+17:32:09.036 [main] INFO  - click on advanced params
+17:32:09.084 [main] INFO  - set Security type : wpa2p
+17:32:09.084 [main] INFO  - Set channel : 6
+17:32:09.166 [main] INFO  - Set standard mode : bgn
+17:32:09.230 [main] INFO  - Set WPS : pushbutton
+17:32:09.333 [main] INFO  - Saving 2G wifi config
+17:32:30.541 [main] INFO  - Go back to 2G page
+17:32:43.709 [main] INFO  - Open advanced params
+17:32:46.402 [main] INFO  - Start asserting
+17:32:46.449 [main] INFO  - Assert Livebox-24F0d equals to Safran-ALA-2
+17:32:46.528 [main] INFO  - Assert 2hJYUC4CR4ntwVxHLyfdf equals to dridi@123456789
+17:32:46.596 [main] INFO  - Assert 6 equals to 6
+17:32:46.661 [main] INFO  - Assert bgn equals to bgn
+17:32:46.721 [main] INFO  - Assert pushbutton equals to pushbutton
+08:51:27.090 [main] INFO  - =====================================testWifi24G TEST START=========================================
+14:16:21.521 [main] INFO  - =====================================testWifi24G TEST START=========================================
+14:17:08.361 [main] INFO  - =====================================testWifi24G TEST START=========================================
+14:17:39.272 [main] INFO  - =====================================testWifi24G TEST START=========================================
+14:17:50.635 [main] INFO  - Entering SSID : Safran-ALA-2
+14:17:50.635 [main] INFO  - Entering password : dridi@123456789
+14:17:50.636 [main] INFO  - set seperate bands
+14:17:53.428 [main] INFO  - click on advanced params
+14:17:53.474 [main] INFO  - set Security type : wpa2p
+14:17:53.474 [main] INFO  - Set channel : 6
+14:17:53.568 [main] INFO  - Set standard mode : bgn
+14:17:53.636 [main] INFO  - Set WPS : pushbutton
+14:17:53.715 [main] INFO  - Saving 2G wifi config
+14:17:53.755 [main] INFO  - Go back to 2G page
+14:18:07.023 [main] INFO  - Open advanced params
+14:18:08.682 [main] INFO  - Start asserting
+14:18:08.757 [main] INFO  - Assert Livebox-168A equals to Safran-ALA-2
+14:18:08.870 [main] INFO  - Assert v2Xy7a76uUyw2dPfyu equals to dridi@123456789
+14:18:08.938 [main] INFO  - Assert 6 equals to 6
+14:18:09.007 [main] INFO  - Assert bgn equals to bgn
+14:18:09.080 [main] INFO  - Assert pushbutton equals to pushbutton
+14:26:52.871 [main] INFO  - =====================================testWifi24G TEST START=========================================
+14:27:40.715 [main] INFO  - =====================================testWifi24G TEST START=========================================
+14:28:12.575 [main] INFO  - =====================================testWifi24G TEST START=========================================
+14:28:24.145 [main] INFO  - Entering SSID : Safran-ALA-2
+14:28:24.145 [main] INFO  - Entering password : dridi@123456789
+14:28:24.145 [main] INFO  - set seperate bands
+14:28:26.878 [main] INFO  - click on advanced params
+14:28:26.924 [main] INFO  - set Security type : wpa2p
+14:28:26.924 [main] INFO  - Set channel : 6
+14:28:26.993 [main] INFO  - Set standard mode : bgn
+14:28:27.054 [main] INFO  - Set WPS : pushbutton
+14:28:27.137 [main] INFO  - Saving 2G wifi config
+14:34:23.095 [main] INFO  - =====================================testWifi24G TEST START=========================================
+14:34:34.415 [main] INFO  - Entering SSID : Safran-ALA-2
+14:34:34.415 [main] INFO  - Entering password : dridi@123456789
+14:34:34.415 [main] INFO  - set seperate bands
+14:34:37.105 [main] INFO  - click on advanced params
+14:34:37.151 [main] INFO  - set Security type : wpa2p
+14:34:37.152 [main] INFO  - Set channel : 6
+14:34:37.220 [main] INFO  - Set standard mode : bgn
+14:34:37.287 [main] INFO  - Set WPS : pushbutton
+14:34:37.383 [main] INFO  - Saving 2G wifi config
+14:44:05.803 [main] INFO  - =====================================testWifi24G TEST START=========================================
+14:44:16.541 [main] INFO  - Entering SSID : Safran-ALA-2
+14:44:16.541 [main] INFO  - Entering password : dridi@123456789
+14:44:16.541 [main] INFO  - set seperate bands
+14:44:19.248 [main] INFO  - click on advanced params
+14:44:19.294 [main] INFO  - set Security type : wpa2p
+14:44:19.294 [main] INFO  - Set channel : 6
+14:44:19.358 [main] INFO  - Set standard mode : bgn
+14:44:19.417 [main] INFO  - Set WPS : pushbutton
+14:44:19.495 [main] INFO  - Saving 2G wifi config
+14:52:27.669 [main] INFO  - =====================================testWifi24G TEST START=========================================
+14:52:38.611 [main] INFO  - Entering SSID : Safran-ALA-2
+14:52:38.611 [main] INFO  - Entering password : dridi@123456789
+14:52:38.611 [main] INFO  - set seperate bands
+14:52:41.336 [main] INFO  - click on advanced params
+14:52:41.379 [main] INFO  - set Security type : wpa2p
+14:52:41.379 [main] INFO  - Set channel : 6
+14:52:41.444 [main] INFO  - Set standard mode : bgn
+14:52:41.500 [main] INFO  - Set WPS : pushbutton
+14:52:41.574 [main] INFO  - Saving 2G wifi config
+15:06:07.054 [main] INFO  - =====================================testWifi24G TEST START=========================================
+15:06:18.007 [main] INFO  - Entering SSID : Safran-ALA-2
+15:30:43.751 [main] INFO  - =====================================testWifi24G TEST START=========================================
+16:59:26.092 [main] INFO  - =====================================testWifi24G TEST START=========================================
+16:59:45.065 [main] INFO  - =====================================testWifi24G TEST START=========================================
+17:00:34.681 [main] INFO  - =====================================testWifi24G TEST START=========================================
+09:33:09.974 [main] INFO  - =====================================testWifi24G TEST START=========================================
+09:33:55.570 [main] INFO  - =====================================testWifi24G TEST START=========================================
+09:34:02.381 [main] INFO  - Entering SSID : Safran-ALA-24G
+09:34:05.364 [main] INFO  - Entering password : dridi@1234
+09:34:05.364 [main] INFO  - set seperate bands
+09:34:05.631 [main] INFO  - click on advanced params
+09:34:05.679 [main] INFO  - set Security type : wpa2p
+09:34:05.679 [main] INFO  - Set channel : 6
+09:34:05.773 [main] INFO  - Set standard mode : bgn
+09:34:05.864 [main] INFO  - Set WPS : pushbutton
+09:34:05.960 [main] INFO  - Saving 2G wifi config
+09:34:06.005 [main] INFO  - Go back to 2G page
+09:40:07.501 [main] INFO  - =====================================testWifi24G TEST START=========================================
+09:40:43.070 [main] INFO  - =====================================testWifi24G TEST START=========================================
+09:40:48.182 [main] INFO  - Entering SSID : Safran-ALA-24G
+09:40:50.680 [main] INFO  - Entering password : dridi@1234
+09:40:50.978 [main] INFO  - set seperate bands
+09:40:51.090 [main] INFO  - click on advanced params
+09:40:51.140 [main] INFO  - set Security type : wpa2p
+09:40:51.244 [main] INFO  - Set channel : 6
+09:40:51.318 [main] INFO  - Set standard mode : bgn
+09:40:51.386 [main] INFO  - Set WPS : pushbutton
+09:40:51.476 [main] INFO  - Saving 2G wifi config
+09:40:51.524 [main] INFO  - Go back to 2G page
+09:41:04.192 [main] INFO  - Open advanced params
+09:41:06.343 [main] INFO  - Start asserting
+09:41:06.389 [main] INFO  - Assert Safran-ALA-24G equals to Safran-ALA-24G
+09:41:06.466 [main] INFO  - Assert dridi@1234 equals to dridi@1234
+09:41:06.537 [main] INFO  - Assert 6 equals to 6
+09:41:06.607 [main] INFO  - Assert bgn equals to bgn
+09:41:06.676 [main] INFO  - Assert pushbutton equals to pushbutton
+09:41:06.710 [main] INFO  - End of assertion
+09:46:23.785 [main] INFO  - =====================================testWifi24G TEST START=========================================
+09:46:28.827 [main] INFO  - Entering SSID : Safran-ALA-2u4G
+09:46:31.281 [main] INFO  - Entering password : dridi@12346
+09:46:31.578 [main] INFO  - set seperate bands
+09:46:31.674 [main] INFO  - click on advanced params
+09:46:31.724 [main] INFO  - set Security type : wpa2p
+09:46:31.829 [main] INFO  - Set channel : 6
+09:46:31.904 [main] INFO  - Set standard mode : bgn
+09:46:31.968 [main] INFO  - Set WPS : pushbutton
+09:46:32.060 [main] INFO  - Saving 2G wifi config
+09:46:32.106 [main] INFO  - Go back to 2G page
+10:07:50.374 [main] INFO  - =====================================testWifi24G TEST START=========================================
+10:07:57.603 [main] INFO  - Entering SSID : Safran-ALA-2u4Gi
+10:08:00.047 [main] INFO  - Entering password : dridi@123466
+10:08:00.348 [main] INFO  - set seperate bands
+10:08:00.452 [main] INFO  - click on advanced params
+10:08:00.500 [main] INFO  - set Security type : wpa2p
+10:08:00.592 [main] INFO  - Set channel : 6
+10:08:00.656 [main] INFO  - Set standard mode : bgn
+10:08:00.720 [main] INFO  - Set WPS : pushbutton
+10:08:00.813 [main] INFO  - Saving 2G wifi config
+10:08:00.861 [main] INFO  - Go back to 2G page
+10:08:13.615 [main] INFO  - Open advanced params
+10:08:15.733 [main] INFO  - Start asserting
+10:08:15.782 [main] INFO  - Assert Safran-ALA-2u4Gi equals to Safran-ALA-2u4Gi
+10:08:15.857 [main] INFO  - Assert dridi@123466 equals to dridi@123466
+10:08:15.928 [main] INFO  - Assert wpa2p equals to wpa2p
+10:08:15.996 [main] INFO  - Assert 6 equals to 6
+10:08:16.058 [main] INFO  - Assert bgn equals to bgn
+10:08:16.123 [main] INFO  - Assert pushbutton equals to pushbutton
+10:08:16.153 [main] INFO  - End of assertion
+10:12:38.506 [main] INFO  - =====================================testWifi24G TEST START=========================================
+10:12:44.680 [main] INFO  - Entering SSID : Safran-ALA-2u4Gi
+10:12:47.120 [main] INFO  - Entering password : dridi@123466
+10:12:47.413 [main] INFO  - set seperate bands
+10:12:47.517 [main] INFO  - click on advanced params
+10:12:47.558 [main] INFO  - set Security type : wpa2p
+10:12:47.644 [main] INFO  - Set channel : 6
+10:12:47.705 [main] INFO  - Set standard mode : bgn
+10:12:47.765 [main] INFO  - Set WPS : pushbutton
+10:12:47.848 [main] INFO  - Saving 2G wifi config
+10:12:47.889 [main] INFO  - Go back to 2G page
+10:12:50.137 [main] INFO  - Open advanced params
+10:12:52.301 [main] INFO  - Start asserting
+10:12:52.344 [main] INFO  - Assert Safran-ALA-2u4Gi equals to Safran-ALA-2u4Gi
+10:12:52.421 [main] INFO  - Assert dridi@123466 equals to dridi@123466
+10:12:52.488 [main] INFO  - Assert wpa2p equals to wpa2p
+10:12:52.556 [main] INFO  - Assert 6 equals to 6
+10:12:52.628 [main] INFO  - Assert bgn equals to bgn
+10:12:52.696 [main] INFO  - Assert pushbutton equals to pushbutton
+10:12:52.731 [main] INFO  - End of assertion
+10:16:10.227 [main] INFO  - =====================================testWifi24G TEST START=========================================
+10:16:16.377 [main] INFO  - Entering SSID : Safran-ALA-2u4Gi
+10:16:19.339 [main] INFO  - Entering password : dridi@123466
+10:16:19.623 [main] INFO  - set seperate bands
+10:16:19.733 [main] INFO  - click on advanced params
+10:16:19.780 [main] INFO  - set Security type : wpa2p
+10:16:19.882 [main] INFO  - Set channel : 6
+10:16:19.955 [main] INFO  - Set standard mode : bgn
+10:16:20.020 [main] INFO  - Set WPS : pushbutton
+10:16:20.107 [main] INFO  - Saving 2G wifi config
+10:16:20.145 [main] INFO  - Go back to 2G page
+10:16:22.371 [main] INFO  - Open advanced params
+10:16:24.534 [main] INFO  - Start asserting
+10:16:24.580 [main] INFO  - Assert Safran-ALA-2u4Gi equals to Safran-ALA-2u4Gi
+10:16:24.658 [main] INFO  - Assert dridi@123466 equals to dridi@123466
+10:16:24.732 [main] INFO  - Assert wpa2p equals to wpa2p
+10:16:24.794 [main] INFO  - Assert 6 equals to 6
+10:16:24.861 [main] INFO  - Assert bgn equals to bgn
+10:16:24.921 [main] INFO  - Assert pushbutton equals to pushbutton
+10:16:24.954 [main] INFO  - End of assertion
+10:16:40.084 [main] INFO  - =====================================testWifi24G TEST START=========================================
+10:16:45.201 [main] INFO  - Entering SSID : Safran-ALA-2u4Gi
+10:16:47.644 [main] INFO  - Entering password : dridi@123466
+10:16:47.941 [main] INFO  - set seperate bands
+10:16:48.045 [main] INFO  - click on advanced params
+10:16:48.089 [main] INFO  - set Security type : wpa2p
+10:16:48.187 [main] INFO  - Set channel : 6
+10:16:48.252 [main] INFO  - Set standard mode : bgn
+10:16:48.317 [main] INFO  - Set WPS : pushbutton
+10:16:48.410 [main] INFO  - Saving 2G wifi config
+10:16:48.456 [main] INFO  - Go back to 2G page
+10:16:50.705 [main] INFO  - Open advanced params
+10:16:52.871 [main] INFO  - Start asserting
+10:16:52.929 [main] INFO  - Assert Safran-ALA-2u4Gi equals to Safran-ALA-2u4Gi
+10:16:53.010 [main] INFO  - Assert dridi@123466 equals to dridi@123466
+10:16:53.081 [main] INFO  - Assert wpa2p equals to wpa2p
+10:16:53.144 [main] INFO  - Assert 6 equals to 6
+10:16:53.210 [main] INFO  - Assert bgn equals to bgn
+10:16:53.283 [main] INFO  - Assert pushbutton equals to pushbutton
+10:16:53.318 [main] INFO  - End of assertion
+10:17:49.058 [main] INFO  - =====================================testWifi24G TEST START=========================================
+10:17:54.150 [main] INFO  - Entering SSID : Safran-ALA-2u4Gi
+10:17:56.596 [main] INFO  - Entering password : dridi@123466
+10:17:56.893 [main] INFO  - set seperate bands
+10:17:56.995 [main] INFO  - click on advanced params
+10:17:57.042 [main] INFO  - set Security type : wpa2p
+10:17:57.140 [main] INFO  - Set channel : 6
+10:17:57.204 [main] INFO  - Set standard mode : bgn
+10:17:57.269 [main] INFO  - Set WPS : pushbutton
+10:17:57.356 [main] INFO  - Saving 2G wifi config
+10:17:57.401 [main] INFO  - Go back to 2G page
+10:17:59.645 [main] INFO  - Open advanced params
+10:18:01.852 [main] INFO  - Start asserting
+10:18:01.899 [main] INFO  - Assert Safran-ALA-2u4Gi equals to Safran-ALA-2u4Gi
+10:18:01.980 [main] INFO  - Assert dridi@123466 equals to dridi@123466
+10:18:02.049 [main] INFO  - Assert wpa2p equals to wpa2p
+10:18:02.117 [main] INFO  - Assert 6 equals to 6
+10:18:02.183 [main] INFO  - Assert bgn equals to bgn
+10:18:02.251 [main] INFO  - Assert pushbutton equals to pushbutton
+10:18:02.286 [main] INFO  - End of assertion
+10:23:29.567 [main] INFO  - =====================================testWifi24G TEST START=========================================
+10:23:35.723 [main] INFO  - Entering SSID : Safran-ALA-2u4Gi
+10:23:38.188 [main] INFO  - Entering password : dridi@123466
+10:23:38.485 [main] INFO  - set seperate bands
+10:23:38.596 [main] INFO  - click on advanced params
+10:23:38.641 [main] INFO  - set Security type : wpa2p
+10:23:38.734 [main] INFO  - Set channel : 6
+10:23:38.807 [main] INFO  - Set standard mode : bgn
+10:23:38.871 [main] INFO  - Set WPS : pushbutton
+10:23:38.964 [main] INFO  - Saving 2G wifi config
+10:23:39.003 [main] INFO  - Go back to 2G page
+10:23:41.218 [main] INFO  - Open advanced params
+10:23:43.378 [main] INFO  - Start asserting
+10:23:43.425 [main] INFO  - Assert Safran-ALA-2u4Gi equals to Safran-ALA-2u4Gi
+10:23:43.502 [main] INFO  - Assert dridi@123466 equals to dridi@123466
+10:23:43.571 [main] INFO  - Assert wpa2p equals to wpa2p
+10:23:43.641 [main] INFO  - Assert 6 equals to 6
+10:23:43.707 [main] INFO  - Assert bgn equals to bgn
+10:23:43.774 [main] INFO  - Assert pushbutton equals to pushbutton
+10:23:43.806 [main] INFO  - End of assertion

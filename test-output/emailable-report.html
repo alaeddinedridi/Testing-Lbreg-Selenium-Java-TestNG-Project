@@ -8,78 +8,12 @@
 <body>
 <table>
 <tr><th>Test</th><th># Passed</th><th># Skipped</th><th># Retried</th><th># Failed</th><th>Time (ms)</th><th>Included Groups</th><th>Excluded Groups</th></tr>
-<tr><th colspan="8">Suite</th></tr>
-<tr><td><a href="#t0">Test_all</a></td><td class="num">10</td><td class="num">0</td><td class="num">0</td><td class="num attn">6</td><td class="num">400 196</td><td></td><td></td></tr>
+<tr><th colspan="8">Default suite</th></tr>
+<tr><td><a href="#t0">Default test</a></td><td class="num">2</td><td class="num">0</td><td class="num">0</td><td class="num">0</td><td class="num">39 694</td><td></td><td></td></tr>
 </table>
-<table id='summary'><thead><tr><th>Class</th><th>Method</th><th>Start</th><th>Time (ms)</th></tr></thead><tbody><tr><th colspan="4">Suite</th></tr></tbody><tbody id="t0"><tr><th colspan="4">Test_all &#8212; failed</th></tr><tr class="failedeven"><td rowspan="2">network.FirewallTests</td><td><a href="#m0">testAddRules</a></td><td rowspan="2">1694507219929</td><td rowspan="2">33424</td></tr><tr class="failedeven"><td><a href="#m1">testAddRules</a></td></tr><tr class="failedodd"><td rowspan="1">network.NetworkTests</td><td><a href="#m2">testStaticDHCP</a></td><td rowspan="1">1694507354456</td><td rowspan="1">21644</td></tr><tr class="failedeven"><td rowspan="1">network.RemoteAccessTests</td><td><a href="#m3">testRemoteAccess</a></td><td rowspan="1">1694507156226</td><td rowspan="1">8262</td></tr><tr class="failedodd"><td rowspan="2">network.VPNTests</td><td><a href="#m4">testNomadeVPN</a></td><td rowspan="1">1694507304349</td><td rowspan="1">33620</td></tr><tr class="failedodd"><td><a href="#m5">testSite2SiteVPN</a></td><td rowspan="1">1694507338202</td><td rowspan="1">37</td></tr><tr><th colspan="4">Test_all &#8212; passed</th></tr><tr class="passedeven"><td rowspan="1">network.DHCPTests</td><td><a href="#m6">testDHCPConfig</a></td><td rowspan="1">1694507268434</td><td rowspan="1">22941</td></tr><tr class="passedodd"><td rowspan="1">network.FirewallTests</td><td><a href="#m7">testSecurityLevel</a></td><td rowspan="1">1694507175052</td><td rowspan="1">11174</td></tr><tr class="passedeven"><td rowspan="8">network.NetworkTests</td><td><a href="#m8">testDMZ</a></td><td rowspan="1">1694507489120</td><td rowspan="1">19411</td></tr><tr class="passedeven"><td><a href="#m9">testDNSConfig</a></td><td rowspan="1">1694507508533</td><td rowspan="1">19590</td></tr><tr class="passedeven"><td><a href="#m10">testDynDNSConfig</a></td><td rowspan="1">1694507469327</td><td rowspan="1">19750</td></tr><tr class="passedeven"><td><a href="#m11">testNATPATConfig</a></td><td rowspan="3">1694507398627</td><td rowspan="3">21833</td></tr><tr class="passedeven"><td><a href="#m12">testNATPATConfig</a></td></tr><tr class="passedeven"><td><a href="#m13">testNATPATConfig</a></td></tr><tr class="passedeven"><td><a href="#m14">testNTP</a></td><td rowspan="1">1694507442403</td><td rowspan="1">21642</td></tr><tr class="passedeven"><td><a href="#m15">testUpnp</a></td><td rowspan="1">1694507464046</td><td rowspan="1">5223</td></tr></tbody>
+<table id='summary'><thead><tr><th>Class</th><th>Method</th><th>Start</th><th>Time (ms)</th></tr></thead><tbody><tr><th colspan="4">Default suite</th></tr></tbody><tbody id="t0"><tr><th colspan="4">Default test &#8212; passed</th></tr><tr class="passedeven"><td rowspan="2">wifi.WifiTests</td><td><a href="#m0">testWifi24G</a></td><td rowspan="1">1695201809558</td><td rowspan="1">14249</td></tr><tr class="passedeven"><td><a href="#m1">testWifi5G</a></td><td rowspan="1">1695201823894</td><td rowspan="1">16580</td></tr></tbody>
 </table>
-<h2>Test_all</h2><h3 id="m0">network.FirewallTests#testAddRules</h3><table class="result"><tr class="param"><th>Parameter #1</th></tr><tr class="param stripe"><td>{srcAddr=192.168.1.15, Action=Drop, remotePort=6710.0, Level=custom, srcPort=1-65500, Protocol=TCP, srcMask=255.255.255.0, RuleName=test2, remoteAddr=172.16.33.10, remoteMask=255.255.255.0}</td></tr><tr><th>Exception</th></tr><tr><td><div class="stacktrace">org.openqa.selenium.TimeoutException: Expected condition failed: waiting for element to be clickable: By.id: addRules_ipv4 (tried for 30 second(s) with 500 milliseconds interval)
-Build info: version: &apos;4.11.0&apos;, revision: &apos;040bc5406b&apos;
-System info: os.name: &apos;Windows 10&apos;, os.arch: &apos;amd64&apos;, os.version: &apos;10.0&apos;, java.version: &apos;17.0.2&apos;
-Driver info: org.openqa.selenium.chrome.ChromeDriver
-Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 115.0.5790.171, chrome: {chromedriverVersion: 115.0.5790.170 (cc0d30c2ca5..., userDataDir: C:\Users\ALADDI~1.DRI\AppDa...}, goog:chromeOptions: {debuggerAddress: localhost:51096}, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:51096/devtoo..., se:cdpVersion: 115.0.5790.171, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
-Session ID: a1cb92cbf26f1daf6244e334ca141c91
-	at org.openqa.selenium.support.ui.WebDriverWait.timeoutException(WebDriverWait.java:84)
-	at org.openqa.selenium.support.ui.FluentWait.until(FluentWait.java:230)
-	at base.BasePage.clickElement(BasePage.java:38)
-	at pages.FirewallPage.addIPv4Rule(FirewallPage.java:78)
-	at network.FirewallTests.testAddRules(FirewallTests.java:56)
-	at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
-... Removed 27 stack frames</div></td></tr></table><p class="totop"><a href="#summary">back to summary</a></p>
-<h3 id="m1">network.FirewallTests#testAddRules</h3><table class="result"><tr class="param"><th>Parameter #1</th></tr><tr class="param stripe"><td>{srcAddr=192.168.1.15, Action=Accept, remotePort=6709.0, Level=custom, srcPort=1-65500, Protocol=TCP, srcMask=255.255.255.0, RuleName=test1, remoteAddr=172.16.33.10, remoteMask=255.255.255.0}</td></tr><tr><th>Exception</th></tr><tr><td><div class="stacktrace">org.openqa.selenium.TimeoutException: Expected condition failed: waiting for element to be clickable: By.id: addRules_ipv4 (tried for 30 second(s) with 500 milliseconds interval)
-Build info: version: &apos;4.11.0&apos;, revision: &apos;040bc5406b&apos;
-System info: os.name: &apos;Windows 10&apos;, os.arch: &apos;amd64&apos;, os.version: &apos;10.0&apos;, java.version: &apos;17.0.2&apos;
-Driver info: org.openqa.selenium.chrome.ChromeDriver
-Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 115.0.5790.171, chrome: {chromedriverVersion: 115.0.5790.170 (cc0d30c2ca5..., userDataDir: C:\Users\ALADDI~1.DRI\AppDa...}, goog:chromeOptions: {debuggerAddress: localhost:51096}, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:51096/devtoo..., se:cdpVersion: 115.0.5790.171, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
-Session ID: a1cb92cbf26f1daf6244e334ca141c91
-	at org.openqa.selenium.support.ui.WebDriverWait.timeoutException(WebDriverWait.java:84)
-	at org.openqa.selenium.support.ui.FluentWait.until(FluentWait.java:230)
-	at base.BasePage.clickElement(BasePage.java:38)
-	at pages.FirewallPage.addIPv4Rule(FirewallPage.java:78)
-	at network.FirewallTests.testAddRules(FirewallTests.java:56)
-	at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
-... Removed 27 stack frames</div></td></tr></table><p class="totop"><a href="#summary">back to summary</a></p>
-<h3 id="m2">network.NetworkTests#testStaticDHCP</h3><table class="result"><tr><th>Exception</th></tr><tr><td><div class="stacktrace">java.lang.IndexOutOfBoundsException: Index 0 out of bounds for length 0
-	at java.base/jdk.internal.util.Preconditions.outOfBounds(Preconditions.java:64)
-	at java.base/jdk.internal.util.Preconditions.outOfBoundsCheckIndex(Preconditions.java:70)
-	at java.base/jdk.internal.util.Preconditions.checkIndex(Preconditions.java:266)
-	at java.base/java.util.Objects.checkIndex(Objects.java:359)
-	at java.base/java.util.ArrayList.get(ArrayList.java:427)
-	at pages.NetworkPage.findRule(NetworkPage.java:471)
-	at network.NetworkTests.testStaticDHCP(NetworkTests.java:30)
-	at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
-... Removed 27 stack frames</div></td></tr></table><p class="totop"><a href="#summary">back to summary</a></p>
-<h3 id="m3">network.RemoteAccessTests#testRemoteAccess</h3><table class="result"><tr class="param"><th>Parameter #1</th></tr><tr class="param stripe"><td>{User=ALA, Port=10544.0, Password=Test@1234}</td></tr><tr><th>Exception</th></tr><tr><td><div class="stacktrace">java.lang.AssertionError: The following asserts failed:
-	Remote access password is different expected [Test@1234] but found [********]
-	at network.RemoteAccessTests.testRemoteAccess(RemoteAccessTests.java:56)
-	at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
-... Removed 29 stack frames</div></td></tr></table><p class="totop"><a href="#summary">back to summary</a></p>
-<h3 id="m4">network.VPNTests#testNomadeVPN</h3><table class="result"><tr class="param"><th>Parameter #1</th><th>Parameter #2</th></tr><tr class="param stripe"><td>ALAVPN</td><td>Test@1234</td></tr><tr><th colspan="2">Exception</th></tr><tr><td colspan="2"><div class="stacktrace">org.openqa.selenium.TimeoutException: Expected condition failed: waiting for element to be clickable: By.id: internetVPNTitle (tried for 30 second(s) with 500 milliseconds interval)
-Build info: version: &apos;4.11.0&apos;, revision: &apos;040bc5406b&apos;
-System info: os.name: &apos;Windows 10&apos;, os.arch: &apos;amd64&apos;, os.version: &apos;10.0&apos;, java.version: &apos;17.0.2&apos;
-Driver info: org.openqa.selenium.chrome.ChromeDriver
-Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 115.0.5790.171, chrome: {chromedriverVersion: 115.0.5790.170 (cc0d30c2ca5..., userDataDir: C:\Users\ALADDI~1.DRI\AppDa...}, goog:chromeOptions: {debuggerAddress: localhost:60917}, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:60917/devtoo..., se:cdpVersion: 115.0.5790.171, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
-Session ID: f1680fdec7650718b38d9aa637b02468
-	at org.openqa.selenium.support.ui.WebDriverWait.timeoutException(WebDriverWait.java:84)
-	at org.openqa.selenium.support.ui.FluentWait.until(FluentWait.java:230)
-	at base.BasePage.clickElement(BasePage.java:38)
-	at pages.LocalNetworkPage.clickVPNTile(LocalNetworkPage.java:32)
-	at network.VPNTests.testNomadeVPN(VPNTests.java:25)
-	at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
-... Removed 27 stack frames</div></td></tr></table><p class="totop"><a href="#summary">back to summary</a></p>
-<h3 id="m5">network.VPNTests#testSite2SiteVPN</h3><table class="result"><tr class="param"><th>Parameter #1</th></tr><tr class="param stripe"><td>{SiteName=ALAVPN, RemoteEquipment=s2s-dfault, RemoteSiteNetworkAddr=192.168.3.0/24, RemoteSiteAddr=172.16.33.151}</td></tr><tr><th>Exception</th></tr><tr><td><div class="stacktrace">java.lang.NullPointerException: Cannot invoke &quot;pages.VPNPage.switchTab(String)&quot; because &quot;this.vpnPage&quot; is null
-	at network.VPNTests.testSite2SiteVPN(VPNTests.java:66)
-	at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
-... Removed 27 stack frames</div></td></tr></table><p class="totop"><a href="#summary">back to summary</a></p>
-<h3 id="m6">network.DHCPTests#testDHCPConfig</h3><table class="result"><tr class="param"><th>Parameter #1</th></tr><tr class="param stripe"><td>{StartIP=192.168.1.12, BoardIP=192.168.1.1, EndIP=192.168.1.195}</td></tr></table><p class="totop"><a href="#summary">back to summary</a></p>
-<h3 id="m7">network.FirewallTests#testSecurityLevel</h3><table class="result"><tr class="param"><th>Parameter #1</th></tr><tr class="param stripe"><td>Custom</td></tr></table><p class="totop"><a href="#summary">back to summary</a></p>
-<h3 id="m8">network.NetworkTests#testDMZ</h3><table class="result"><tr class="param"><th>Parameter #1</th></tr><tr class="param stripe"><td>Device-20</td></tr></table><p class="totop"><a href="#summary">back to summary</a></p>
-<h3 id="m9">network.NetworkTests#testDNSConfig</h3><table class="result"><tr><th class="invisible"/></tr></table><p class="totop"><a href="#summary">back to summary</a></p>
-<h3 id="m10">network.NetworkTests#testDynDNSConfig</h3><table class="result"><tr class="param"><th>Parameter #1</th></tr><tr class="param stripe"><td>{Domain=test.dyndns.org, Username=test, Password=test}</td></tr></table><p class="totop"><a href="#summary">back to summary</a></p>
-<h3 id="m11">network.NetworkTests#testNATPATConfig</h3><table class="result"><tr class="param"><th>Parameter #1</th></tr><tr class="param stripe"><td>{SrcPort=6702.0, DstPort=6702.0, Protocol=udp, Device=192.168.1.100, RuleName=test2}</td></tr></table><p class="totop"><a href="#summary">back to summary</a></p>
-<h3 id="m12">network.NetworkTests#testNATPATConfig</h3><table class="result"><tr class="param"><th>Parameter #1</th></tr><tr class="param stripe"><td>{SrcPort=6701.0, DstPort=6701.0, Protocol=tcp, Device=192,168,1,100, RuleName=test1}</td></tr></table><p class="totop"><a href="#summary">back to summary</a></p>
-<h3 id="m13">network.NetworkTests#testNATPATConfig</h3><table class="result"><tr class="param"><th>Parameter #1</th></tr><tr class="param stripe"><td>{SrcPort=6703.0, DstPort=6703.0, Protocol=tcp,udp, Device=192.168.1.100, RuleName=test3}</td></tr></table><p class="totop"><a href="#summary">back to summary</a></p>
-<h3 id="m14">network.NetworkTests#testNTP</h3><table class="result"><tr class="param"><th>Parameter #1</th></tr><tr class="param stripe"><td>31.0</td></tr></table><p class="totop"><a href="#summary">back to summary</a></p>
-<h3 id="m15">network.NetworkTests#testUpnp</h3><table class="result"><tr><th class="invisible"/></tr></table><p class="totop"><a href="#summary">back to summary</a></p>
+<h2>Default test</h2><h3 id="m0">wifi.WifiTests#testWifi24G</h3><table class="result"><tr class="param"><th>Parameter #1</th></tr><tr class="param stripe"><td>{SecurityType=wpa2p, StandardMode=bgn, Channel=6.0, SeperateBands=0.0, Band=2G, WPS=pushbutton, SSID=Safran-ALA-2u4Gi, Password=dridi@123466}</td></tr></table><p class="totop"><a href="#summary">back to summary</a></p>
+<h3 id="m1">wifi.WifiTests#testWifi5G</h3><table class="result"><tr class="param"><th>Parameter #1</th></tr><tr class="param stripe"><td>{SecurityType=wpa2p, StandardMode=ac, Channel=36.0, SeperateBands=0.0, Band=5G, WPS=pushbutton, SSID=Safran-ALA-51Gn, Password=dridi@123458}</td></tr></table><p class="totop"><a href="#summary">back to summary</a></p>
 </body>
 </html>
