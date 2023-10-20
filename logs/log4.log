@@ -335,3 +335,314 @@
 10:23:43.707 [main] INFO  - Assert bgn equals to bgn
 10:23:43.774 [main] INFO  - Assert pushbutton equals to pushbutton
 10:23:43.806 [main] INFO  - End of assertion
+08:55:51.797 [main] INFO  - =====================================testWifi24G TEST START=========================================
+08:57:25.884 [main] INFO  - =====================================testWifi24G TEST START=========================================
+08:57:35.351 [main] INFO  - Entering SSID : Safran_ALA_2.4G
+08:57:38.838 [main] INFO  - Entering password : dridi@1234
+08:57:39.108 [main] INFO  - set seperate bands
+08:57:39.343 [main] INFO  - click on advanced params
+08:57:39.388 [main] INFO  - set Security type : wpa2p
+08:57:39.495 [main] INFO  - Set channel : 6
+08:57:39.558 [main] INFO  - Set standard mode : bgn
+08:57:39.650 [main] INFO  - Set WPS : pushbutton
+08:57:39.720 [main] INFO  - Saving 2G wifi config
+08:57:39.759 [main] INFO  - Go back to 2G page
+08:57:53.982 [main] INFO  - Open advanced params
+08:57:57.204 [main] INFO  - Start asserting
+08:57:57.266 [main] INFO  - Assert Safran_ALA_2.4G equals to Safran_ALA_2.4G
+08:57:57.341 [main] INFO  - Assert dridi@1234 equals to dridi@1234
+08:57:57.412 [main] INFO  - Assert wpa2p equals to wpa2p
+08:57:57.481 [main] INFO  - Assert 6 equals to 6
+08:57:57.557 [main] INFO  - Assert bgn equals to bgn
+08:57:57.627 [main] INFO  - Assert pushbutton equals to pushbutton
+08:57:57.657 [main] INFO  - End of assertion
+08:58:33.466 [main] INFO  - =====================================testRemoteAccess TEST START=========================================
+08:58:39.247 [main] INFO  - Enable remote access
+08:58:42.404 [main] INFO  - Entering username : ALA
+08:58:42.684 [main] INFO  - Entering password : Test@1234
+08:58:42.935 [main] INFO  - Entering port : 10544
+08:58:43.177 [main] INFO  - Saving remote access config
+08:58:44.720 [main] INFO  - Saved remote access config
+08:58:44.720 [main] INFO  - Start asserting remote access config
+08:58:44.793 [main] INFO  - is remote access enabled ? true
+08:58:44.866 [main] INFO  - is remote access user: ALA equal to: ALA
+08:58:44.937 [main] INFO  - is remote access password: Test@1234 equal to: ********
+08:58:45.009 [main] INFO  - is remote access port: 10544 equal to: 10544
+08:58:55.010 [main] INFO  - =====================================testSecurityLevel TEST START=========================================
+08:58:58.517 [main] INFO  - Click on firewall tile
+08:58:59.822 [main] INFO  - Choose security level
+08:59:01.051 [main] INFO  - Saving security level
+08:59:01.185 [main] INFO  - Saved security level
+08:59:01.186 [main] INFO  - Go back
+08:59:01.237 [main] INFO  - Click on firewall tile
+08:59:02.420 [main] INFO  - Navigate to rules page
+08:59:05.549 [main] INFO  - Inside rules page
+08:59:05.549 [main] INFO  - =====================================testSecurityLevel TEST END=========================================
+08:59:05.679 [main] INFO  - =====================================testAddRules TEST START=========================================
+08:59:05.679 [main] INFO  - Adding firewall rule
+08:59:10.582 [main] INFO  - Added firewall rule
+08:59:10.582 [main] INFO  - =====================================testAddRules TEST END=========================================
+08:59:10.587 [main] INFO  - =====================================testAddRules TEST START=========================================
+08:59:10.587 [main] INFO  - Adding firewall rule
+08:59:15.440 [main] INFO  - Added firewall rule
+08:59:15.440 [main] INFO  - =====================================testAddRules TEST END=========================================
+08:59:24.811 [main] INFO  - =====================================testDHCPConfig TEST START=========================================
+08:59:28.187 [main] INFO  - Open network tile
+08:59:29.418 [main] INFO  - Set board IP and board IP range
+08:59:34.247 [main] INFO  - Saving
+08:59:34.314 [main] INFO  - Saved
+08:59:44.469 [main] INFO  - Start asserting
+08:59:48.629 [main] INFO  - end of assertion
+08:59:48.629 [main] INFO  - =====================================testDHCPConfig TEST END=========================================
+09:00:03.208 [main] INFO  - =====================================testNomadeVPN TEST START=========================================
+09:00:11.497 [main] INFO  - Entering username : ALAVPN
+09:00:11.761 [main] INFO  - Entering password : Test@1234
+09:00:12.010 [main] INFO  - Confirming password : Test@1234
+09:00:12.260 [main] INFO  - Create nomade
+09:00:13.316 [main] INFO  - Enable nomade status
+09:00:23.485 [main] INFO  - Start asserting nomade VPN config
+09:00:25.583 [main] INFO  - Does Nomade VPN user exist ? true
+09:00:27.689 [main] INFO  - End of asserting Nomade VPN config
+09:00:27.689 [main] INFO  - =====================================testNomadeVPN TEST END=========================================
+09:00:27.741 [main] INFO  - =====================================testSite2SiteVPN TEST START=========================================
+09:00:33.839 [main] INFO  - Entering site name :ALAVPN
+09:00:34.654 [main] INFO  - Entering remote site address :172.16.33.151
+09:00:34.889 [main] INFO  - Entering remote site network address :192.168.3.0/24
+09:00:35.132 [main] INFO  - Generating shared key
+09:00:35.167 [main] INFO  - Select remote equipment :s2s-dfault
+09:00:35.313 [main] INFO  - Created site
+09:00:41.435 [main] INFO  - Start asserting vpn site config
+09:00:41.435 [main] INFO  - Check if VPN site user was created
+09:00:43.523 [main] INFO  - End of asserting vpn site config
+09:00:43.523 [main] INFO  - =====================================testSite2SiteVPN TEST END=========================================
+09:00:53.000 [main] INFO  - =====================================testStaticDHCP TEST START=========================================
+09:00:56.490 [main] INFO  - Open network tile
+09:00:57.729 [main] INFO  - Adding static device
+09:01:02.909 [main] INFO  - Added static device
+09:01:13.031 [main] INFO  - Start asserting
+09:01:13.032 [main] INFO  - Check if static device added
+09:01:15.255 [main] INFO  - =====================================testNATPATConfig TEST START=========================================
+09:01:20.318 [main] INFO  - Creating a NAT/PAT rule :test1
+09:01:25.481 [main] INFO  - Created NAT/PAT rule
+09:01:35.633 [main] INFO  - Start asserting
+09:01:37.644 [main] INFO  - end of assertion
+09:01:37.644 [main] INFO  - =====================================testNATPATConfig TEST END=========================================
+09:01:37.646 [main] INFO  - =====================================testNATPATConfig TEST START=========================================
+09:01:42.700 [main] INFO  - Creating a NAT/PAT rule :test2
+09:01:47.819 [main] INFO  - Created NAT/PAT rule
+09:01:57.996 [main] INFO  - Start asserting
+09:02:00.011 [main] INFO  - end of assertion
+09:02:00.011 [main] INFO  - =====================================testNATPATConfig TEST END=========================================
+09:02:00.015 [main] INFO  - =====================================testNATPATConfig TEST START=========================================
+09:02:05.094 [main] INFO  - Creating a NAT/PAT rule :test3
+09:02:10.213 [main] INFO  - Created NAT/PAT rule
+09:02:20.329 [main] INFO  - Start asserting
+09:02:22.343 [main] INFO  - end of assertion
+09:02:22.343 [main] INFO  - =====================================testNATPATConfig TEST END=========================================
+09:02:22.409 [main] INFO  - =====================================testNTP TEST START=========================================
+09:02:27.471 [main] INFO  - Select time
+09:02:30.615 [main] INFO  - Saving NTP time
+09:02:30.652 [main] INFO  - Saved NTP time
+09:02:40.769 [main] INFO  - Start asserting
+09:02:44.029 [main] INFO  - end of assertion
+09:02:44.029 [main] INFO  - =====================================testNTP TEST END=========================================
+09:02:44.031 [main] INFO  - =====================================testUpnp TEST START=========================================
+09:02:49.087 [main] INFO  - Set Upnp
+09:02:49.127 [main] INFO  - Saving Upnp
+09:02:49.203 [main] INFO  - Saved Upnp
+09:02:49.203 [main] INFO  - Start asserting
+09:02:49.203 [main] INFO  - end of assertion
+09:02:49.205 [main] INFO  - =====================================testUpnp TEST END=========================================
+09:02:49.248 [main] INFO  - =====================================testDynDNSConfig TEST START=========================================
+09:02:54.305 [main] INFO  - Creating DynDNS
+09:02:57.170 [main] INFO  - Created DynDNS
+09:03:07.336 [main] INFO  - Start asserting
+09:03:09.407 [main] INFO  - end of assertion
+09:03:09.407 [main] INFO  - =====================================testDynDNSConfig TEST END=========================================
+09:03:09.450 [main] INFO  - =====================================testDMZ TEST START=========================================
+09:03:14.529 [main] INFO  - selecting device as DMZ
+09:03:17.708 [main] INFO  - =====================================testDNSConfig TEST START=========================================
+09:03:22.755 [main] INFO  - Adding DNS
+09:03:26.037 [main] INFO  - Added DNS
+09:03:36.186 [main] INFO  - Start asserting
+09:03:38.260 [main] INFO  - end of assertion
+09:03:38.260 [main] INFO  - =====================================testDNSConfig TEST END=========================================
+15:51:35.812 [main] INFO  - =====================================testSecurityLevel TEST START=========================================
+15:51:36.032 [main] INFO  - Click on firewall tile
+15:51:37.350 [main] INFO  - Choose security level
+15:51:38.963 [main] INFO  - Saving security level
+15:51:39.117 [main] INFO  - Saved security level
+15:51:39.117 [main] INFO  - Go back
+15:51:39.178 [main] INFO  - Click on firewall tile
+15:51:40.432 [main] INFO  - Navigate to rules page
+15:51:43.596 [main] INFO  - Inside rules page
+15:51:43.597 [main] INFO  - =====================================testSecurityLevel TEST END=========================================
+15:51:43.969 [main] INFO  - =====================================testAddRules TEST START=========================================
+15:51:43.969 [main] INFO  - Adding firewall rule
+15:51:49.329 [main] INFO  - Added firewall rule
+15:51:49.329 [main] INFO  - =====================================testAddRules TEST END=========================================
+15:51:49.334 [main] INFO  - =====================================testAddRules TEST START=========================================
+15:51:49.334 [main] INFO  - Adding firewall rule
+15:51:54.414 [main] INFO  - Added firewall rule
+15:51:54.414 [main] INFO  - =====================================testAddRules TEST END=========================================
+13:47:44.174 [main] INFO  - =====================================testSecurityLevel TEST START=========================================
+13:47:44.451 [main] INFO  - Click on firewall tile
+13:47:45.310 [main] INFO  - Choose security level
+13:47:47.684 [main] INFO  - Saving security level
+13:47:47.874 [main] INFO  - Saved security level
+13:47:47.874 [main] INFO  - Go back
+13:47:47.940 [main] INFO  - Click on firewall tile
+13:47:49.192 [main] INFO  - Navigate to rules page
+13:47:52.318 [main] INFO  - Inside rules page
+13:47:52.382 [main] INFO  - =====================================testSecurityLevel TEST END=========================================
+13:47:52.747 [main] INFO  - =====================================testAddRules TEST START=========================================
+13:47:52.748 [main] INFO  - Adding firewall rule
+13:47:57.821 [main] INFO  - Added firewall rule
+13:47:57.821 [main] INFO  - =====================================testAddRules TEST END=========================================
+13:47:57.831 [main] INFO  - =====================================testAddRules TEST START=========================================
+13:47:57.831 [main] INFO  - Adding firewall rule
+13:48:02.773 [main] INFO  - Added firewall rule
+13:48:02.773 [main] INFO  - =====================================testAddRules TEST END=========================================
+14:58:19.160 [main] INFO  - =====================================testSecurityLevel TEST START=========================================
+14:58:19.874 [main] INFO  - Click on firewall tile
+14:58:21.113 [main] INFO  - Choose security level
+14:58:22.359 [main] INFO  - Saving security level
+14:58:22.509 [main] INFO  - Saved security level
+14:58:22.510 [main] INFO  - Go back
+14:58:22.561 [main] INFO  - Click on firewall tile
+14:58:23.851 [main] INFO  - Navigate to rules page
+14:58:26.971 [main] INFO  - Inside rules page
+14:58:27.009 [main] INFO  - =====================================testSecurityLevel TEST END=========================================
+14:58:27.194 [main] INFO  - =====================================testAddRules TEST START=========================================
+14:58:27.195 [main] INFO  - Adding firewall rule
+14:58:32.200 [main] INFO  - Added firewall rule
+14:58:34.379 [main] INFO  - =====================================testAddRules TEST START=========================================
+14:58:34.380 [main] INFO  - Adding firewall rule
+14:58:39.394 [main] INFO  - Added firewall rule
+15:06:13.221 [main] INFO  - =====================================testSecurityLevel TEST START=========================================
+15:06:16.039 [main] INFO  - Click on firewall tile
+15:06:17.292 [main] INFO  - Choose security level
+15:06:18.523 [main] INFO  - Saving security level
+15:06:18.674 [main] INFO  - Saved security level
+15:06:18.674 [main] INFO  - Go back
+15:06:18.731 [main] INFO  - Click on firewall tile
+15:06:20.012 [main] INFO  - Navigate to rules page
+15:06:23.142 [main] INFO  - Inside rules page
+15:06:23.180 [main] INFO  - =====================================testSecurityLevel TEST END=========================================
+15:06:23.339 [main] INFO  - =====================================testAddRules TEST START=========================================
+15:06:23.339 [main] INFO  - Adding firewall rule
+15:06:28.382 [main] INFO  - Added firewall rule
+15:06:30.822 [main] INFO  - =====================================testAddRules TEST START=========================================
+15:06:30.822 [main] INFO  - Adding firewall rule
+15:06:35.799 [main] INFO  - Added firewall rule
+15:06:38.154 [main] INFO  - =====================================testAddRules TEST END=========================================
+15:11:50.275 [main] INFO  - =====================================testSecurityLevel TEST START=========================================
+15:11:53.081 [main] INFO  - Click on firewall tile
+15:11:54.311 [main] INFO  - Choose security level
+15:11:55.156 [main] INFO  - Saving security level
+15:11:55.305 [main] INFO  - Saved security level
+15:11:55.305 [main] INFO  - Go back
+15:11:55.354 [main] INFO  - Click on firewall tile
+15:11:56.638 [main] INFO  - Navigate to rules page
+15:11:59.746 [main] INFO  - Inside rules page
+15:11:59.784 [main] INFO  - =====================================testSecurityLevel TEST END=========================================
+15:11:59.934 [main] INFO  - =====================================testAddRules TEST START=========================================
+15:11:59.934 [main] INFO  - Adding firewall rule
+15:12:04.854 [main] INFO  - Added firewall rule
+15:12:07.256 [main] INFO  - =====================================testAddRules TEST END=========================================
+15:12:07.264 [main] INFO  - =====================================testAddRules TEST START=========================================
+15:12:07.265 [main] INFO  - Adding firewall rule
+15:12:12.210 [main] INFO  - Added firewall rule
+15:30:57.170 [main] INFO  - =====================================testSecurityLevel TEST START=========================================
+15:30:59.982 [main] INFO  - Click on firewall tile
+15:31:01.237 [main] INFO  - Choose security level
+15:31:02.573 [main] INFO  - Saving security level
+15:31:02.711 [main] INFO  - Saved security level
+15:31:02.711 [main] INFO  - Go back
+15:31:02.763 [main] INFO  - Click on firewall tile
+15:31:03.995 [main] INFO  - Navigate to rules page
+15:31:07.123 [main] INFO  - Inside rules page
+15:31:07.161 [main] INFO  - =====================================testSecurityLevel TEST END=========================================
+15:31:07.316 [main] INFO  - =====================================testAddRules TEST START=========================================
+15:31:07.316 [main] INFO  - Adding firewall rule
+15:31:12.208 [main] INFO  - Added firewall rule
+15:31:14.609 [main] INFO  - =====================================testAddRules TEST END=========================================
+15:31:14.613 [main] INFO  - =====================================testAddRules TEST START=========================================
+15:31:14.613 [main] INFO  - Adding firewall rule
+15:31:19.547 [main] INFO  - Added firewall rule
+16:17:14.289 [main] INFO  - =====================================testSecurityLevel TEST START=========================================
+16:17:14.991 [main] INFO  - Click on firewall tile
+16:17:16.224 [main] INFO  - Choose security level
+16:17:18.023 [main] INFO  - Saving security level
+16:17:18.177 [main] INFO  - Saved security level
+16:17:18.177 [main] INFO  - Go back
+16:17:18.250 [main] INFO  - Click on firewall tile
+16:17:19.456 [main] INFO  - Navigate to rules page
+16:17:22.589 [main] INFO  - Inside rules page
+16:17:22.633 [main] INFO  - =====================================testSecurityLevel TEST END=========================================
+16:17:22.819 [main] INFO  - =====================================testAddRules TEST START=========================================
+16:17:22.820 [main] INFO  - Adding firewall rule
+16:17:27.825 [main] INFO  - Added firewall rule
+16:17:30.265 [main] INFO  - =====================================testAddRules TEST START=========================================
+16:17:30.266 [main] INFO  - Adding firewall rule
+16:17:35.226 [main] INFO  - Added firewall rule
+16:17:37.555 [main] INFO  - =====================================testAddRules TEST END=========================================
+16:21:12.371 [main] INFO  - =====================================testSecurityLevel TEST START=========================================
+16:21:14.139 [main] INFO  - Click on firewall tile
+16:21:15.396 [main] INFO  - Choose security level
+16:21:17.669 [main] INFO  - Saving security level
+16:21:17.819 [main] INFO  - Saved security level
+16:21:17.820 [main] INFO  - Go back
+16:21:17.876 [main] INFO  - Click on firewall tile
+16:21:19.393 [main] INFO  - Navigate to rules page
+16:21:22.530 [main] INFO  - Inside rules page
+16:21:22.570 [main] INFO  - =====================================testSecurityLevel TEST END=========================================
+16:21:22.751 [main] INFO  - =====================================testAddRules TEST START=========================================
+16:21:22.751 [main] INFO  - Adding firewall rule
+16:21:27.773 [main] INFO  - Added firewall rule
+16:21:30.154 [main] INFO  - =====================================testAddRules TEST START=========================================
+16:21:30.154 [main] INFO  - Adding firewall rule
+16:21:35.127 [main] INFO  - Added firewall rule
+16:21:37.481 [main] INFO  - =====================================testAddRules TEST END=========================================
+16:27:40.202 [main] INFO  - =====================================testSecurityLevel TEST START=========================================
+16:27:41.972 [main] INFO  - Click on firewall tile
+16:27:43.262 [main] INFO  - Choose security level
+16:27:43.994 [main] INFO  - Saving security level
+16:27:44.168 [main] INFO  - Saved security level
+16:27:44.169 [main] INFO  - Go back
+16:27:44.246 [main] INFO  - Click on firewall tile
+16:27:45.458 [main] INFO  - Navigate to rules page
+16:27:48.569 [main] INFO  - Inside rules page
+16:27:48.613 [main] INFO  - =====================================testSecurityLevel TEST END=========================================
+16:27:48.787 [main] INFO  - =====================================testAddRules TEST START=========================================
+16:27:48.787 [main] INFO  - Adding firewall rule
+16:27:54.014 [main] INFO  - Added firewall rule
+16:27:56.076 [main] INFO  - =====================================testAddRules TEST START=========================================
+16:27:56.076 [main] INFO  - Adding firewall rule
+16:28:01.124 [main] INFO  - Added firewall rule
+16:36:58.035 [main] INFO  - =====================================testSecurityLevel TEST START=========================================
+16:37:00.340 [main] INFO  - Click on firewall tile
+16:37:01.609 [main] INFO  - Choose security level
+16:37:02.838 [main] INFO  - Saving security level
+16:37:03.008 [main] INFO  - Saved security level
+16:37:03.008 [main] INFO  - Go back
+16:37:03.072 [main] INFO  - Click on firewall tile
+16:37:04.325 [main] INFO  - Navigate to rules page
+16:37:55.711 [main] INFO  - =====================================testSecurityLevel TEST START=========================================
+16:37:58.001 [main] INFO  - Click on firewall tile
+16:37:59.242 [main] INFO  - Choose security level
+16:38:00.519 [main] INFO  - Saving security level
+16:38:00.684 [main] INFO  - Saved security level
+16:38:00.685 [main] INFO  - Go back
+16:38:00.746 [main] INFO  - Click on firewall tile
+16:38:02.040 [main] INFO  - Navigate to rules page
+16:38:05.159 [main] INFO  - Inside rules page
+16:38:05.196 [main] INFO  - =====================================testSecurityLevel TEST END=========================================
+16:38:05.402 [main] INFO  - =====================================testAddRules TEST START=========================================
+16:38:05.403 [main] INFO  - Adding firewall rule
+16:38:10.531 [main] INFO  - Added firewall rule
+16:38:12.896 [main] INFO  - =====================================testAddRules TEST END=========================================
+16:38:12.899 [main] INFO  - =====================================testAddRules TEST START=========================================
+16:38:12.899 [main] INFO  - Adding firewall rule
+16:38:17.770 [main] INFO  - Added firewall rule
+16:38:20.143 [main] INFO  - =====================================testAddRules TEST END=========================================

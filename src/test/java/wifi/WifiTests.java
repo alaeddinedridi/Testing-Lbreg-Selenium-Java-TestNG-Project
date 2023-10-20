@@ -62,7 +62,7 @@ public class WifiTests extends BaseTests{
 //        
 //        
 //        // here we set values both or 2
-        wifiBandPage = wifiPage.configWifi2G("both");
+        wifiBandPage = wifiPage.configWifi2G("2");
   
 ////        System.out.println("this is wifi ssid:" + wifiBandPage.getWifiSSID(band));
         Log.info("Entering SSID : "+ssid);

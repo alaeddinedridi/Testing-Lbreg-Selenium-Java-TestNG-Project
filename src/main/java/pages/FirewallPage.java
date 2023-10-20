@@ -52,6 +52,14 @@ public class FirewallPage extends BasePage{
 //		new Actions(driver).moveToElement(availableElement(driver,saveLevelBtn,"none")).click().build().perform();
 	}
 	
+	public boolean isLinkToCustomRulesDisplayed() {
+		if (availableElement(driver, customRulesLink, "none").isDisplayed()) {
+			return true;
+		}
+		return false;
+	}
+	
+	
 	public void accessRulesPage() {
 		try {
 			Thread.sleep(3000);
@@ -93,37 +101,31 @@ public class FirewallPage extends BasePage{
 		
 	}
 	
-	public boolean findRules(int rules,String rule2,String rule1) {
+	public boolean findRules(String rule) {
 		try {
 			Thread.sleep(2000);
 		} catch (InterruptedException e) {
 			// TODO Auto-generated catch block
 			e.printStackTrace();
 		}
+		System.out.println("THIS IS WHERE THE FINDRULES METHOD BEGINS");
 		List<WebElement> elms= availableElement(driver, ip4Table, "none").findElements(By.xpath("//tr//td[1]"));
 		List<String> elmsNames = new ArrayList<String>();
-		int nbrRulesFound=0;
-		for (int i = elms.size()-1; i>=(elms.size()-1)-rules; i--) {
+		
+		for (int i = 0; i<elms.size(); i++) {
 			elmsNames.add(elms.get(i).getText());
 			elmsNames.removeAll(Arrays.asList(""));
-			System.out.println(elmsNames);
 		}
 		
 		for (int i =0;i<=elmsNames.size()-1;i++) {
-			System.out.println("Name of rule " + i + " :"+ elmsNames.get(i));	
-			System.out.println("before comparing");
 			
-			if (elmsNames.get(i).equals(rule1) | elmsNames.get(i).equals(rule2)) {
-				System.out.println("inside comparison");
-				nbrRulesFound+=1;
+			if (elmsNames.get(i).equals(rule)) {
+				System.out.println("THIS IS THE RULE ELEMENT FOUND ***** :"+elmsNames.get(i));
+				return true;
 			}
 		}
 		
-		System.out.println("before last :"+nbrRulesFound);
-		if (nbrRulesFound == rules) {
-			System.out.println("inside last");
-			return true;
-		}
+		
 		
 		return false;
 	}

@@ -43,9 +43,9 @@ public class FirewallTests extends BaseTests {
 		Log.info("Navigate to rules page");
 		firewallPage.accessRulesPage();
 		Log.info("Inside rules page");
-//		SoftAssert softAssert = new SoftAssert();
-//        softAssert.assertEquals(firewallPage.getPort(), "10544", "Remote access port is different");
-//        softAssert.assertAll();
+		SoftAssert softAssert = new SoftAssert();
+		softAssert.assertTrue(firewallPage.isLinkToCustomRulesDisplayed(),"Link to custom firewall rules is not displayed");
+        softAssert.assertAll();
 		
 		Log.endTestCase("testSecurityLevel");
 	}
@@ -73,12 +73,11 @@ public class FirewallTests extends BaseTests {
 		firewallPage.addIPv4Rule(ruleName,protocol,srcAddr,srcMask,srcPort,remoteAddr,remoteMask,remotePort,action);
 		Log.info("Added firewall rule");
 		
-//		firewallPage.goBack();
-		//firewallPage.accessRulesPage();
+
 		
-//		SoftAssert softAssert = new SoftAssert();
-//        softAssert.assertTrue(firewallPage.findRules(2,"test2","test1"), "Firewall rules not found");
-//        softAssert.assertAll();
+		SoftAssert softAssert = new SoftAssert();
+        softAssert.assertTrue(firewallPage.findRules(ruleName));
+        softAssert.assertAll();
 		
 		Log.endTestCase("testAddRules");
 	}

@@ -11,36 +11,17 @@
           <include name="goHome"/>
           <include name="loadConfig"/>
           <include name="afterSuite"/>
-          <include name="tearDown"/>
           <include name="testRemoteAccess" invocation-numbers="0"/>
+          <include name="tearDown"/>
         </methods>
       </class> <!-- network.RemoteAccessTests -->
-      <class name="network.VPNTests">
-        <methods>
-          <include name="goHome"/>
-          <include name="testNomadeVPN" invocation-numbers="0"/>
-          <include name="loadConfig"/>
-          <include name="afterSuite"/>
-          <include name="tearDown"/>
-          <include name="testSite2SiteVPN" invocation-numbers="0"/>
-        </methods>
-      </class> <!-- network.VPNTests -->
-      <class name="network.FirewallTests">
-        <methods>
-          <include name="goHome"/>
-          <include name="loadConfig"/>
-          <include name="testSecurityLevel"/>
-          <include name="afterSuite"/>
-          <include name="tearDown"/>
-          <include name="testAddRules" invocation-numbers="0 1"/>
-        </methods>
-      </class> <!-- network.FirewallTests -->
       <class name="network.NetworkTests">
         <methods>
           <include name="goHome"/>
           <include name="testStaticDHCP"/>
           <include name="loadConfig"/>
           <include name="afterSuite"/>
+          <include name="testDMZ" invocation-numbers="0"/>
           <include name="tearDown"/>
         </methods>
       </class> <!-- network.NetworkTests -->
