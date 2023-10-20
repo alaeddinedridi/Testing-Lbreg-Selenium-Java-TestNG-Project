@@ -82,7 +82,7 @@ public class WifiTests extends BaseTests{
         Log.info("Set WPS : "+wps);
         wifiBandPage.setWPS(wps);
         Log.info("Saving 2G wifi config");
-        wifiBandPage.save();
+        wifiBandPage.saveWithPopup(band);
 //        
         Log.info("Go back to 2G page");
 //	    wifiPage.toFrame();
@@ -142,7 +142,7 @@ public class WifiTests extends BaseTests{
         wifiBandPage.setChannel(channel,band);
         wifiBandPage.setStandardMode(standardMode,band);
         wifiBandPage.setWPS(wps);
-        wifiBandPage.save();
+        wifiBandPage.saveWithPopup(band);
         wifiPage.configWifi5G();
         wifiBandPage.advancedParams();
         SoftAssert softAssert = new SoftAssert();
@@ -155,37 +155,37 @@ public class WifiTests extends BaseTests{
         softAssert.assertAll();
 	}
 //////   
-//	@Test(priority=3,dataProvider = "wifiGuest",dataProviderClass = WifiDataProvider.class)
-//	public void testWifiGuest(HashMap<String, String> wifiData) {
-//		
-//		System.out.println("this is from excel file GUEST : "+wifiData.get("SSID"));
-//		System.out.println("this is from excel file GUEST : "+wifiData.get("Band"));
-//		System.out.println("this is from excel file GUEST : "+wifiData.get("Password"));
-//		System.out.println("this is from excel file GUEST : "+wifiData.get("SecurityType"));
-//		
-//		
-//		String SSID=wifiData.get("SSID");
-//		String password=wifiData.get("Password");
-//		String band=wifiData.get("Band");
-//		String securityType=wifiData.get("SecurityType");
-//		String duration=wifiData.get("Duration").substring(0, wifiData.get("Duration").indexOf('.'));
-//		
-//		
-//		wifiBandPage.goBack();
-//		wifiBandPage = wifiPage.configWifiGuest();
-//		wifiBandPage.enableGuestWifi();
-//		wifiBandPage.setWifiSSID(SSID,band);
-//		wifiBandPage.setSecurityType(wifiData.get("SecurityType"),band);
-//		wifiBandPage.setWifiPassword(password, band);
-//		wifiBandPage.setGuestWifiDuration(wifiData.get("Duration").substring(0, wifiData.get("Duration").indexOf('.')));
-//		wifiBandPage.saveWithPopup();
-//		
-//		SoftAssert softAssert = new SoftAssert();
-//		softAssert.assertEquals(wifiBandPage.getWifiSSID(band), SSID, "WiFi  5GHz SSID is not the same as configured");
-//		softAssert.assertEquals(wifiBandPage.getWifiPassword(band), password, "WiFi  guest password is not the same as configured");
-//		softAssert.assertEquals(wifiBandPage.getSecurityType(band), securityType, "WiFi  guest Security type is not the same as configured");
-//		softAssert.assertEquals(wifiBandPage.getWifiGuestDuration(), duration, "WiFi guest duration is not the same as configured");
-//		softAssert.assertEquals(wifiBandPage.isGuestWifiEnabled(), true, "WiFi guest turned OFF");
-//		softAssert.assertAll();
-//	}
+	@Test(priority=3,dataProvider = "wifiGuest",dataProviderClass = WifiDataProvider.class)
+	public void testWifiGuest(HashMap<String, String> wifiData) {
+		
+		System.out.println("this is from excel file GUEST : "+wifiData.get("SSID"));
+		System.out.println("this is from excel file GUEST : "+wifiData.get("Band"));
+		System.out.println("this is from excel file GUEST : "+wifiData.get("Password"));
+		System.out.println("this is from excel file GUEST : "+wifiData.get("SecurityType"));
+		
+		
+		String SSID=wifiData.get("SSID");
+		String password=wifiData.get("Password");
+		String band=wifiData.get("Band");
+		String securityType=wifiData.get("SecurityType");
+		String duration=wifiData.get("Duration").substring(0, wifiData.get("Duration").indexOf('.'));
+		
+		
+		wifiBandPage.goBack();
+		wifiBandPage = wifiPage.configWifiGuest();
+		wifiBandPage.enableGuestWifi();
+		wifiBandPage.setWifiSSID(SSID,band);
+		wifiBandPage.setSecurityType(wifiData.get("SecurityType"),band);
+		wifiBandPage.setWifiPassword(password, band);
+		wifiBandPage.setGuestWifiDuration(wifiData.get("Duration").substring(0, wifiData.get("Duration").indexOf('.')));
+		wifiBandPage.saveWithPopup(band);
+		
+		SoftAssert softAssert = new SoftAssert();
+		softAssert.assertEquals(wifiBandPage.getWifiSSID(band), SSID, "WiFi  5GHz SSID is not the same as configured");
+		softAssert.assertEquals(wifiBandPage.getWifiPassword(band), password, "WiFi  guest password is not the same as configured");
+		softAssert.assertEquals(wifiBandPage.getSecurityType(band), securityType, "WiFi  guest Security type is not the same as configured");
+		softAssert.assertEquals(wifiBandPage.getWifiGuestDuration(), duration, "WiFi guest duration is not the same as configured");
+		softAssert.assertEquals(wifiBandPage.isGuestWifiEnabled(), true, "WiFi guest turned OFF");
+		softAssert.assertAll();
+	}
 }

@@ -2,61 +2,61 @@
 <testng-results ignored="0" total="3" passed="3" failed="0" skipped="0">
   <reporter-output>
   </reporter-output>
-  <suite started-at="2023-10-20T16:37:46 WAT" name="Default suite" finished-at="2023-10-20T16:38:22 WAT" duration-ms="36150">
+  <suite started-at="2023-10-20T17:03:57 WAT" name="Default suite" finished-at="2023-10-20T17:04:35 WAT" duration-ms="37750">
     <groups>
     </groups>
-    <test started-at="2023-10-20T16:37:46 WAT" name="Default test" finished-at="2023-10-20T16:38:22 WAT" duration-ms="36150">
-      <class name="network.FirewallTests">
-        <test-method is-config="true" signature="loadConfig()[pri:0, instance:network.FirewallTests@1530c739]" started-at="2023-10-20T16:37:45 WAT" name="loadConfig" finished-at="2023-10-20T16:37:46 WAT" duration-ms="1128" status="PASS">
+    <test started-at="2023-10-20T17:03:57 WAT" name="Default test" finished-at="2023-10-20T17:04:35 WAT" duration-ms="37750">
+      <class name="wifi.WifiTests">
+        <test-method is-config="true" signature="loadConfig()[pri:0, instance:wifi.WifiTests@449a4f23]" started-at="2023-10-20T17:03:56 WAT" name="loadConfig" finished-at="2023-10-20T17:03:57 WAT" duration-ms="839" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- loadConfig -->
-        <test-method is-config="true" signature="goHome()[pri:0, instance:network.FirewallTests@1530c739]" started-at="2023-10-20T16:37:46 WAT" name="goHome" finished-at="2023-10-20T16:37:54 WAT" duration-ms="8464" status="PASS">
+        <test-method is-config="true" signature="goHome()[pri:0, instance:wifi.WifiTests@449a4f23]" started-at="2023-10-20T17:03:57 WAT" name="goHome" finished-at="2023-10-20T17:04:06 WAT" duration-ms="8423" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- goHome -->
-        <test-method signature="testSecurityLevel(java.lang.String)[pri:1, instance:network.FirewallTests@1530c739]" started-at="2023-10-20T16:37:55 WAT" name="testSecurityLevel" data-provider="firewallLevel" finished-at="2023-10-20T16:38:05 WAT" duration-ms="9495" status="PASS">
+        <test-method signature="testWifi24G(java.util.HashMap)[pri:1, instance:wifi.WifiTests@449a4f23]" started-at="2023-10-20T17:04:06 WAT" name="testWifi24G" data-provider="wifi24G" finished-at="2023-10-20T17:04:22 WAT" duration-ms="15541" status="PASS">
           <params>
             <param index="0">
               <value>
-                <![CDATA[Custom]]>
+                <![CDATA[{SecurityType=wpa2p, StandardMode=bgn, Channel=6.0, SeperateBands=0.0, Band=2G, WPS=pushbutton, SSID=Safran_ALA_2.4G, Password=dridi@1234}]]>
               </value>
             </param>
           </params>
           <reporter-output>
           </reporter-output>
-        </test-method> <!-- testSecurityLevel -->
-        <test-method signature="testAddRules(java.util.HashMap)[pri:2, instance:network.FirewallTests@1530c739]" started-at="2023-10-20T16:38:05 WAT" name="testAddRules" data-provider="firewallRules" finished-at="2023-10-20T16:38:12 WAT" depends-on-methods="network.FirewallTests.testSecurityLevel" duration-ms="7502" status="PASS">
+        </test-method> <!-- testWifi24G -->
+        <test-method signature="testWifi5G(java.util.HashMap)[pri:2, instance:wifi.WifiTests@449a4f23]" started-at="2023-10-20T17:04:22 WAT" name="testWifi5G" data-provider="wifi5G" finished-at="2023-10-20T17:04:29 WAT" duration-ms="7149" status="PASS">
           <params>
             <param index="0">
               <value>
-                <![CDATA[{srcAddr=192.168.1.11, Action=Accept, remotePort=6709.0, Level=custom, srcPort=1-65500, Protocol=TCP, srcMask=255.255.255.0, RuleName=test1, remoteAddr=172.16.33.10, remoteMask=255.255.255.0}]]>
+                <![CDATA[{SecurityType=wpa2p, StandardMode=ac, Channel=36.0, SeperateBands=0.0, Band=5G, WPS=pushbutton, SSID=Safran_ALA_5G, Password=dridi@12345}]]>
               </value>
             </param>
           </params>
           <reporter-output>
           </reporter-output>
-        </test-method> <!-- testAddRules -->
-        <test-method signature="testAddRules(java.util.HashMap)[pri:2, instance:network.FirewallTests@1530c739]" started-at="2023-10-20T16:38:12 WAT" name="testAddRules" data-provider="firewallRules" finished-at="2023-10-20T16:38:20 WAT" depends-on-methods="network.FirewallTests.testSecurityLevel" duration-ms="7245" status="PASS">
+        </test-method> <!-- testWifi5G -->
+        <test-method signature="testWifiGuest(java.util.HashMap)[pri:3, instance:wifi.WifiTests@449a4f23]" started-at="2023-10-20T17:04:29 WAT" name="testWifiGuest" data-provider="wifiGuest" finished-at="2023-10-20T17:04:33 WAT" duration-ms="3230" status="PASS">
           <params>
             <param index="0">
               <value>
-                <![CDATA[{srcAddr=192.168.1.11, Action=Drop, remotePort=6710.0, Level=custom, srcPort=1-65500, Protocol=TCP, srcMask=255.255.255.0, RuleName=test2, remoteAddr=172.16.33.10, remoteMask=255.255.255.0}]]>
+                <![CDATA[{SecurityType=wpa2p, Duration=0.0, Band=guest, SSID=Safran-ALA-Guest, Password=dridi@guest}]]>
               </value>
             </param>
           </params>
           <reporter-output>
           </reporter-output>
-        </test-method> <!-- testAddRules -->
-        <test-method is-config="true" signature="tearDown()[pri:0, instance:network.FirewallTests@1530c739]" started-at="2023-10-20T16:38:20 WAT" name="tearDown" finished-at="2023-10-20T16:38:22 WAT" duration-ms="2377" status="PASS">
+        </test-method> <!-- testWifiGuest -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:wifi.WifiTests@449a4f23]" started-at="2023-10-20T17:04:33 WAT" name="tearDown" finished-at="2023-10-20T17:04:35 WAT" duration-ms="2346" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- tearDown -->
-        <test-method is-config="true" signature="afterSuite()[pri:0, instance:network.FirewallTests@1530c739]" started-at="2023-10-20T16:38:22 WAT" name="afterSuite" finished-at="2023-10-20T16:38:22 WAT" duration-ms="329" status="PASS">
+        <test-method is-config="true" signature="afterSuite()[pri:0, instance:wifi.WifiTests@449a4f23]" started-at="2023-10-20T17:04:35 WAT" name="afterSuite" finished-at="2023-10-20T17:04:35 WAT" duration-ms="299" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- afterSuite -->
-      </class> <!-- network.FirewallTests -->
+      </class> <!-- wifi.WifiTests -->
     </test> <!-- Default test -->
   </suite> <!-- Default suite -->
 </testng-results>

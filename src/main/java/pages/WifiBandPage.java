@@ -40,7 +40,8 @@ public class WifiBandPage extends BasePage{
 	private WebElement WifiStandardElement;
 	private WebElement WifiWPSElement;
 	private WebElement WifiDurationElement;
-	private By confirm = By.id("popup_guest_confirm_submit");
+	private By confirmGuest = By.id("popup_guest_confirm_submit");
+	private By confirmWifi = By.id("popup_confirm_submit");
 	
 	
 	public WifiBandPage(WebDriver driver) {
@@ -130,7 +131,7 @@ public class WifiBandPage extends BasePage{
 		
 	}
 	
-	public void saveWithPopup() {
+	public void saveWithPopup(String wifi) {
 		WebDriverWait wait = new WebDriverWait(driver,Duration.ofSeconds(60));
 		WebElement elm= wait.until(ExpectedConditions.elementToBeClickable(save));
 		if (elm.isEnabled()) {
@@ -139,7 +140,13 @@ public class WifiBandPage extends BasePage{
 			System.out.println("elm not enabled");
 		}
 		
-		WebElement btn_confirm = wait.until(ExpectedConditions.elementToBeClickable(confirm));
+		WebElement btn_confirm;
+		if (wifi.equals("guest")) {
+			btn_confirm = wait.until(ExpectedConditions.elementToBeClickable(confirmGuest));
+		}else {
+			btn_confirm = wait.until(ExpectedConditions.elementToBeClickable(confirmWifi));
+		}
+		
 		((JavascriptExecutor)driver).executeScript("arguments[0].click();", btn_confirm);
 	}
 	

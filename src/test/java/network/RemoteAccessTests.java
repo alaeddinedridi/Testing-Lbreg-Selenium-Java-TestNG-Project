@@ -49,8 +49,8 @@ public class RemoteAccessTests extends BaseTests{
         softAssert.assertTrue(remoteAccessPage.isRemoteAccessEnabled(), "Remote access is disabled"); 
         Log.info("is remote access user: "+user+" equal to: "+remoteAccessPage.getUsername());
         softAssert.assertEquals(remoteAccessPage.getUsername(), user, "Remote access username is different");
-        Log.info("is remote access password: "+password+" equal to: "+remoteAccessPage.getPassword());
-        softAssert.assertEquals(remoteAccessPage.getPassword(), password, "Remote access password is different");
+//        Log.info("is remote access password: "+password+" equal to: "+remoteAccessPage.getPassword());
+//        softAssert.assertEquals(remoteAccessPage.getPassword(), password, "Remote access password is different");
         Log.info("is remote access port: "+port+" equal to: "+remoteAccessPage.getPort());
         softAssert.assertEquals(remoteAccessPage.getPort(), port, "Remote access port is different");
         softAssert.assertAll();

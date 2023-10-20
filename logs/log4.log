@@ -646,3 +646,98 @@
 16:38:12.899 [main] INFO  - Adding firewall rule
 16:38:17.770 [main] INFO  - Added firewall rule
 16:38:20.143 [main] INFO  - =====================================testAddRules TEST END=========================================
+16:47:43.106 [main] INFO  - =====================================testRemoteAccess TEST START=========================================
+16:47:46.711 [main] INFO  - Enable remote access
+16:47:49.839 [main] INFO  - Entering username : ALA
+16:47:50.102 [main] INFO  - Entering password : Test@1234
+16:47:50.348 [main] INFO  - Entering port : 10544
+16:47:50.580 [main] INFO  - Saving remote access config
+16:47:52.126 [main] INFO  - Saved remote access config
+16:47:52.126 [main] INFO  - Start asserting remote access config
+16:47:52.161 [main] INFO  - is remote access enabled ? true
+16:47:52.227 [main] INFO  - is remote access user: ALA equal to: ALA
+16:47:52.292 [main] INFO  - is remote access password: Test@1234 equal to: ********
+16:47:52.358 [main] INFO  - is remote access port: 10544 equal to: 10544
+16:49:00.341 [main] INFO  - =====================================testNomadeVPN TEST START=========================================
+16:49:06.919 [main] INFO  - Entering username : ALAVPN
+16:49:07.180 [main] INFO  - Entering password : Test@1234
+16:49:07.418 [main] INFO  - Confirming password : Test@1234
+16:49:07.671 [main] INFO  - Create nomade
+16:49:08.727 [main] INFO  - Enable nomade status
+16:49:18.881 [main] INFO  - Start asserting nomade VPN config
+16:49:20.957 [main] INFO  - Does Nomade VPN user exist ? true
+16:49:23.018 [main] INFO  - End of asserting Nomade VPN config
+16:49:23.018 [main] INFO  - =====================================testNomadeVPN TEST END=========================================
+16:49:23.115 [main] INFO  - =====================================testSite2SiteVPN TEST START=========================================
+16:49:29.235 [main] INFO  - Entering site name :ALAVPN
+16:49:30.001 [main] INFO  - Entering remote site address :172.16.33.151
+16:49:30.219 [main] INFO  - Entering remote site network address :192.168.3.0/24
+16:49:30.439 [main] INFO  - Generating shared key
+16:49:30.478 [main] INFO  - Select remote equipment :s2s-dfault
+16:49:30.644 [main] INFO  - Created site
+16:49:36.727 [main] INFO  - Start asserting vpn site config
+16:49:36.727 [main] INFO  - Check if VPN site user was created
+16:49:38.791 [main] INFO  - End of asserting vpn site config
+16:49:38.792 [main] INFO  - =====================================testSite2SiteVPN TEST END=========================================
+16:57:36.164 [main] INFO  - =====================================testWifi24G TEST START=========================================
+16:57:43.355 [main] INFO  - Entering SSID : Safran_ALA_2.4G
+16:57:45.235 [main] INFO  - Entering password : dridi@1234
+16:57:45.503 [main] INFO  - set seperate bands
+16:57:45.620 [main] INFO  - click on advanced params
+16:57:45.664 [main] INFO  - set Security type : wpa2p
+16:57:45.763 [main] INFO  - Set channel : 6
+16:57:45.850 [main] INFO  - Set standard mode : bgn
+16:57:45.939 [main] INFO  - Set WPS : pushbutton
+16:57:46.044 [main] INFO  - Saving 2G wifi config
+16:57:46.100 [main] INFO  - Go back to 2G page
+16:59:33.520 [main] INFO  - =====================================testWifi24G TEST START=========================================
+16:59:41.179 [main] INFO  - Entering SSID : Safran_ALA_2.4G
+16:59:43.065 [main] INFO  - Entering password : dridi@1234
+16:59:43.362 [main] INFO  - set seperate bands
+16:59:43.467 [main] INFO  - click on advanced params
+16:59:43.514 [main] INFO  - set Security type : wpa2p
+16:59:43.602 [main] INFO  - Set channel : 6
+16:59:43.663 [main] INFO  - Set standard mode : bgn
+16:59:43.726 [main] INFO  - Set WPS : pushbutton
+16:59:43.812 [main] INFO  - Saving 2G wifi config
+16:59:43.857 [main] INFO  - Go back to 2G page
+17:02:47.727 [main] INFO  - =====================================testWifi24G TEST START=========================================
+17:02:55.416 [main] INFO  - Entering SSID : Safran_ALA_2.4G
+17:02:57.250 [main] INFO  - Entering password : dridi@1234
+17:02:57.502 [main] INFO  - set seperate bands
+17:02:57.594 [main] INFO  - click on advanced params
+17:02:57.631 [main] INFO  - set Security type : wpa2p
+17:02:57.714 [main] INFO  - Set channel : 6
+17:02:57.771 [main] INFO  - Set standard mode : bgn
+17:02:57.834 [main] INFO  - Set WPS : pushbutton
+17:02:57.914 [main] INFO  - Saving 2G wifi config
+17:02:57.951 [main] INFO  - Go back to 2G page
+17:03:05.885 [main] INFO  - Open advanced params
+17:03:06.974 [main] INFO  - Start asserting
+17:03:07.020 [main] INFO  - Assert Safran_ALA_2.4G equals to Safran_ALA_2.4G
+17:03:07.102 [main] INFO  - Assert dridi@1234 equals to dridi@1234
+17:03:07.166 [main] INFO  - Assert wpa2p equals to wpa2p
+17:03:07.232 [main] INFO  - Assert 6 equals to 6
+17:03:07.296 [main] INFO  - Assert bgn equals to bgn
+17:03:07.356 [main] INFO  - Assert pushbutton equals to pushbutton
+17:03:07.386 [main] INFO  - End of assertion
+17:04:06.997 [main] INFO  - =====================================testWifi24G TEST START=========================================
+17:04:14.649 [main] INFO  - Entering SSID : Safran_ALA_2.4G
+17:04:16.522 [main] INFO  - Entering password : dridi@1234
+17:04:16.822 [main] INFO  - set seperate bands
+17:04:16.923 [main] INFO  - click on advanced params
+17:04:16.966 [main] INFO  - set Security type : wpa2p
+17:04:17.052 [main] INFO  - Set channel : 6
+17:04:17.114 [main] INFO  - Set standard mode : bgn
+17:04:17.174 [main] INFO  - Set WPS : pushbutton
+17:04:17.257 [main] INFO  - Saving 2G wifi config
+17:04:17.303 [main] INFO  - Go back to 2G page
+17:04:21.065 [main] INFO  - Open advanced params
+17:04:22.142 [main] INFO  - Start asserting
+17:04:22.186 [main] INFO  - Assert Safran_ALA_2.4G equals to Safran_ALA_2.4G
+17:04:22.252 [main] INFO  - Assert dridi@1234 equals to dridi@1234
+17:04:22.312 [main] INFO  - Assert wpa2p equals to wpa2p
+17:04:22.373 [main] INFO  - Assert 6 equals to 6
+17:04:22.435 [main] INFO  - Assert bgn equals to bgn
+17:04:22.500 [main] INFO  - Assert pushbutton equals to pushbutton
+17:04:22.529 [main] INFO  - End of assertion

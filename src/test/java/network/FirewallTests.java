@@ -14,7 +14,7 @@ import pages.NetworkPage;
 import utils.Log;
 
 
-// I have to review these tests
+
 
 
 public class FirewallTests extends BaseTests {
@@ -43,10 +43,13 @@ public class FirewallTests extends BaseTests {
 		Log.info("Navigate to rules page");
 		firewallPage.accessRulesPage();
 		Log.info("Inside rules page");
+		
+		Log.info("Start asserting firewall security level");
 		SoftAssert softAssert = new SoftAssert();
 		softAssert.assertTrue(firewallPage.isLinkToCustomRulesDisplayed(),"Link to custom firewall rules is not displayed");
         softAssert.assertAll();
-		
+        Log.info("End of asserting firewall security level");
+        
 		Log.endTestCase("testSecurityLevel");
 	}
 	
@@ -74,11 +77,12 @@ public class FirewallTests extends BaseTests {
 		Log.info("Added firewall rule");
 		
 
-		
+		Log.info("Start asserting");
 		SoftAssert softAssert = new SoftAssert();
         softAssert.assertTrue(firewallPage.findRules(ruleName));
         softAssert.assertAll();
-		
+        Log.info("End of assertion");
+        
 		Log.endTestCase("testAddRules");
 	}
 	
